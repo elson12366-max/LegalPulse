@@ -1,6 +1,6 @@
 {
   "source": "Malaysia E-Judgment Portal (ejudgment.kehakiman.gov.my)",
-  "updatedAt": "2026-11-28T04:49:17.241Z",
+  "updatedAt": "2026-11-29T03:52:21.862Z",
   "count": 60,
   "judgments": [
     {
@@ -242,44 +242,6 @@
       ]
     },
     {
-      "id": "41aac3a5-9e47-4543-a059-5904eab7d590",
-      "caseNo": "WA-22C-51-07/2023",
-      "jurisdiction": "HC",
-      "court": "High Court",
-      "title": "TEGUH MAJURIA SDN BHD v ATSA ARCHITECTS SDN BHD & ors",
-      "parties": [
-        {
-          "label": "PLAINTIF",
-          "names": [
-            "TEGUH MAJURIA SDN BHD"
-          ]
-        },
-        {
-          "label": "DEFENDAN",
-          "names": [
-            "ATSA ARCHITECTS SDN BHD",
-            "Azim Bin Tan Sri Datuk Abdul Aziz",
-            "Zulqaisar Bin Dato' Hamidin",
-            "Mohd Fathi Bin Abdullah"
-          ]
-        }
-      ],
-      "catchwords": "This case concerns the Plaintiff’s claim that the Letter of Appointment (LOA) was illegal and void under section 7 of the Architects Act 1967 and section 24 of the Contracts Act 1950, on the ground that the 4th Defendant was an unregistered architect, and its allegations of professional negligence against the Defendants. The Court held that section 7 was not breached and that the Plaintiff failed to prove its claims. Accordingly, the Plaintiff’s claims were dismissed, while the 1st Defendant’s counterclaim for outstanding fees of RM2,235,950.79 was allowed.",
-      "judge": "YA Tuan Azlan bin Sulaiman",
-      "coram": [],
-      "dateOfResult": "2026-11-12",
-      "dateOfFiling": "2026-11-26",
-      "docs": [
-        {
-          "documentId": "c53770fd-0446-40be-a62f-75fb6b6ad8a2",
-          "name": "Alasan Penghakiman",
-          "preparedBy": "",
-          "category": "",
-          "pdfUrl": "https://efs.kehakiman.gov.my/EFSWeb/DocDownloader.aspx?DocumentID=c53770fd-0446-40be-a62f-75fb6b6ad8a2&Inline=true"
-        }
-      ]
-    },
-    {
       "id": "9a0dbf8b-b158-45db-ba16-6179ba558a4a",
       "caseNo": "WA-22C-51-07/2023",
       "jurisdiction": "HC",
@@ -315,6 +277,44 @@
           "category": "",
           "pdfUrl": "https://efs.kehakiman.gov.my/EFSWeb/DocDownloader.aspx?DocumentID=cfd08a33-e9df-4a7f-9d2e-c40077d1ea80&Inline=true"
         },
+        {
+          "documentId": "c53770fd-0446-40be-a62f-75fb6b6ad8a2",
+          "name": "Alasan Penghakiman",
+          "preparedBy": "",
+          "category": "",
+          "pdfUrl": "https://efs.kehakiman.gov.my/EFSWeb/DocDownloader.aspx?DocumentID=c53770fd-0446-40be-a62f-75fb6b6ad8a2&Inline=true"
+        }
+      ]
+    },
+    {
+      "id": "41aac3a5-9e47-4543-a059-5904eab7d590",
+      "caseNo": "WA-22C-51-07/2023",
+      "jurisdiction": "HC",
+      "court": "High Court",
+      "title": "TEGUH MAJURIA SDN BHD v ATSA ARCHITECTS SDN BHD & ors",
+      "parties": [
+        {
+          "label": "PLAINTIF",
+          "names": [
+            "TEGUH MAJURIA SDN BHD"
+          ]
+        },
+        {
+          "label": "DEFENDAN",
+          "names": [
+            "ATSA ARCHITECTS SDN BHD",
+            "Azim Bin Tan Sri Datuk Abdul Aziz",
+            "Zulqaisar Bin Dato' Hamidin",
+            "Mohd Fathi Bin Abdullah"
+          ]
+        }
+      ],
+      "catchwords": "This case concerns the Plaintiff’s claim that the Letter of Appointment (LOA) was illegal and void under section 7 of the Architects Act 1967 and section 24 of the Contracts Act 1950, on the ground that the 4th Defendant was an unregistered architect, and its allegations of professional negligence against the Defendants. The Court held that section 7 was not breached and that the Plaintiff failed to prove its claims. Accordingly, the Plaintiff’s claims were dismissed, while the 1st Defendant’s counterclaim for outstanding fees of RM2,235,950.79 was allowed.",
+      "judge": "YA Tuan Azlan bin Sulaiman",
+      "coram": [],
+      "dateOfResult": "2026-11-12",
+      "dateOfFiling": "2026-11-26",
+      "docs": [
         {
           "documentId": "c53770fd-0446-40be-a62f-75fb6b6ad8a2",
           "name": "Alasan Penghakiman",
@@ -825,6 +825,134 @@
       ]
     },
     {
+      "id": "3780e3b3-d90b-4cce-a361-6d0f33452e9c",
+      "caseNo": "PA-28PW-98-05/2026",
+      "jurisdiction": "HC",
+      "court": "High Court",
+      "title": "China National Traditional Chinese Medicine Co., Ltd. v Zhonghua Southern Pharma Sdn Bhd",
+      "parties": [
+        {
+          "label": "PEMOHON",
+          "names": [
+            "China National Traditional Chinese Medicine Co., Ltd."
+          ]
+        },
+        {
+          "label": "RESPONDEN",
+          "names": [
+            "Zhonghua Southern Pharma Sdn Bhd"
+          ]
+        }
+      ],
+      "catchwords": "CIVIL PROCEDURE — Post-Winding Up Of Companies — Applicant’s application pursuant to section 517 of the Companies Act 2016 [Act 777] read together with Rule 93 of the Companies (Winding-Up) Rules 1972 — Proof of Debt for the sum of RMB1,161,082.35 equivalent to RM677,967.14 as of 1 December 2025 — Rule 92 of the Companies (Winding-Up) Rules 1972 — Notice of Rejection of Proof of Debt in Form 59 — Whether the Applicant has established that the sum of RMB1,161,082.35 represents a true and legally enforceable liability of the Respondent — Court should be slow to interfere with any act or decision of the liquidators in discharging their roles in company liquidation and will do so only if it is so unreasonable and absurd that no reasonable person would have acted in that way — Circumstances or categories where the court will interfere — Applicant’s application dismissed",
+      "judge": "YA Puan Suraiya bt Mustafa Kamal",
+      "coram": [],
+      "dateOfResult": "2026-10-08",
+      "dateOfFiling": "2026-11-29",
+      "docs": [
+        {
+          "documentId": "d3b7104c-8d16-4643-8a87-a9ee4b81ff29",
+          "name": "Alasan Penghakiman",
+          "preparedBy": "",
+          "category": "",
+          "pdfUrl": "https://efs.kehakiman.gov.my/EFSWeb/DocDownloader.aspx?DocumentID=d3b7104c-8d16-4643-8a87-a9ee4b81ff29&Inline=true"
+        }
+      ]
+    },
+    {
+      "id": "36d4262b-6884-4d78-bd8c-c32ef307cebb",
+      "caseNo": "BA-22NCvC-241-06/2022",
+      "jurisdiction": "HC",
+      "court": "High Court",
+      "title": "SITI AISYAH BINTI ABDULLAH & ors v KETUA PENGARAH AGENSI PENGURUSAN BENCANA NEGARA & ors",
+      "parties": [
+        {
+          "label": "PLAINTIF",
+          "names": [
+            "SITI AISYAH BINTI ABDULLAH",
+            "Ali Amal A/p Munusamy",
+            "Krishnan A/l Kanan",
+            "Thadchayini A/p Kumaran",
+            "Sarvanan A/l Munisamy",
+            "Viyasyen A/l Tanjan",
+            "Yesesan A/l Ravee",
+            "Sekaran A/p Marissanan",
+            "Ramasamy A/l Munisamy",
+            "Thiyagarajah A/l Sivarajah",
+            "Gunalan Veerasani",
+            "Kiran Ganesh A/l Chandrasekaran",
+            "Chandrasekaran A/l Rajamanikam",
+            "Perumal A/l Saminathan",
+            "How Hoon Lian",
+            "Tamil Selve A/p Mr Ramou",
+            "Bathmanathan A/l Letchimal",
+            "Rajo Kumar A/l Shanmugam",
+            "M. Ganais",
+            "Shum Lai Koon",
+            "S. Kalaimani",
+            "Pannirselvam A/l S.mahalingam",
+            "Baskaran A/l Subramaniam",
+            "Velasamy A/l Karappiah",
+            "Meena A/p Y.cellapan",
+            "Sheila Rani A/p Chandrasekaran",
+            "Thinash Kumar Nair",
+            "Murali A/l Subramaniam",
+            "Jayakumar A/l Varathan",
+            "Sivakumar A/l Shanmugam",
+            "Rajasegaran Seman",
+            "Nor Hasanah Bte Abdullah",
+            "Prabageran A/l Maghdeman",
+            "Vincent Anthony A/l E.p.anthony",
+            "Suseiladevi A/p Ramasamy",
+            "Suganderan A/l Ramasamy",
+            "Muniandy A/l Krishnan",
+            "Sredren A/l A. Krishnan Nair",
+            "Perumal Duraisamy",
+            "Thevagi A/p Govindan",
+            "Thulasi A/p Rajagopal",
+            "Sri Gokilavani A/p Velasamy",
+            "Kaliamah A/p Subramaniam",
+            "Ratnakaran A/l Chinnappan",
+            "Kanagarajah A/l Gopalakrishnan",
+            "Mataven A/l Raman",
+            "Rajeswary A/p Karpaya",
+            "Manoj Kumar A/l Pursothman",
+            "Sukumaran A/l Perumal",
+            "Umah Balan A/l Muniandy"
+          ]
+        },
+        {
+          "label": "DEFENDAN",
+          "names": [
+            "KETUA PENGARAH AGENSI PENGURUSAN BENCANA NEGARA",
+            "MENTERI, JABATAN PERDANA MENTERI MALAYSIA",
+            "KETUA PENGARAH JABATAN METEOROLOGI MALAYSIA",
+            "MENTERI ALAM SEKITAR DAN AIR",
+            "KETUA PENGARAH, JABATAN PEGAIRAN DAN SALIRAN NEGERI SELANGOR",
+            "Majlis Bandaraya Shah Alam (MBSA)",
+            "KDEB WASTE MNAGEMENT SDN BHD",
+            "Tenaga Nasional Berhad (TNB)",
+            "Kerajaan Negeri Selangor",
+            "Kerajaan Malaysia"
+          ]
+        }
+      ],
+      "catchwords": "Negligence – Public authorities – Flood disaster management – Duty of care – Whether National Disaster Management Agency (NADMA), Malaysian Meteorological Department (MET Malaysia), Department of Irrigation and Drainage (JPS) and local authority owed duty of care to residents of flood-prone township – Caparo test – Assumption of responsibility – Operational functions undertaken by public authorities – Distinction between policy decisions and operational acts – Whether claim barred as pure omission – Government Proceedings Act 1956, ss 5, 6 and 7. Negligence – Flooding – Taman Sri Muda flood, December 2021 – Failure to provide timely warnings – Failure to escalate disaster response – Failure to maintain and operate flood-mitigation assets – Inadequate backup pumping capacity – non-functioning warning siren – Delayed operation of tidal gates – Failure to maintain municipal drainage system – Whether breaches materially contributed to plaintiffs’ losses Negligence – Public authorities – Act of God defence – Extraordinary rainfall – Whether rainfall sole effective cause of flood – Human failures materially contributing to flooding and duration of inundation – Whether defence established. Government Liability – Liability of Federal and State authorities – Disaster management – Weather forecasting and warnings – Flood mitigation infrastructure – Whether public authorities liable in negligence for careless performance of functions voluntarily undertaken. Local Government – Street, Drainage and Building Act 1974 – Statutory duty to maintain and cleanse drains – Non-delegable duties – Reliance on contractors – Whether local authority discharged burden of proving adequate drainage maintenance – Adverse inference drawn from non-production of records and witnesses – ss 53(1), 54(1) and 95(2). Evidence – Expert evidence – Hydrology expert – Weight and admissibility – Government expert witness – Reliability of expert data – Defective and unreconciled datasets – Whether expert conclusions entitled to weight – Rules of Court 2012 O 40A. Evidence – Adverse inference – Failure to produce operational records, maintenance logs, deployment orders, post-incident reports and material witnesses – Whether adverse inference justified under s 114(g) Evidence Act 1950. Causation – Concurrent causes – Material contribution test – Integrated flood-management system – Whether failures in warning, disaster response, pumping operations, tidal-gate management and drainage maintenance materially contributed to single indivisible loss – Joint and several liability. Damages – Flood damage – Physical damage to homes and property – Liability trial bifurcated from assessment of damages – Assessment reserved. Practice and Procedure – Pleadings – Reliance on unpleaded defences and alternative causes – Whether parties bound by pleadings – Sewage pond theory – Blame attributed to third parties – Contentions raised only in submissions rejected.",
+      "judge": "YA Puan Shoba Rajah a/p Dorai Rajah",
+      "coram": [],
+      "dateOfResult": "2026-09-28",
+      "dateOfFiling": "2026-11-27",
+      "docs": [
+        {
+          "documentId": "45d74e70-eb38-4096-9cd6-150e6722aa62",
+          "name": "Alasan Penghakiman",
+          "preparedBy": "",
+          "category": "",
+          "pdfUrl": "https://efs.kehakiman.gov.my/EFSWeb/DocDownloader.aspx?DocumentID=45d74e70-eb38-4096-9cd6-150e6722aa62&Inline=true"
+        }
+      ]
+    },
+    {
       "id": "b21bb065-410b-4ec4-91a3-7e4fcc02217c",
       "caseNo": "BA-22NCvC-241-06/2022",
       "jurisdiction": "HC",
@@ -919,99 +1047,6 @@
     },
     {
       "id": "ff26fc2b-90d3-4117-b413-e159b81bab4a",
-      "caseNo": "BA-22NCvC-241-06/2022",
-      "jurisdiction": "HC",
-      "court": "High Court",
-      "title": "SITI AISYAH BINTI ABDULLAH & ors v KETUA PENGARAH AGENSI PENGURUSAN BENCANA NEGARA & ors",
-      "parties": [
-        {
-          "label": "PLAINTIF",
-          "names": [
-            "SITI AISYAH BINTI ABDULLAH",
-            "Ali Amal A/p Munusamy",
-            "Krishnan A/l Kanan",
-            "Thadchayini A/p Kumaran",
-            "Sarvanan A/l Munisamy",
-            "Viyasyen A/l Tanjan",
-            "Yesesan A/l Ravee",
-            "Sekaran A/p Marissanan",
-            "Ramasamy A/l Munisamy",
-            "Thiyagarajah A/l Sivarajah",
-            "Gunalan Veerasani",
-            "Kiran Ganesh A/l Chandrasekaran",
-            "Chandrasekaran A/l Rajamanikam",
-            "Perumal A/l Saminathan",
-            "How Hoon Lian",
-            "Tamil Selve A/p Mr Ramou",
-            "Bathmanathan A/l Letchimal",
-            "Rajo Kumar A/l Shanmugam",
-            "M. Ganais",
-            "Shum Lai Koon",
-            "S. Kalaimani",
-            "Pannirselvam A/l S.mahalingam",
-            "Baskaran A/l Subramaniam",
-            "Velasamy A/l Karappiah",
-            "Meena A/p Y.cellapan",
-            "Sheila Rani A/p Chandrasekaran",
-            "Thinash Kumar Nair",
-            "Murali A/l Subramaniam",
-            "Jayakumar A/l Varathan",
-            "Sivakumar A/l Shanmugam",
-            "Rajasegaran Seman",
-            "Nor Hasanah Bte Abdullah",
-            "Prabageran A/l Maghdeman",
-            "Vincent Anthony A/l E.p.anthony",
-            "Suseiladevi A/p Ramasamy",
-            "Suganderan A/l Ramasamy",
-            "Muniandy A/l Krishnan",
-            "Sredren A/l A. Krishnan Nair",
-            "Perumal Duraisamy",
-            "Thevagi A/p Govindan",
-            "Thulasi A/p Rajagopal",
-            "Sri Gokilavani A/p Velasamy",
-            "Kaliamah A/p Subramaniam",
-            "Ratnakaran A/l Chinnappan",
-            "Kanagarajah A/l Gopalakrishnan",
-            "Mataven A/l Raman",
-            "Rajeswary A/p Karpaya",
-            "Manoj Kumar A/l Pursothman",
-            "Sukumaran A/l Perumal",
-            "Umah Balan A/l Muniandy"
-          ]
-        },
-        {
-          "label": "DEFENDAN",
-          "names": [
-            "KETUA PENGARAH AGENSI PENGURUSAN BENCANA NEGARA",
-            "MENTERI, JABATAN PERDANA MENTERI MALAYSIA",
-            "KETUA PENGARAH JABATAN METEOROLOGI MALAYSIA",
-            "MENTERI ALAM SEKITAR DAN AIR",
-            "KETUA PENGARAH, JABATAN PEGAIRAN DAN SALIRAN NEGERI SELANGOR",
-            "Majlis Bandaraya Shah Alam (MBSA)",
-            "KDEB WASTE MNAGEMENT SDN BHD",
-            "Tenaga Nasional Berhad (TNB)",
-            "Kerajaan Negeri Selangor",
-            "Kerajaan Malaysia"
-          ]
-        }
-      ],
-      "catchwords": "Negligence – Public authorities – Flood disaster management – Duty of care – Whether National Disaster Management Agency (NADMA), Malaysian Meteorological Department (MET Malaysia), Department of Irrigation and Drainage (JPS) and local authority owed duty of care to residents of flood-prone township – Caparo test – Assumption of responsibility – Operational functions undertaken by public authorities – Distinction between policy decisions and operational acts – Whether claim barred as pure omission – Government Proceedings Act 1956, ss 5, 6 and 7. Negligence – Flooding – Taman Sri Muda flood, December 2021 – Failure to provide timely warnings – Failure to escalate disaster response – Failure to maintain and operate flood-mitigation assets – Inadequate backup pumping capacity – non-functioning warning siren – Delayed operation of tidal gates – Failure to maintain municipal drainage system – Whether breaches materially contributed to plaintiffs’ losses Negligence – Public authorities – Act of God defence – Extraordinary rainfall – Whether rainfall sole effective cause of flood – Human failures materially contributing to flooding and duration of inundation – Whether defence established. Government Liability – Liability of Federal and State authorities – Disaster management – Weather forecasting and warnings – Flood mitigation infrastructure – Whether public authorities liable in negligence for careless performance of functions voluntarily undertaken. Local Government – Street, Drainage and Building Act 1974 – Statutory duty to maintain and cleanse drains – Non-delegable duties – Reliance on contractors – Whether local authority discharged burden of proving adequate drainage maintenance – Adverse inference drawn from non-production of records and witnesses – ss 53(1), 54(1) and 95(2). Evidence – Expert evidence – Hydrology expert – Weight and admissibility – Government expert witness – Reliability of expert data – Defective and unreconciled datasets – Whether expert conclusions entitled to weight – Rules of Court 2012 O 40A. Evidence – Adverse inference – Failure to produce operational records, maintenance logs, deployment orders, post-incident reports and material witnesses – Whether adverse inference justified under s 114(g) Evidence Act 1950. Causation – Concurrent causes – Material contribution test – Integrated flood-management system – Whether failures in warning, disaster response, pumping operations, tidal-gate management and drainage maintenance materially contributed to single indivisible loss – Joint and several liability. Damages – Flood damage – Physical damage to homes and property – Liability trial bifurcated from assessment of damages – Assessment reserved. Practice and Procedure – Pleadings – Reliance on unpleaded defences and alternative causes – Whether parties bound by pleadings – Sewage pond theory – Blame attributed to third parties – Contentions raised only in submissions rejected.",
-      "judge": "YA Puan Shoba Rajah a/p Dorai Rajah",
-      "coram": [],
-      "dateOfResult": "2026-09-28",
-      "dateOfFiling": "2026-11-27",
-      "docs": [
-        {
-          "documentId": "45d74e70-eb38-4096-9cd6-150e6722aa62",
-          "name": "Alasan Penghakiman",
-          "preparedBy": "",
-          "category": "",
-          "pdfUrl": "https://efs.kehakiman.gov.my/EFSWeb/DocDownloader.aspx?DocumentID=45d74e70-eb38-4096-9cd6-150e6722aa62&Inline=true"
-        }
-      ]
-    },
-    {
-      "id": "36d4262b-6884-4d78-bd8c-c32ef307cebb",
       "caseNo": "BA-22NCvC-241-06/2022",
       "jurisdiction": "HC",
       "court": "High Court",
@@ -1363,49 +1398,6 @@
           "preparedBy": "",
           "category": "",
           "pdfUrl": "https://efs.kehakiman.gov.my/EFSWeb/DocDownloader.aspx?DocumentID=ef712bfb-43c8-4462-b2b8-1dbb22cd7b9b&Inline=true"
-        }
-      ]
-    },
-    {
-      "id": "989ef8ca-f8e5-4758-8658-c7a5447f1452",
-      "caseNo": "WA-22NCvC-289-06/2020",
-      "jurisdiction": "HC",
-      "court": "High Court",
-      "title": "SPECMAR LIMITED & ors v PBJV GROUP SDN BHD",
-      "parties": [
-        {
-          "label": "PLAINTIF",
-          "names": [
-            "SPECMAR LIMITED",
-            "SPECMAR LIMITED LIABILITY COMPANY",
-            "PERINTIS KEMBARA SDN BHD"
-          ]
-        },
-        {
-          "label": "DEFENDAN",
-          "names": [
-            "PBJV GROUP SDN BHD"
-          ]
-        },
-        {
-          "label": "PIHAK KETIGA",
-          "names": [
-            "PETROFAC (MALAYSIA-PM304) LIMITED"
-          ]
-        }
-      ],
-      "catchwords": "Catchwords: This is an appeal on my decision after full trial on the Plaintiff’s claims against the Defendant for outstanding payments – the Plaintiffs seek two main reliefs, that is the recovery of RM47,801.20, being the balance outstanding for standard engineering consultancy services (“the Services”) rendered under a sub-contract (“Sub-Contract), and for the amount RM2,328,630.00, being the sum contractually payable for Additional Services rendered (“the Additional Services”) at the request of the Defendant’s employer, Petrofac (Malaysia-PM304) Limited (“Petrofac”). Alternatively, the Plaintiffs claim reasonable compensation for the Services and Additional Services under section 71 of the Contracts Act 1950 based on the principles of quantum meruit and unjust enrichment – By a Contract for the Provision for the Hook-Up, Commissioning and Topside Major Maintenance Services for 2013 to 2018 - between the Defendant and Petrofac, the Defendant was appointed by Petrofac to provide hook-up, commissioning and topside major maintenance services - The Defendant subsequently issued a Letter of Award and executed Sub-Contract - By a Novation Agreement dated 21 August 2016 entered into between the 1st Plaintiff and the 2nd Plaintiff, the 2nd Plaintiff assumed the obligations, assets, and liabilities of the 1st Plaintiff - material express terms of the Sub-Contract – (i) Preamble C read with Clause 1 and Clause 4.2, the 1st and 3rd Plaintiffs shall jointly render the Services (ii) - Pursuant to Clause 3.3.2, in the event Petrofac requests for additional works in addition to the Services specified in Appendix C to the Sub-Contract (“Additional Services”) and agrees to the variation, the 1st and 3rd Plaintiffs shall be entitled to additional fees to be determined on the basis of additional time required to complete the Additional Services based on the Man Hours Rates – (iii) Pursuant to Clause 5.2, the Defendant shall effect payment of the invoices submitted by the 1st and 3rd Plaintiffs within 40 days from the Defendant’s receipt of payment by Petrofac or within 7 days from the Defendant’s receipt of payment by Petrofac, whichever is earlier - The implied terms of the Sub-Contract - Further and/or alternatively, the Defendant shall and/or shall cause Petrofac to inform the 1st and 3rd Plaintiffs within a reasonable time in the event the reports and documents submitted by the 1st and 3rd Plaintiffs are not in accordance with the requirements - The Plaintiff claims that the Defendant is and was at all material times fully aware or ought to have been aware that Petrofac had, from time to time given instructions to the 1st and 3rd Plaintiffs directly in relation to the Services - burden to proof must be pointed out. The law on the burden of proof in a civil claim is settled. It is expressly provided under sections 101, 102 and 103 of Evidence Act 1950. The burden of proof rests with the Plaintiffs in this case and once they have discharged that burden, the evidentiary burden shifts to the other party - The importance of relying on acts and deeds of a witness which are contemporaneous with the event as opposed to oral testimony of witnesses - The Sub-Contract was an integral component of the Main Contract - The Plaintiffs’ claims for the two reliefs, which are to be substantiated by the contemporaneous documents adduced in Court for this Court to determine the Plaintiffs’ claims – the express terms of the submission of billing can be found in clauses 5.2, 5.3 and 5.4 of the Sub-Contract - the Services and the Additional Services performed at the behest of Petrofac were completed – none of the parties denied that fact – when the Plaintiffs’ solicitors issued their first Letter of Demand on 3 June 2015, the outstanding balance in respect of these core Services was RM1,239,051.25 – it is undisputed that the Defendant raised no protest whatsoever, nor did it dispute that the Services had been executed satisfactorily – the Defenda",
-      "judge": "YA Datin Zalita binti Dato' Zaidan",
-      "coram": [],
-      "dateOfResult": "2026-09-03",
-      "dateOfFiling": "2026-11-26",
-      "docs": [
-        {
-          "documentId": "17e47c07-144e-4666-a765-77b5e743c87e",
-          "name": "Alasan Penghakiman",
-          "preparedBy": "",
-          "category": "",
-          "pdfUrl": "https://efs.kehakiman.gov.my/EFSWeb/DocDownloader.aspx?DocumentID=17e47c07-144e-4666-a765-77b5e743c87e&Inline=true"
         }
       ]
     },
