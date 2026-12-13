@@ -1,6 +1,6 @@
 {
   "source": "Malaysia E-Judgment Portal (ejudgment.kehakiman.gov.my)",
-  "updatedAt": "2026-12-12T12:23:21.127Z",
+  "updatedAt": "2026-12-13T10:10:58.448Z",
   "count": 60,
   "judgments": [
     {
@@ -446,41 +446,6 @@
       ]
     },
     {
-      "id": "ed28a30b-7c2d-4e4a-a440-6be2983a8d37",
-      "caseNo": "NA-42JSKH-1-11/2025",
-      "jurisdiction": "HC",
-      "court": "High Court",
-      "title": "MD KHAIRUL NIZAM BIN IDRIS v Pendakwa Raya",
-      "parties": [
-        {
-          "label": "PERAYU",
-          "names": [
-            "MD KHAIRUL NIZAM BIN IDRIS"
-          ]
-        },
-        {
-          "label": "RESPONDEN",
-          "names": [
-            "Pendakwa Raya"
-          ]
-        }
-      ],
-      "catchwords": "Rayuan terhadap hukuman - Trend hukuman tidak perlu diikuti - Ia hanya perbandingan - Kuasa mutlak di tangan Hakim bicara.",
-      "judge": "YA Tuan Mohd Azhar Bin Othman",
-      "coram": [],
-      "dateOfResult": "2026-11-19",
-      "dateOfFiling": "2026-12-11",
-      "docs": [
-        {
-          "documentId": "5e820b84-ab2a-4881-97d2-c37d1476f595",
-          "name": "Alasan Penghakiman",
-          "preparedBy": "",
-          "category": "",
-          "pdfUrl": "https://efs.kehakiman.gov.my/EFSWeb/DocDownloader.aspx?DocumentID=5e820b84-ab2a-4881-97d2-c37d1476f595&Inline=true"
-        }
-      ]
-    },
-    {
       "id": "67523178-01fc-42b0-bd3b-379fc3d043c8",
       "caseNo": "NA-42JSKH-1-11/2025",
       "jurisdiction": "HC",
@@ -523,72 +488,107 @@
       ]
     },
     {
-      "id": "fb36a30c-3929-47d5-88c5-26c8222c2412",
-      "caseNo": "JA-28NCC-194-11/2025",
+      "id": "ed28a30b-7c2d-4e4a-a440-6be2983a8d37",
+      "caseNo": "NA-42JSKH-1-11/2025",
       "jurisdiction": "HC",
       "court": "High Court",
-      "title": "CRCC MALAYSIA BERHAD v ZHONGXIANG CONSTRUCTION SDN BHD",
+      "title": "MD KHAIRUL NIZAM BIN IDRIS v Pendakwa Raya",
       "parties": [
         {
-          "label": "PEMPETISYEN",
+          "label": "PERAYU",
           "names": [
-            "CRCC MALAYSIA BERHAD"
+            "MD KHAIRUL NIZAM BIN IDRIS"
           ]
         },
         {
           "label": "RESPONDEN",
           "names": [
-            "ZHONGXIANG CONSTRUCTION SDN BHD"
+            "Pendakwa Raya"
           ]
         }
       ],
-      "catchwords": "Stay of execution – Application in winding-up court to stay judgment given in separate civil suit pending appeal – Whether winding-up petition amounts to execution – Whether winding-up court can stay execution of judgment it did not give – Same stay refused by High Court of co-ordinate jurisdiction and not appealed – Whether application may be reheard – Whether special circumstances shown – Imminent appellate decision, consequences of winding up, harm to third parties and pending arbitration claim – Rules of Court 2012, O. 45 r. 11, O. 92 r. 4 – Courts of Judicature Act 1964, s. 73 COMPANY LAW: Winding-up – Adjournment of petition – Whether interlocutory summons for stay may be treated as application to adjourn petition – Power to be exercised on hearing of petition – Costs against director personally as non-party – Whether exceptional circumstances shown – Companies Act 2016, ss. 466(1)(a), 469",
-      "judge": "YA Dr Noradura Binti Hamzah",
+      "catchwords": "Rayuan terhadap hukuman - Trend hukuman tidak perlu diikuti - Ia hanya perbandingan - Kuasa mutlak di tangan Hakim bicara.",
+      "judge": "YA Tuan Mohd Azhar Bin Othman",
       "coram": [],
-      "dateOfResult": "2026-11-18",
-      "dateOfFiling": "2026-12-10",
+      "dateOfResult": "2026-11-19",
+      "dateOfFiling": "2026-12-11",
       "docs": [
         {
-          "documentId": "c44823a8-938b-4432-be3f-f07f6c61387a",
+          "documentId": "5e820b84-ab2a-4881-97d2-c37d1476f595",
           "name": "Alasan Penghakiman",
           "preparedBy": "",
           "category": "",
-          "pdfUrl": "https://efs.kehakiman.gov.my/EFSWeb/DocDownloader.aspx?DocumentID=c44823a8-938b-4432-be3f-f07f6c61387a&Inline=true"
+          "pdfUrl": "https://efs.kehakiman.gov.my/EFSWeb/DocDownloader.aspx?DocumentID=5e820b84-ab2a-4881-97d2-c37d1476f595&Inline=true"
         }
       ]
     },
     {
-      "id": "074c1491-95a5-4c10-9891-ca1ce816a482",
-      "caseNo": "JA-28NCC-194-11/2025",
+      "id": "3f5e952e-d58a-4b6d-afc7-787f6649213c",
+      "caseNo": "TA-41S-5-04/2026",
       "jurisdiction": "HC",
       "court": "High Court",
-      "title": "CRCC MALAYSIA BERHAD v ZHONGXIANG CONSTRUCTION SDN BHD",
+      "title": "MAT DAUD BIN OMAR GOL v Pendakwa Raya",
       "parties": [
         {
-          "label": "PEMPETISYEN",
+          "label": "PERAYU",
           "names": [
-            "CRCC MALAYSIA BERHAD"
+            "MAT DAUD BIN OMAR GOL"
           ]
         },
         {
           "label": "RESPONDEN",
           "names": [
-            "ZHONGXIANG CONSTRUCTION SDN BHD"
+            "Pendakwa Raya"
           ]
         }
       ],
-      "catchwords": "COMPANY LAW: Winding-up – Petition – Judgment debt under appeal – Unstayed judgment – Unmet statutory demand – Presumption of insolvency not rebutted – Whether pending appeal, proposed scheme of arrangement or ongoing housing and public projects justify refusing winding-up order – Expired restraining order – Companies Act 2016, ss. 366, 368, 465(1)(e), 466(1)(a) COMPANY LAW: Winding-up – Adjournment of petition – Appellate decision on underlying judgment imminent – Whether adjournment without security available – Conditional adjournment on deposit of demanded sum with stakeholders – Company deemed wound up without further order if deposit not made – Companies Act 2016, s. 469(1)",
-      "judge": "YA Dr Noradura Binti Hamzah",
+      "catchwords": "Criminal Law — Dangerous drugs — Possession — Custody or control — Bag containing heroin and methamphetamine found on ground one foot from where accused sat alone under shelter in oil palm plantation — Whether basic fact of custody or control proved so as to trigger presumptions of possession and knowledge — Whether proximity alone sufficient — Whether admissions that plantation was open and unfenced and that observation was partly obstructed by trees raised real possibility of control by another — Dangerous Drugs Act 1952 ss 12(2), 12(3), 37(d) &amp; 39A(1) Criminal Law — Dangerous drugs — Presumption — Rebuttal — Standard of proof — Trial court spoke of defence failing to produce &#039;clear, strong and conclusive&#039; indication — Whether misdirection — Burden on accused to rebut s 37(d) presumption on balance of probabilities — Dangerous Drugs Act 1952 s 37(d) Evidence — Conduct — Flight — Accused fled immediately upon police identifying themselves, leaving bag behind — Whether relevant to knowledge and to custody or control — Whether conclusive — Evidence Act 1950 s 8 Evidence — Witnesses — Interested witnesses — Defence witnesses rejected as friends of accused — Whether interest a ground for caution or for disqualification — Failure to call deceased owner of plantation — Evidence Act 1950 s 134 Criminal Procedure — Appeal — Appeal against conviction — Misdirection and non-direction — Defence wrongly labelled &#039;afterthought&#039; when presence of other persons had been put to prosecution witnesses in cross-examination — Defence supported by two witnesses wrongly labelled &#039;bare denial&#039; — Trial court failed to address concessions by prosecution witnesses — Appellate court&#039;s duty to evaluate evidence afresh — Whether misdirections occasioned failure of justice — Criminal Procedure Code ss 316 &amp; 422 Criminal Procedure — Sentence — Appeal against sentence — Length and cost of full trial treated as aggravating factor — Whether accused&#039;s exercise of right to claim trial may increase sentence — Whether sentencing discretion miscarried — Heroin of 2.32g at lowest end of band under s 39A(1) — Whether custodial term may be increased to compensate for whipping that cannot be imposed Criminal Procedure — Sentence — Whipping — Offender above fifty years of age — Omission of mandatory whipping — Whether trial court ought to record ground of omission expressly — Criminal Procedure Code s 289(c) Criminal Procedure — Record — Case numbers of heroin and methamphetamine charges transposed in magistrate&#039;s grounds of judgment and in petition of appeal — Whether clerical slip — Whether failure of justice — Criminal Procedure Code s 422",
+      "judge": "YA Tuan Yusrin Faidz bin Yusoff",
       "coram": [],
-      "dateOfResult": "2026-11-18",
-      "dateOfFiling": "2026-12-10",
+      "dateOfResult": "2026-11-17",
+      "dateOfFiling": "2026-12-13",
       "docs": [
         {
-          "documentId": "791ffb04-f58a-49be-8dc3-6c1bba6cf4d0",
+          "documentId": "8bb23c5d-bb6d-4865-a446-b98936e79077",
           "name": "Alasan Penghakiman",
           "preparedBy": "",
           "category": "",
-          "pdfUrl": "https://efs.kehakiman.gov.my/EFSWeb/DocDownloader.aspx?DocumentID=791ffb04-f58a-49be-8dc3-6c1bba6cf4d0&Inline=true"
+          "pdfUrl": "https://efs.kehakiman.gov.my/EFSWeb/DocDownloader.aspx?DocumentID=8bb23c5d-bb6d-4865-a446-b98936e79077&Inline=true"
+        }
+      ]
+    },
+    {
+      "id": "91a553f7-6099-4825-8653-8414f5c47539",
+      "caseNo": "TA-41S-6-04/2026",
+      "jurisdiction": "HC",
+      "court": "High Court",
+      "title": "MAT DAUD BIN OMAR GOL v Pendakwa Raya",
+      "parties": [
+        {
+          "label": "PERAYU",
+          "names": [
+            "MAT DAUD BIN OMAR GOL"
+          ]
+        },
+        {
+          "label": "RESPONDEN",
+          "names": [
+            "Pendakwa Raya"
+          ]
+        }
+      ],
+      "catchwords": "Criminal Law — Dangerous drugs — Possession — Custody or control — Bag containing heroin and methamphetamine found on ground one foot from where accused sat alone under shelter in oil palm plantation — Whether basic fact of custody or control proved so as to trigger presumptions of possession and knowledge — Whether proximity alone sufficient — Whether admissions that plantation was open and unfenced and that observation was partly obstructed by trees raised real possibility of control by another — Dangerous Drugs Act 1952 ss 12(2), 12(3), 37(d) &amp; 39A(1) Criminal Law — Dangerous drugs — Presumption — Rebuttal — Standard of proof — Trial court spoke of defence failing to produce &#039;clear, strong and conclusive&#039; indication — Whether misdirection — Burden on accused to rebut s 37(d) presumption on balance of probabilities — Dangerous Drugs Act 1952 s 37(d) Evidence — Conduct — Flight — Accused fled immediately upon police identifying themselves, leaving bag behind — Whether relevant to knowledge and to custody or control — Whether conclusive — Evidence Act 1950 s 8 Evidence — Witnesses — Interested witnesses — Defence witnesses rejected as friends of accused — Whether interest a ground for caution or for disqualification — Failure to call deceased owner of plantation — Evidence Act 1950 s 134 Criminal Procedure — Appeal — Appeal against conviction — Misdirection and non-direction — Defence wrongly labelled &#039;afterthought&#039; when presence of other persons had been put to prosecution witnesses in cross-examination — Defence supported by two witnesses wrongly labelled &#039;bare denial&#039; — Trial court failed to address concessions by prosecution witnesses — Appellate court&#039;s duty to evaluate evidence afresh — Whether misdirections occasioned failure of justice — Criminal Procedure Code ss 316 &amp; 422 Criminal Procedure — Sentence — Appeal against sentence — Length and cost of full trial treated as aggravating factor — Whether accused&#039;s exercise of right to claim trial may increase sentence — Whether sentencing discretion miscarried — Heroin of 2.32g at lowest end of band under s 39A(1) — Whether custodial term may be increased to compensate for whipping that cannot be imposed Criminal Procedure — Sentence — Whipping — Offender above fifty years of age — Omission of mandatory whipping — Whether trial court ought to record ground of omission expressly — Criminal Procedure Code s 289(c) Criminal Procedure — Record — Case numbers of heroin and methamphetamine charges transposed in magistrate&#039;s grounds of judgment and in petition of appeal — Whether clerical slip — Whether failure of justice — Criminal Procedure Code s 422",
+      "judge": "YA Tuan Yusrin Faidz bin Yusoff",
+      "coram": [],
+      "dateOfResult": "2026-11-17",
+      "dateOfFiling": "2026-12-13",
+      "docs": [
+        {
+          "documentId": "fa1146c8-cc33-4276-ad0d-693f08fa0e64",
+          "name": "Alasan Penghakiman",
+          "preparedBy": "",
+          "category": "",
+          "pdfUrl": "https://efs.kehakiman.gov.my/EFSWeb/DocDownloader.aspx?DocumentID=fa1146c8-cc33-4276-ad0d-693f08fa0e64&Inline=true"
         }
       ]
     },
@@ -746,6 +746,45 @@
       ]
     },
     {
+      "id": "f43e168d-87d3-4382-bd59-19f1721f6d87",
+      "caseNo": "W-02(C)(A)-1112-07/2024",
+      "jurisdiction": "COA",
+      "court": "Court of Appeal",
+      "title": "Z & Z BINA SDN BHD v VIRGIN MANAGEMENT SDN BHD",
+      "parties": [
+        {
+          "label": "PERAYU",
+          "names": [
+            "Z & Z BINA SDN BHD"
+          ]
+        },
+        {
+          "label": "RESPONDEN",
+          "names": [
+            "VIRGIN MANAGEMENT SDN BHD"
+          ]
+        }
+      ],
+      "catchwords": "interim injunctions - section 11 of the Arbitration Act 2005 – Exclusive Jurisdiction And Arbitration Clauses – fraud - disputed question of fact for the tribunal – Where an agreement contains both an exclusive jurisdiction clause in favour of the Malaysian courts and a mandatory arbitration clause, the two are read together. The substantive disputes go to arbitration, and the jurisdiction clause identifies the courts that supervise and support the arbitration. Clauses 8 and 9 do not oblige the parties to refer “legal issues” to the High Court first.",
+      "judge": "YA Dato' Ong Chee Kwan",
+      "coram": [
+        "YA Dato' Lim Chong Fong",
+        "YA Dato' Ong Chee Kwan",
+        "YA Dato' Ahmad Shahrir B. Mohd Salleh"
+      ],
+      "dateOfResult": "2026-11-01",
+      "dateOfFiling": "2026-12-11",
+      "docs": [
+        {
+          "documentId": "c273a2e7-af65-4f0d-96ee-1310de5b151b",
+          "name": "Alasan Penghakiman",
+          "preparedBy": "YA Dato' Lim Chong Fong",
+          "category": "Sebulat Suara (Unanimous)",
+          "pdfUrl": "https://efs.kehakiman.gov.my/EFSWeb/DocDownloader.aspx?DocumentID=c273a2e7-af65-4f0d-96ee-1310de5b151b&Inline=true"
+        }
+      ]
+    },
+    {
       "id": "bd2b28da-d657-4fd7-bcb6-1ad5b2123f2b",
       "caseNo": "W-02(C)(A)-1112-07/2024",
       "jurisdiction": "COA",
@@ -788,45 +827,6 @@
           "preparedBy": "YA Dato' Lim Chong Fong",
           "category": "Sebulat Suara (Unanimous)",
           "pdfUrl": "https://efs.kehakiman.gov.my/EFSWeb/DocDownloader.aspx?DocumentID=0c15d48c-5e32-4a41-ab9e-cbb7190a13ee&Inline=true"
-        }
-      ]
-    },
-    {
-      "id": "f43e168d-87d3-4382-bd59-19f1721f6d87",
-      "caseNo": "W-02(C)(A)-1112-07/2024",
-      "jurisdiction": "COA",
-      "court": "Court of Appeal",
-      "title": "Z & Z BINA SDN BHD v VIRGIN MANAGEMENT SDN BHD",
-      "parties": [
-        {
-          "label": "PERAYU",
-          "names": [
-            "Z & Z BINA SDN BHD"
-          ]
-        },
-        {
-          "label": "RESPONDEN",
-          "names": [
-            "VIRGIN MANAGEMENT SDN BHD"
-          ]
-        }
-      ],
-      "catchwords": "interim injunctions - section 11 of the Arbitration Act 2005 – Exclusive Jurisdiction And Arbitration Clauses – fraud - disputed question of fact for the tribunal – Where an agreement contains both an exclusive jurisdiction clause in favour of the Malaysian courts and a mandatory arbitration clause, the two are read together. The substantive disputes go to arbitration, and the jurisdiction clause identifies the courts that supervise and support the arbitration. Clauses 8 and 9 do not oblige the parties to refer “legal issues” to the High Court first.",
-      "judge": "YA Dato' Ong Chee Kwan",
-      "coram": [
-        "YA Dato' Lim Chong Fong",
-        "YA Dato' Ong Chee Kwan",
-        "YA Dato' Ahmad Shahrir B. Mohd Salleh"
-      ],
-      "dateOfResult": "2026-11-01",
-      "dateOfFiling": "2026-12-11",
-      "docs": [
-        {
-          "documentId": "c273a2e7-af65-4f0d-96ee-1310de5b151b",
-          "name": "Alasan Penghakiman",
-          "preparedBy": "YA Dato' Lim Chong Fong",
-          "category": "Sebulat Suara (Unanimous)",
-          "pdfUrl": "https://efs.kehakiman.gov.my/EFSWeb/DocDownloader.aspx?DocumentID=c273a2e7-af65-4f0d-96ee-1310de5b151b&Inline=true"
         }
       ]
     },
