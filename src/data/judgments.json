@@ -1,45 +1,8 @@
 {
   "source": "Malaysia E-Judgment Portal (ejudgment.kehakiman.gov.my)",
-  "updatedAt": "2026-12-18T02:34:34.435Z",
+  "updatedAt": "2026-12-19T02:27:27.154Z",
   "count": 60,
   "judgments": [
-    {
-      "id": "94c9fa19-4528-4157-9f7c-23ecb12fdd34",
-      "caseNo": "WA-21NCvC-87-11/2024",
-      "jurisdiction": "HC",
-      "court": "High Court",
-      "title": "SYARUL EMA RENA BINTI ABU SAMAH v AZAM BIN BAKI, KETUA PESURUHJAYA SURUHANJAYA PENCEGAHAN RASUAH MALAYSIA & ors",
-      "parties": [
-        {
-          "label": "PLAINTIF",
-          "names": [
-            "SYARUL EMA RENA BINTI ABU SAMAH"
-          ]
-        },
-        {
-          "label": "DEFENDAN",
-          "names": [
-            "AZAM BIN BAKI, KETUA PESURUHJAYA SURUHANJAYA PENCEGAHAN RASUAH MALAYSIA",
-            "Suruhanjaya Pencegahan Rasuah Malaysia (SPRM)",
-            "Kerajaan Malaysia"
-          ]
-        }
-      ],
-      "catchwords": "Undang-Undang Perlembagaan – Kebebasan diri – Tangkapan konstruktif – Hak berunding dengan pengamal undang-undang pilihan – Perkara 5(3) dan 8(1) Perlembagaan Persekutuan – Kuasa penyiasatan dan pemeriksaan lisan di bawah seksyen 30 Akta Suruhanjaya Pencegahan Rasuah Malaysia 2009 – Perbezaan antara hak konsultasi dan hak diwakili peguam sepanjang pemeriksaan – Penafian akses kepada peguam tanpa justifikasi mencukupi – Keperlembagaan subseksyen 28A(3), (8) dan (9) Kanun Tatacara Jenayah – Prinsip perkadaran – Perbezaan antara ketidaksahan tindakan pegawai dengan ketidaksahan perundangan – Relif deklaratori – Tuntutan dibenarkan sebahagian – Tiada perintah mengenai kos.",
-      "judge": "YA Dato' Mahazan Binti Mat Taib",
-      "coram": [],
-      "dateOfResult": "2026-12-15",
-      "dateOfFiling": "2026-12-17",
-      "docs": [
-        {
-          "documentId": "4a722c05-3b6c-4ba7-9757-ea1f59b22009",
-          "name": "Alasan Penghakiman",
-          "preparedBy": "",
-          "category": "",
-          "pdfUrl": "https://efs.kehakiman.gov.my/EFSWeb/DocDownloader.aspx?DocumentID=4a722c05-3b6c-4ba7-9757-ea1f59b22009&Inline=true"
-        }
-      ]
-    },
     {
       "id": "866d8774-c38f-4883-afef-e433f3574b6a",
       "caseNo": "K-09-302-11/2024",
@@ -292,6 +255,43 @@
       ]
     },
     {
+      "id": "771daeb4-be18-416b-ad4a-260a0a373042",
+      "caseNo": "JA-45A-76-09/2023",
+      "jurisdiction": "HC",
+      "court": "High Court",
+      "title": "Pendakwa Raya v VIKUESHWARAN NAIDU A/L SAMINATHAN & ors",
+      "parties": [
+        {
+          "label": "PENDAKWA RAYA",
+          "names": [
+            "Pendakwa Raya"
+          ]
+        },
+        {
+          "label": "TERTUDUH",
+          "names": [
+            "VIKUESHWARAN NAIDU A/L SAMINATHAN",
+            "VENU KRIS NATH A/L PATIVAN",
+            "NAVEEIN A/L ELAM SERAN"
+          ]
+        }
+      ],
+      "catchwords": "Criminal Law — Dangerous Drugs Act 1952 — Section 39B(1)(a) — Trafficking in 1928.6 grams of Cannabis — Joint charge against three accused read with section 34 of the Penal Code — Drugs found in paper bag in front passenger footwell of car — Whether prima facie case made out against each accused — Whether position of each accused to be considered separately — OKT1 and OKT3 acquitted and discharged without defence being called; OKT2 called upon to enter his defence Criminal Law — Dangerous Drugs Act 1952 — Possession — Custody, control and knowledge — Driver of car — Car key found on driver — Bag containing drugs brought into car by another accused — Drugs concealed in opaque bag — Driver not seen handling bag — Prosecution conceding reliance on proximity alone — Whether proximity sufficient to establish possession — Whether presumption under section 37(d) arose against driver — Possession not proved against OKT1 Criminal Law — Dangerous Drugs Act 1952 — Possession — Accused standing outside car when drugs brought in — Cautioned statement under section 37B tendered through investigating officer — Investigating officer agreeing that statement contained no element of fabrication and was consistent with investigation — Whether mere presence at scene established custody, control or knowledge — No prima facie case against OKT3 Criminal Law — Dangerous Drugs Act 1952 — Presumptions — Sections 37(d) and 37(da) — Accused seen carrying bag containing drugs into car — Possession and knowledge presumed under section 37(d) — Trafficking founded on direct evidence of carrying and transporting within section 2 — Whether rule against double presumptions infringed — No double presumption; prima facie case of trafficking made out against OKT2 Criminal Law — Penal Code — Section 34 — Common intention — No evidence of prior communication or pre-arranged plan — Mobile telephones of accused not seized or examined — Whether possession by one accused attributable to co-accused — Common intention not proved against OKT1 and OKT3 Criminal Procedure — Close of prosecution case — Section 180 of the Criminal Procedure Code — Maximum evaluation — Trafficking not made out against driver of car — Whether driver ought to be called to enter defence on lesser charge of possession under section 6 or section 39A(2) of the Dangerous Drugs Act 1952 — Whether defence may be called to fill gaps in prosecution case — Defence not called on lesser charge Criminal Procedure — Charge — Amendment — Section 158 of the Criminal Procedure Code — Joint charge read with section 34 of the Penal Code — Two of three accused acquitted at close of prosecution case — Whether reference to common intention could be maintained against remaining accused — Reference to section 34 deleted Evidence — Witness — Credibility — Raiding officer — Observation at night from 40 to 50 metres — Police report omitting that accused was seen carrying bag — Bag recovered immediately from footwell of seat entered by accused — Whether omission destroyed credibility of raiding officer — Omission not fatal at prima facie stage Evidence — Chain of custody — Drug exhibits — Movement of exhibits from raiding officer to investigating officer, chemist and exhibit storekeeper — Whether identity and weight of drugs proved — Whether chemist’s evidence to be accepted — Chain of custody unbroken",
+      "judge": "YA Tuan Avinder Singh Gill a/l Ranjit Singh",
+      "coram": [],
+      "dateOfResult": "2026-12-07",
+      "dateOfFiling": "2026-12-18",
+      "docs": [
+        {
+          "documentId": "8297a8f5-31b3-4f17-bb13-cee753a8eb78",
+          "name": "Alasan Penghakiman",
+          "preparedBy": "",
+          "category": "",
+          "pdfUrl": "https://efs.kehakiman.gov.my/EFSWeb/DocDownloader.aspx?DocumentID=8297a8f5-31b3-4f17-bb13-cee753a8eb78&Inline=true"
+        }
+      ]
+    },
+    {
       "id": "971f9c19-acf7-499e-9fee-d6f4d8bef1a5",
       "caseNo": "02(f)-37-08/2025(W)",
       "jurisdiction": "FC",
@@ -429,49 +429,6 @@
       ]
     },
     {
-      "id": "42cb7948-c536-4ba7-a199-08393d5fdde6",
-      "caseNo": "WA-22NCvC-221-04/2021",
-      "jurisdiction": "HC",
-      "court": "High Court",
-      "title": "THIRTEEN WINGS SDN BHD & ors v HEINEKEN MALAYSIA BERHAD & ors",
-      "parties": [
-        {
-          "label": "PLAINTIF",
-          "names": [
-            "THIRTEEN WINGS SDN BHD",
-            "ASHWIN KUMAR KANDIAH",
-            "ASTRIKE SDN BHD",
-            "AXCEND SDN BHD",
-            "TURBO BOOZE SDN BHD",
-            "HOPS SDN BHD"
-          ]
-        },
-        {
-          "label": "DEFENDAN",
-          "names": [
-            "HEINEKEN MALAYSIA BERHAD",
-            "HEINEKEN MARKETING MALAYSIA BERHAD",
-            "Carlsberg Brewery Malaysia Berhad",
-            "Carlsberg Marketing Sdn. Bhd"
-          ]
-        }
-      ],
-      "catchwords": "Contract Law – Commercial sponsorship and outlet agreements – Formation and enforceability of contract – Conditional proposal – Management approval and execution of supplemental agreement – Intention to create legal relations – Previous course of dealing – Privity of contract – Separate corporate personality – Economic duress – Repudiation and substitution of contractual obligations – Breach of exclusivity requirements – Failure to achieve sales targets – Election, affirmation, waiver and estoppel – Notices to remedy – Wrongful withholding of sponsorship payments – Wrongful termination of agreement. Competition Law – Competition Act 2010, sections 2, 4, 10 and 64(1) – Right of private action without prior finding of infringement by Malaysia Competition Commission – Single economic enterprise – Relevant market – Market dominance – Abuse of dominant position – Anti-competitive vertical agreements – Exclusivity arrangements – Tying and bundling – Discriminatory trading conditions – Price fixing and concerted practices – Insufficiency of evidence establishing statutory infringements. Evidence and Damages – Burden and standard of proof – Admissions during cross-examination – Adverse inference – Evidential weight of expert testimony – Causation and proof of actual loss – Anticipated contractual incentives – Consequential losses – Nominal damages – Reimbursement of sponsorship – Counterclaim for anticipated loss of profits – Set-off. Decision – Suit 221 dismissed in its entirety – Suit 781 allowed in part against Second Defendant – Judgment sum of RM1,281,504.80 – Counterclaim and set-off dismissed – Interest and costs.",
-      "judge": "YA Dato' Mahazan Binti Mat Taib",
-      "coram": [],
-      "dateOfResult": "2026-12-03",
-      "dateOfFiling": "2026-12-17",
-      "docs": [
-        {
-          "documentId": "d857fa47-02f2-4b16-9cc8-94d9b5018eeb",
-          "name": "Alasan Penghakiman",
-          "preparedBy": "",
-          "category": "",
-          "pdfUrl": "https://efs.kehakiman.gov.my/EFSWeb/DocDownloader.aspx?DocumentID=d857fa47-02f2-4b16-9cc8-94d9b5018eeb&Inline=true"
-        }
-      ]
-    },
-    {
       "id": "e40de68f-5f93-4219-a90b-1593a47f5528",
       "caseNo": "T-05(SH)-235-05/2024",
       "jurisdiction": "COA",
@@ -543,76 +500,6 @@
           "preparedBy": "",
           "category": "",
           "pdfUrl": "https://efs.kehakiman.gov.my/EFSWeb/DocDownloader.aspx?DocumentID=aa7dfc1f-7fb5-4c47-a3d1-b4cc3862b068&Inline=true"
-        }
-      ]
-    },
-    {
-      "id": "e5f112a1-9249-4f16-9fcc-7941d2aa0d6e",
-      "caseNo": "JA-24F-204-07/2026",
-      "jurisdiction": "HC",
-      "court": "High Court",
-      "title": "POON OWI LEE v TAN CHERN SIEN",
-      "parties": [
-        {
-          "label": "PEMOHON",
-          "names": [
-            "POON OWI LEE"
-          ]
-        },
-        {
-          "label": "RESPONDEN",
-          "names": [
-            "TAN CHERN SIEN"
-          ]
-        }
-      ],
-      "catchwords": "Bidang Undang-Undang &amp; Peruntukan: Penzahiran Dokumen (Discovery of Documents), Aturan 24 Kaedah 3, 7 &amp; 8 Kaedah-Kaedah Mahkamah 2012, Aturan 92 Kaedah 4 Kaedah-Kaedah Mahkamah 2012, Seksyen 77 Akta Membaharui Undang-Undang (Perkahwinan dan Penceraian) 1976 [Akta 164], Seksyen 103 Akta Keterangan 1950. Isu Undang-Undang &amp; Prinsip Utama: Pemikiran kemudian (Afterthought), Tidak perlu (Wholly unnecessary), Peralihan beban pembuktian (Shifting burden of proof), Ujian kemampuan dan keperluan (Means and needs test), Ekspedisi memancing (Fishing expedition), Penyalahgunaan proses mahkamah (Abuse of court process), Alasan samar-samar (Vague reasons). Jenis Prosiding &amp; Relif: Saman Pemula, Nafkah sementara, Notis Permohonan (Lampiran 9), Kos dalam kausa (Costs in the cause), Permohonan ditolak.",
-      "judge": "YA Tuan Mohamad Haldar bin Abdul Aziz",
-      "coram": [],
-      "dateOfResult": "2026-12-01",
-      "dateOfFiling": "2026-12-17",
-      "docs": [
-        {
-          "documentId": "c30cf13d-3493-4dce-aa4b-3a7e53a87b51",
-          "name": "Alasan Penghakiman",
-          "preparedBy": "",
-          "category": "",
-          "pdfUrl": "https://efs.kehakiman.gov.my/EFSWeb/DocDownloader.aspx?DocumentID=c30cf13d-3493-4dce-aa4b-3a7e53a87b51&Inline=true"
-        }
-      ]
-    },
-    {
-      "id": "33cc5c92-6eea-4b40-b03f-4929d12bceb7",
-      "caseNo": "WA-22NCvC-4-01/2025",
-      "jurisdiction": "HC",
-      "court": "High Court",
-      "title": "LIM ZHAO QI v LIM CHANG CHING",
-      "parties": [
-        {
-          "label": "PLAINTIF",
-          "names": [
-            "LIM ZHAO QI"
-          ]
-        },
-        {
-          "label": "DEFENDAN",
-          "names": [
-            "LIM CHANG CHING"
-          ]
-        }
-      ],
-      "catchwords": "Accordingly, I enter judgment for the Plaintiff against the Defendant, as Administrator of the estate of Lim Tong Yong @ Lim Tong Yaim, deceased, to be paid out of the assets of the estate, for: (a) RM3,900,000.00 (Ringgit Malaysia Three Million Nine Hundred Thousand Only (the 1st Loan and the 2nd Loan); (b)RM578,879.38 (the Financial Assistance, credit card payments); (c)RMB369,836.63 (the Financial Assistance, WeChat/Alipay payments), or its Ringgit equivalent at the date of payment; (d)Interest at 5% per annum on the judgment sums from 2 January 2025 to the date of judgment, and at 5% per annum from the date of judgment to the date of full settlement; (e) Costs of RM40,000.00 to the Plaintiff and paid out of the estate; and I would add this. The Defendant is the sole administrator of the estate and owes duties to the beneficiaries. Nothing in this judgment requires her to act otherwise than in accordance with her grant. She is bound to pay the just debts of the Deceased, and these are just debts. Finally, I wish to record the Court&#039;s appreciation to learned counsel for the Plaintiff and the Defendant for their assistance throughout the trial. The matter was argued with skill, courtesy and professionalism, and the Court has derived substantial assistance from the comprehensive written submissions presented by both sides.",
-      "judge": "YA Tuan Nixon Anak Kennedy Kumbong",
-      "coram": [],
-      "dateOfResult": "2026-12-01",
-      "dateOfFiling": "2026-12-17",
-      "docs": [
-        {
-          "documentId": "e908bf03-a282-4cd8-a589-a14bdc549f9f",
-          "name": "Alasan Penghakiman",
-          "preparedBy": "",
-          "category": "",
-          "pdfUrl": "https://efs.kehakiman.gov.my/EFSWeb/DocDownloader.aspx?DocumentID=e908bf03-a282-4cd8-a589-a14bdc549f9f&Inline=true"
         }
       ]
     },
@@ -696,6 +583,41 @@
       ]
     },
     {
+      "id": "69dad47e-f408-4512-b944-5495a530f84f",
+      "caseNo": "NA-45SOM-6-11/2026",
+      "jurisdiction": "HC",
+      "court": "High Court",
+      "title": "Pendakwa Raya v ENDI BIN MAJID",
+      "parties": [
+        {
+          "label": "PENDAKWA RAYA",
+          "names": [
+            "Pendakwa Raya"
+          ]
+        },
+        {
+          "label": "TERTUDUH",
+          "names": [
+            "ENDI BIN MAJID"
+          ]
+        }
+      ],
+      "catchwords": "The extent of reduction on account of a plea of guilty would be between ¼ and 1/3 of what otherwise would have been the sentence.",
+      "judge": "YA Tuan Mohd Azhar Bin Othman",
+      "coram": [],
+      "dateOfResult": "2026-11-30",
+      "dateOfFiling": "2026-12-18",
+      "docs": [
+        {
+          "documentId": "a50ac8f8-cf01-4e7b-b660-d7a55756e0f7",
+          "name": "Alasan Penghakiman",
+          "preparedBy": "",
+          "category": "",
+          "pdfUrl": "https://efs.kehakiman.gov.my/EFSWeb/DocDownloader.aspx?DocumentID=a50ac8f8-cf01-4e7b-b660-d7a55756e0f7&Inline=true"
+        }
+      ]
+    },
+    {
       "id": "dea70589-d537-4ee5-b1ac-a47c6a9dc06f",
       "caseNo": "W-01(A)-340-07/2025",
       "jurisdiction": "COA",
@@ -731,76 +653,6 @@
           "preparedBy": "YA Dato' Amarjeet Singh a/l Serjit Singh",
           "category": "Sebulat Suara (Unanimous)",
           "pdfUrl": "https://efs.kehakiman.gov.my/EFSWeb/DocDownloader.aspx?DocumentID=c3d396a4-4605-422e-a5cd-95adf7f8df28&Inline=true"
-        }
-      ]
-    },
-    {
-      "id": "4f4fd9c5-8845-4a2a-a97c-903f1d77c1b9",
-      "caseNo": "JA-44-111-10/2026",
-      "jurisdiction": "HC",
-      "court": "High Court",
-      "title": "SANIZAM BIN BACHOK v Pendakwa Raya",
-      "parties": [
-        {
-          "label": "PEMOHON",
-          "names": [
-            "SANIZAM BIN BACHOK"
-          ]
-        },
-        {
-          "label": "RESPONDEN",
-          "names": [
-            "Pendakwa Raya"
-          ]
-        }
-      ],
-      "catchwords": "PROSEDUR JENAYAH: Rayuan – Rekod rayuan – Kelewatan penyediaan – Permohonan supaya rayuan dibenarkan dan perayu dilepaskan dan dibebaskan atas alasan rekod rayuan tidak lengkap – Nota keterangan belum disempurnakan semasa permohonan difailkan – Rekod rayuan dilengkapkan sebelum pendengaran rayuan – Sama ada prejudis dinilai pada tarikh permohonan difailkan atau pada masa rayuan didengar – Sama ada pemohon dinafikan peluang mengemukakan rayuan sepenuhnya – Sama ada berlaku kegagalan keadilan – Sama ada kelewatan pentadbiran dengan sendirinya mewajarkan pelepasan dan pembebasan tanpa penilaian merit rayuan – Kanun Tatacara Jenayah, ss. 307, 308 &amp; 316 UNDANG-UNDANG PERLEMBAGAAN: Kebebasan asasi – Hak kepada rayuan yang adil – Akses kepada rekod prosiding – Kelewatan penyediaan rekod rayuan – Sama ada ketiadaan rekod yang bersifat sementara menjejaskan hak kepada rayuan yang adil – Sama ada terdapat keterangan pemohon dilayan secara berbeza atau tidak sama rata – Perlembagaan Persekutuan, per. 5 &amp; 8",
-      "judge": "YA Dato' Abdul Fareed bin Abdul Gafoor",
-      "coram": [],
-      "dateOfResult": "2026-11-22",
-      "dateOfFiling": "2026-12-17",
-      "docs": [
-        {
-          "documentId": "0ac2d89e-9c8f-400b-8955-9b611c3b5908",
-          "name": "Alasan Penghakiman",
-          "preparedBy": "",
-          "category": "",
-          "pdfUrl": "https://efs.kehakiman.gov.my/EFSWeb/DocDownloader.aspx?DocumentID=0ac2d89e-9c8f-400b-8955-9b611c3b5908&Inline=true"
-        }
-      ]
-    },
-    {
-      "id": "e1d4b873-85c5-412b-831b-d9ea626a3488",
-      "caseNo": "JA-44-112-10/2026",
-      "jurisdiction": "HC",
-      "court": "High Court",
-      "title": "NOR YAZID KHAIRI BIN MOHAMAD NOOR v Pendakwa Raya",
-      "parties": [
-        {
-          "label": "PEMOHON",
-          "names": [
-            "NOR YAZID KHAIRI BIN MOHAMAD NOOR"
-          ]
-        },
-        {
-          "label": "RESPONDEN",
-          "names": [
-            "Pendakwa Raya"
-          ]
-        }
-      ],
-      "catchwords": "PROSEDUR JENAYAH: Rayuan – Rekod rayuan – Kelewatan penyediaan – Permohonan supaya rayuan dibenarkan dan perayu dilepaskan dan dibebaskan atas alasan rekod rayuan tidak lengkap – Nota keterangan belum disempurnakan semasa permohonan difailkan – Rekod rayuan dilengkapkan sebelum pendengaran rayuan – Sama ada prejudis dinilai pada tarikh permohonan difailkan atau pada masa rayuan didengar – Sama ada pemohon dinafikan peluang mengemukakan rayuan sepenuhnya – Sama ada berlaku kegagalan keadilan – Sama ada kelewatan pentadbiran dengan sendirinya mewajarkan pelepasan dan pembebasan tanpa penilaian merit rayuan – Kanun Tatacara Jenayah, ss. 307, 308 &amp; 316 UNDANG-UNDANG PERLEMBAGAAN: Kebebasan asasi – Hak kepada rayuan yang adil – Akses kepada rekod prosiding – Kelewatan penyediaan rekod rayuan – Sama ada ketiadaan rekod yang bersifat sementara menjejaskan hak kepada rayuan yang adil – Sama ada terdapat keterangan pemohon dilayan secara berbeza atau tidak sama rata – Perlembagaan Persekutuan, per. 5 &amp; 8",
-      "judge": "YA Dato' Abdul Fareed bin Abdul Gafoor",
-      "coram": [],
-      "dateOfResult": "2026-11-22",
-      "dateOfFiling": "2026-12-17",
-      "docs": [
-        {
-          "documentId": "e98f0dd0-a0a4-4bf1-9414-92661f7e5361",
-          "name": "Alasan Penghakiman",
-          "preparedBy": "",
-          "category": "",
-          "pdfUrl": "https://efs.kehakiman.gov.my/EFSWeb/DocDownloader.aspx?DocumentID=e98f0dd0-a0a4-4bf1-9414-92661f7e5361&Inline=true"
         }
       ]
     },
@@ -922,41 +774,75 @@
       ]
     },
     {
-      "id": "1d28615c-3a77-4217-bc40-6e7544ea9c0c",
-      "caseNo": "JA-22NCvC-122-07/2026",
+      "id": "cfc30995-e017-4845-97f3-c43219c7692f",
+      "caseNo": "JA-22NCvC-36-03/2023",
       "jurisdiction": "HC",
       "court": "High Court",
-      "title": "YUWARAJAN A/L VELLISAMAY & ors v ANG HUA TONG & ors",
+      "title": "LU JUN v COUNTRY GARDEN PACIFICVIEW SDN. BHD.",
       "parties": [
         {
           "label": "PLAINTIF",
           "names": [
-            "YUWARAJAN A/L VELLISAMAY",
-            "SUNMUGAM A/L RAMASAMY",
-            "TAN KIAN LEONG"
+            "LU JUN"
           ]
         },
         {
           "label": "DEFENDAN",
           "names": [
-            "ANG HUA TONG",
-            "WONG AH TAI",
-            "NEO MUI LUAN"
+            "COUNTRY GARDEN PACIFICVIEW SDN. BHD."
           ]
         }
       ],
-      "catchwords": "Civil Procedure – Determination of questions of law or construction – Disputed material facts – Suitability for determination without trial – Order 14A Rules of Court 2012 – Contract – Sale and purchase agreement – Shortfall in land area – Qualified title – Lump sum purchase price – Exclusion clause – Special Condition No. 1 – Whether prevailing over contractual warranties – Validity of exclusion clause – Section 29 Contracts Act 1950 – Misrepresentation – Fraud not particularised – Order 18 rule 12 Rules of Court 2012 – Restitution – Unjust enrichment – Valid contractual basis – Refund of purchase price, stamp duty and registration fees – Entitlement",
+      "catchwords": "CONTRACT: Misrepresentation - Sale and purchase of housing units - Representations by developer&#039;s marketing agent - Whether developer bound by agent&#039;s representations - Whether representations made before execution of sale and purchase agreements - Whether untrue - Whether induced purchaser&#039;s consent - Representations on future facilities and MM2H - Whether statements of existing fact - Contracts Act 1950, ss. 18, 19, 191 CONTRACT: Undue influence - Purchaser unable to read English - Whether developer in position to dominate purchaser&#039;s will - Whether contract unfairly disadvantageous - Non est factum - Contracts Act 1950, s. 16 LIMITATION: Contract - Claim to rescind sale and purchase agreements and refund of moneys paid - Accrual of cause of action - Whether time ran from execution of agreements - Whether postponed until discovery - Delay - Whether rescission barred - Limitation Act 1953, ss. 6(1)(a), 29, 32 CONTRACT: Specific performance - Counterclaim by developer - Purchaser&#039;s failure to pay balance purchase price - Delivery of vacant possession - Absence of Controller&#039;s written certification - Whether vacant possession validly delivered - Whether deeming provision operated - Specific Relief Act 1950, s. 19 - Housing Development (Control and Licensing) Regulations 1989, Schedule H, cls. 27, 28 CONTRACT: Late payment charges - Instalments charged on dates in agreement with third party, not under Third Schedule - No progress notices proved - Whether late payment charges proved - Damages in lieu of specific performance - Housing Development (Control and Licensing) Regulations 1989, Schedule H, cl. 10(1) EVIDENCE: Documents - Substitution of documents during trial by leave of court - Letters from National Housing Department - Makers not called - Admissibility - Whether documents may be relied on for dates and terms only",
+      "judge": "YA Dr Noradura Binti Hamzah",
+      "coram": [],
+      "dateOfResult": "2026-11-17",
+      "dateOfFiling": "2026-12-18",
+      "docs": [
+        {
+          "documentId": "120e0cf2-9838-4d3d-a63f-091117be61ce",
+          "name": "Alasan Penghakiman",
+          "preparedBy": "",
+          "category": "",
+          "pdfUrl": "https://efs.kehakiman.gov.my/EFSWeb/DocDownloader.aspx?DocumentID=120e0cf2-9838-4d3d-a63f-091117be61ce&Inline=true"
+        }
+      ]
+    },
+    {
+      "id": "10abe29d-1f9d-4d78-b8a8-da3d75b56a4c",
+      "caseNo": "JA-22C-4-06/2026",
+      "jurisdiction": "HC",
+      "court": "High Court",
+      "title": "JIANGXI CAPITAL INSURANCE EQUIPMENT GROUP CO. LTD & ors v COUNTRY GARDEN PACIFICVIEW SDN. BHD. & ors",
+      "parties": [
+        {
+          "label": "PLAINTIF",
+          "names": [
+            "JIANGXI CAPITAL INSURANCE EQUIPMENT GROUP CO. LTD",
+            "WANG JIANRONG"
+          ]
+        },
+        {
+          "label": "DEFENDAN",
+          "names": [
+            "COUNTRY GARDEN PACIFICVIEW SDN. BHD.",
+            "COUNTRY GARDEN DANGA BAY SDN. BHD.",
+            "CNQC ENGINEERING & CONSTRUCTION (M) SDN. BHD."
+          ]
+        }
+      ],
+      "catchwords": "Civil procedure — Judgment in default of appearance — Setting aside — Service at registered office — Whether plaintiff obliged to enquire of solicitors who acted in earlier proceedings — Whether judgment regular — Whether uncalculated deduction for backcharges and fines raises triable issue — Whether counterclaim a ground for setting aside",
       "judge": "YA Dr Noradura Binti Hamzah",
       "coram": [],
       "dateOfResult": "2026-11-15",
       "dateOfFiling": "2026-12-18",
       "docs": [
         {
-          "documentId": "4a648670-5eb9-4c14-969d-a34d20c91bce",
+          "documentId": "276ffedc-65e0-4a3e-aa1c-93a8701569ce",
           "name": "Alasan Penghakiman",
           "preparedBy": "",
           "category": "",
-          "pdfUrl": "https://efs.kehakiman.gov.my/EFSWeb/DocDownloader.aspx?DocumentID=4a648670-5eb9-4c14-969d-a34d20c91bce&Inline=true"
+          "pdfUrl": "https://efs.kehakiman.gov.my/EFSWeb/DocDownloader.aspx?DocumentID=276ffedc-65e0-4a3e-aa1c-93a8701569ce&Inline=true"
         }
       ]
     },
@@ -1000,37 +886,83 @@
       ]
     },
     {
-      "id": "7cc2c9eb-8a06-4157-8a28-4eb0f9665a5b",
-      "caseNo": "JA-28NCC-115-05/2026",
+      "id": "1d28615c-3a77-4217-bc40-6e7544ea9c0c",
+      "caseNo": "JA-22NCvC-122-07/2026",
       "jurisdiction": "HC",
       "court": "High Court",
-      "title": "CHINA COMMUNICATIONS CONSTRUCTION COMPANY (M) SDN. BHD. v YASHBUILD CONSTRUCTION SDN. BHD.",
+      "title": "YUWARAJAN A/L VELLISAMAY & ors v ANG HUA TONG & ors",
       "parties": [
         {
-          "label": "PEMPETISYEN",
+          "label": "PLAINTIF",
           "names": [
-            "CHINA COMMUNICATIONS CONSTRUCTION COMPANY (M) SDN. BHD."
+            "YUWARAJAN A/L VELLISAMAY",
+            "SUNMUGAM A/L RAMASAMY",
+            "TAN KIAN LEONG"
+          ]
+        },
+        {
+          "label": "DEFENDAN",
+          "names": [
+            "ANG HUA TONG",
+            "WONG AH TAI",
+            "NEO MUI LUAN"
+          ]
+        }
+      ],
+      "catchwords": "Civil Procedure – Determination of questions of law or construction – Disputed material facts – Suitability for determination without trial – Order 14A Rules of Court 2012 – Contract – Sale and purchase agreement – Shortfall in land area – Qualified title – Lump sum purchase price – Exclusion clause – Special Condition No. 1 – Whether prevailing over contractual warranties – Validity of exclusion clause – Section 29 Contracts Act 1950 – Misrepresentation – Fraud not particularised – Order 18 rule 12 Rules of Court 2012 – Restitution – Unjust enrichment – Valid contractual basis – Refund of purchase price, stamp duty and registration fees – Entitlement",
+      "judge": "YA Dr Noradura Binti Hamzah",
+      "coram": [],
+      "dateOfResult": "2026-11-15",
+      "dateOfFiling": "2026-12-18",
+      "docs": [
+        {
+          "documentId": "4a648670-5eb9-4c14-969d-a34d20c91bce",
+          "name": "Alasan Penghakiman",
+          "preparedBy": "",
+          "category": "",
+          "pdfUrl": "https://efs.kehakiman.gov.my/EFSWeb/DocDownloader.aspx?DocumentID=4a648670-5eb9-4c14-969d-a34d20c91bce&Inline=true"
+        }
+      ]
+    },
+    {
+      "id": "76ec2247-8ae4-4aa6-9726-7190a8e8ae14",
+      "caseNo": "JA-24NCC-14-04/2024",
+      "jurisdiction": "HC",
+      "court": "High Court",
+      "title": "Choy Chye Hua & ors v Baylor Kuok Khoon Howe & ors",
+      "parties": [
+        {
+          "label": "PEMOHON",
+          "names": [
+            "Choy Chye Hua",
+            "Kuek Mui Yoke, Victoria"
           ]
         },
         {
           "label": "RESPONDEN",
           "names": [
-            "YASHBUILD CONSTRUCTION SDN. BHD."
+            "Baylor Kuok Khoon Howe",
+            "Lee Chew Yong",
+            "Ken-Vest Sdn. Bhd.",
+            "Prestico Sdn. Bhd.",
+            "Midas Merge Sdn. Bhd.",
+            "Unified Vision Sdn. Bhd.",
+            "Impact Graphics Sdn. Bhd."
           ]
         }
       ],
-      "catchwords": "COMPANIES AND CORPORATIONS: Winding up – Creditor&#039;s petition – Inability to pay debts – Statutory notice of demand – Sum demanded certified by respondent and admitted in its pleadings in pending civil suit – Petitioner claiming larger sum in civil suit – Whether admitted sum bona fide disputed on substantial grounds – Whether presumption of inability to pay debts arose and was rebutted – Companies Act 2016, ss 465(1)(e), 466(1)(a) &amp; 466(2) COMPANIES AND CORPORATIONS: Winding up – Opposition to petition – Pending civil suit and counterclaim – Counterclaim exceeding petition debt – Facts of counterclaim not set out in affidavit – Whether counterclaim or pending civil suit a bar to petition – Whether petition an abuse of process of court COMPANIES AND CORPORATIONS: Winding up – Service of statutory notice and petition – Registered office found locked and unattended – Documents affixed to gate of registered office – Whether service valid – Whether bare denial of receipt sufficient – Companies Act 2016, ss 46(2) &amp; 466(1)(a) – Companies (Winding-Up) Rules 1972, r 25(1) COMPANIES AND CORPORATIONS: Winding up – Procedure – Answer to petition filed instead of affidavit in opposition – Advertisement of petition – Time for filing affidavit in reply – Whether any irregularity caused substantial injustice – Companies (Winding-Up) Rules 1972, rr 24, 30 &amp; 194(1) EVIDENCE: Admissions – Statements in pleadings in separate civil suit between same parties – Whether may be proved against party making them in winding-up proceedings – Evidence Act 1950, ss 17, 18 &amp; 21",
+      "catchwords": "CIVIL PROCEDURE: Discovery - Specific discovery - Bank statements - Oppression action - Court Expert unable to verify whether directors&#039; remuneration was actually disbursed - Whether bank statements relevant and necessary - Whether application too wide - Whether delay fatal - Whether application an abuse of process - Rules of Court 2012, O. 24 r. 7",
       "judge": "YA Dr Noradura Binti Hamzah",
       "coram": [],
-      "dateOfResult": "2026-11-10",
-      "dateOfFiling": "2026-12-17",
+      "dateOfResult": "2026-11-11",
+      "dateOfFiling": "2026-12-18",
       "docs": [
         {
-          "documentId": "346b7114-6345-4197-9b89-f19a2b0f8d1e",
+          "documentId": "496acab0-b052-40e1-88c9-ec9612a2da31",
           "name": "Alasan Penghakiman",
           "preparedBy": "",
           "category": "",
-          "pdfUrl": "https://efs.kehakiman.gov.my/EFSWeb/DocDownloader.aspx?DocumentID=346b7114-6345-4197-9b89-f19a2b0f8d1e&Inline=true"
+          "pdfUrl": "https://efs.kehakiman.gov.my/EFSWeb/DocDownloader.aspx?DocumentID=496acab0-b052-40e1-88c9-ec9612a2da31&Inline=true"
         }
       ]
     },
@@ -1074,40 +1006,125 @@
       ]
     },
     {
-      "id": "f023a5c7-89a7-4777-a75c-203298ee30d7",
-      "caseNo": "TA-12B-8-03/2026",
+      "id": "88ea195f-f265-4614-9522-fd035cdf2ee9",
+      "caseNo": "PA-24NCC-25-07/2026",
       "jurisdiction": "HC",
       "court": "High Court",
-      "title": "MUHAMAD SHUKRI BIN SALLEH & ors v MUHAMAD SYAFIQ BIN SALLEH & ors",
+      "title": "TEOH PENG HEONG & SONS SDN BHD & ors v KORLIM HOLDING SDN BHD & ors",
       "parties": [
         {
-          "label": "PERAYU",
+          "label": "PEMOHON",
           "names": [
-            "MUHAMAD SHUKRI BIN SALLEH",
-            "ZANITA BINTI ISMAIL"
+            "TEOH PENG HEONG & SONS SDN BHD",
+            "LEONG KOK CHENG CORPORATION SDN BHD",
+            "LIM SIAK YU SDN BHD",
+            "LIM HUN TONG @ LIM YANG TO",
+            "LIM SONG BENG",
+            "LIM SONG HOOI",
+            "TEOH BEE NEE",
+            "TEOH HOOI NEE",
+            "TEOH REN JIE",
+            "TEOH TEIK KEE",
+            "TEOH TEIK LIN",
+            "TEOH TEIK TOE",
+            "TEOH TEIK WAI",
+            "TEOH YEW NEE",
+            "LEONG KOK CHENG @ LEONG KOK HENG",
+            "LEONG YIN SEI @ LEONG OON BOON",
+            "DATO' TEOH TEIK JIN",
+            "DATIN POON LEE FAH"
           ]
         },
         {
           "label": "RESPONDEN",
           "names": [
-            "MUHAMAD SYAFIQ BIN SALLEH",
-            "MUHAMMAD FAIRUZ ISWADI BIN JAFRI",
-            "HARUN BIN ABDUL HAMID"
+            "KORLIM HOLDING SDN BHD",
+            "LIM PEAK SUAN SENDIRIAN BERHAD",
+            "LIM PIAK CHIANG HOLDING SDN BHD",
+            "LEONG LIM MENG @ LIM YANG MENG",
+            "TOH WHUI LIMITED",
+            "KOR HAN THONG",
+            "LIM PEAK SUAN",
+            "POH CHUNG KIAK",
+            "KOR KHENG THENG",
+            "YAM SHIH MIN",
+            "RAYMOND LOH HONG CHOON",
+            "ONG PANG WEI",
+            "LIM PAIK YONG",
+            "HEAH THENG CHYE",
+            "SUNGEI BONGKOH ESTATE SDN BHD"
           ]
         }
       ],
-      "catchwords": "Tort — Negligence — Road traffic accident — Motorcycle colliding into vehicles stationary on road shoulder — Conflicting versions of how accident occurred — Trial judge unable to decide which version more probable — Whether liability could nonetheless be apportioned — Whether fault established on either version — Failure to place warning device behind stationary vehicles — Failure to keep proper lookout and safe distance — Apportionment of 50:50 — Whether plainly wrong — Evidence Act 1950 ss 101 &amp; 103 Tort — Negligence — Pillion rider — Innocent passenger — Whether entitled to recover 100% from defendants — Whether innocent passenger rule answers claim for contribution between tortfeasors Tort — Contribution between tortfeasors — Defendants claiming contribution from co-plaintiff rider towards damages payable to his pillion passenger — Whether distinct cause of action — Elements to be pleaded and proved — Whether finding of contributory negligence establishes rider&#039;s liability to pillion passenger — Set-off — Mutuality — Civil Law Act 1956 ss 10(1)(c), 10(2), 12(1) &amp; 12(3) Civil Procedure — Counterclaim — Contribution — Counterclaim against plaintiff as vehicle for contribution claim — Whether notice under O 16 r 8 available — Content required of counterclaim used in place of O 16 notice — Whether nature and grounds of contribution claim pleaded — Whether contribution issue tried as separate issue — Whether appellate court should remit or allow amendment — Rules of Court 2012 O 15 r 2, O 16 rr 1, 4, 7 &amp; 8, O 18 rr 7 &amp; 12 Civil Procedure — Third party proceedings — Contribution between co-defendants — No notice under O 16 r 8 issued — Apportionment of liability between defendants — Rules of Court 2012 O 16 r 8 Damages — Personal injuries — Overlapping injuries — Future medical, care and travelling costs — Principles of appellate intervention",
-      "judge": "YA Tuan Yusrin Faidz bin Yusoff",
+      "catchwords": "Whether 60th OGM is valid. If invalid, whether it could be validated under section 582 Companies Act 2016. Alternatively, whether Court could order for 60th OGM to be called, held and convened under section 314 of Companies Act 2016. Whether 60th OGM could be deferred in light of pendency of an appeal. Whether deferment of 55th OGM evidences a shared understanding among shareholders that an OGM could be deferred, and therefore the Plaintiffs are estopped from resiling from that understanding. Interpretation of Art. 38, equivalent to Art. 39 of Table A under Companies Ordinance 1940. Whether repealed Companies Ordinance 1940 can be relied upon. Whether members are usurping powers of the Board. Whether Company funds ought to be expended for shareholder disputes.",
+      "judge": "YA Tuan Chan Kheng Hoe",
       "coram": [],
       "dateOfResult": "2026-11-02",
-      "dateOfFiling": "2026-12-17",
+      "dateOfFiling": "2026-12-18",
       "docs": [
         {
-          "documentId": "37381210-10a4-4655-a879-8bc4faab5f8b",
+          "documentId": "a89420f7-8367-4d0d-ba64-d2ee6c254c27",
           "name": "Alasan Penghakiman",
           "preparedBy": "",
           "category": "",
-          "pdfUrl": "https://efs.kehakiman.gov.my/EFSWeb/DocDownloader.aspx?DocumentID=37381210-10a4-4655-a879-8bc4faab5f8b&Inline=true"
+          "pdfUrl": "https://efs.kehakiman.gov.my/EFSWeb/DocDownloader.aspx?DocumentID=a89420f7-8367-4d0d-ba64-d2ee6c254c27&Inline=true"
+        }
+      ]
+    },
+    {
+      "id": "a188d28e-999a-45ce-9804-c8894ac024d0",
+      "caseNo": "PA-24NCC-26-07/2026",
+      "jurisdiction": "HC",
+      "court": "High Court",
+      "title": "SUNGEI BONGKOH ESTATE SDN BHD & ors v TEOH PENG HEONG & SONS SDN BHD & ors",
+      "parties": [
+        {
+          "label": "PEMOHON",
+          "names": [
+            "SUNGEI BONGKOH ESTATE SDN BHD",
+            "KORLIM HOLDING SDN BHD",
+            "LIM PEAK SUAN SENDIRIAN BERHAD",
+            "LIM PIAK CHIANG HOLDING SDN BHD",
+            "TOH WHUI LIMITED",
+            "LEONG LIM MENG @ LIM YANG MENG"
+          ]
+        },
+        {
+          "label": "RESPONDEN",
+          "names": [
+            "TEOH PENG HEONG & SONS SDN BHD",
+            "Leong Kok Cheng Corporation Sdn Bhd",
+            "Lim Siak Yu Sdn Bhd",
+            "LIM SONG BENG",
+            "Lim Hun Tong @ Lim Yang To",
+            "LIM SONG HOOI",
+            "TEOH TEIK LIN",
+            "Teoh Teik Toe",
+            "Teoh Teik Wai",
+            "TEOH BEE NEE",
+            "Teoh Hooi Nee",
+            "TEOH REN JIE",
+            "Teoh Teik Kee",
+            "TEOH YEW NEE",
+            "LEONG KOK CHENG @ LEONG KOK HENG",
+            "Teoh Teik Jin",
+            "POON LEE FAH",
+            "Leong Yin Sei @ Leong Oon Boon"
+          ]
+        }
+      ],
+      "catchwords": "Whether 60th OGM is valid. If invalid, whether it could be validated under section 582 Companies Act 2016. Alternatively, whether Court could order for 60th OGM to be called, held and convened under section 314 of Companies Act 2016. Whether 60th OGM could be deferred in light of pendency of an appeal. Whether deferment of 55th OGM evidences a shared understanding among shareholders that an OGM could be deferred, and therefore the Plaintiffs are estopped from resiling from that understanding. Interpretation of Art. 38, equivalent to Art. 39 of Table A under Companies Ordinance 1940. Whether repealed Companies Ordinance 1940 can be relied upon. Whether members are usurping powers of the Board. Whether Company funds ought to be expended for shareholder disputes.",
+      "judge": "YA Tuan Chan Kheng Hoe",
+      "coram": [],
+      "dateOfResult": "2026-11-02",
+      "dateOfFiling": "2026-12-18",
+      "docs": [
+        {
+          "documentId": "ebca9ccd-7a74-4aab-9429-34296cf2ccc9",
+          "name": "Alasan Penghakiman",
+          "preparedBy": "",
+          "category": "",
+          "pdfUrl": "https://efs.kehakiman.gov.my/EFSWeb/DocDownloader.aspx?DocumentID=ebca9ccd-7a74-4aab-9429-34296cf2ccc9&Inline=true"
         }
       ]
     },
@@ -1236,42 +1253,6 @@
       ]
     },
     {
-      "id": "bf1edd6a-393f-441d-99ef-ad9d426e3cf1",
-      "caseNo": "DA-45A-4-02/2021",
-      "jurisdiction": "HC",
-      "court": "High Court",
-      "title": "Pendakwa Raya & ors v NIK MUHAMMAD MUSLIM BIN NIK ABDUL HALIM",
-      "parties": [
-        {
-          "label": "PENDAKWA RAYA",
-          "names": [
-            "Pendakwa Raya",
-            "[Pendakwa Raya]"
-          ]
-        },
-        {
-          "label": "TERTUDUH",
-          "names": [
-            "NIK MUHAMMAD MUSLIM BIN NIK ABDUL HALIM"
-          ]
-        }
-      ],
-      "catchwords": "BICARA PENUH – JENAYAH - Seksyen 39B(1)(a) Akta Dadah Berbahaya 1952 - Seksyen 180 Kanun Tatacara jenayah - Seksyen 180(4) Kanun Tatacara Jenayah - Sama ada pihak pendakwaan berjaya membuktikan suatu kes prima facie terhadap tertuduh pada akhir kes pendakwaan – Sama ada penilaian maksimum ke atas keterangan saksi-saksi pendakwaan untuk melihat sama ada satu kes prima facie telah berjaya dibuktikan oleh pihak pendakwaan -",
-      "judge": "YA Tuan Mohd Rosli bin Yusoff",
-      "coram": [],
-      "dateOfResult": "2026-11-01",
-      "dateOfFiling": "2026-12-17",
-      "docs": [
-        {
-          "documentId": "81394d34-10e6-495b-b53a-ff113b7f24fe",
-          "name": "Alasan Penghakiman",
-          "preparedBy": "",
-          "category": "",
-          "pdfUrl": "https://efs.kehakiman.gov.my/EFSWeb/DocDownloader.aspx?DocumentID=81394d34-10e6-495b-b53a-ff113b7f24fe&Inline=true"
-        }
-      ]
-    },
-    {
       "id": "2e5316b3-9ea4-4219-88db-6c2fcc55c209",
       "caseNo": "01(f)-26-08/2024(B)",
       "jurisdiction": "FC",
@@ -1309,6 +1290,78 @@
           "preparedBy": "YA Dato' Seri Vazeer Alam bin Mydin Meera",
           "category": "Majoriti",
           "pdfUrl": "https://efs.kehakiman.gov.my/EFSWeb/DocDownloader.aspx?DocumentID=78f31f27-ee51-48dd-b614-87f0ab5e05e2&Inline=true"
+        }
+      ]
+    },
+    {
+      "id": "3d663923-4b15-470c-be63-227518ffade5",
+      "caseNo": "WA-29PB-2104-11/2024",
+      "jurisdiction": "HC",
+      "court": "High Court",
+      "title": "KETUA PENGARAH JABATAN INSOLVENSI MALAYSIA v DATUK MICHAEL TING SIE PING",
+      "parties": [
+        {
+          "label": "PEMIUTANG PENGHAKIMAN",
+          "names": [
+            "KETUA PENGARAH JABATAN INSOLVENSI MALAYSIA"
+          ]
+        },
+        {
+          "label": "PENGHUTANG PENGHAKIMAN",
+          "names": [
+            "DATUK MICHAEL TING SIE PING"
+          ]
+        }
+      ],
+      "catchwords": "Insolvency – Bankruptcy – Appeal against decision of Senior Assistant Registrar dismissing application for discharge of deceased bankrupt – Application by administrator of deceased bankrupt’s estate for Director General of Insolvency to issue certificate of discharge – Sections 33A and 33B(2A)(c) Insolvency Act 1967 – Deceased bankrupt – Removal of creditors’ right to object to discharge – Whether exclusion of creditors’ objection renders discharge mandatory – Discretion of Director General of Insolvency to issue certificate of discharge – Whether Director General of Insolvency had unlawfully exercised, fettered or deferred his discretion – Locus standi of personal representative of deceased bankrupt to challenge the conduct of Director General of Insolvency – Whether the Court may compel the Director General of Insolvency to exercise his discretionary power in a particular manner – Whether mandamus may be issued to compel discharge within a specified timeframe – Whether the Court may order automatic discharge in default of compliance – Whether ongoing examination and discovery proceedings and appointment of special manager justified deferral of discharge – Whether the Court may substitute its own discretion for that of the Director General of Insolvency – Whether the exercise of discretion warranted judicial intervention.",
+      "judge": "YA Puan Ku Hayati binti Ku Haron",
+      "coram": [],
+      "dateOfResult": "2026-10-28",
+      "dateOfFiling": "2026-12-18",
+      "docs": [
+        {
+          "documentId": "cee60937-8167-477b-bea3-05d5acc34fc6",
+          "name": "Alasan Penghakiman",
+          "preparedBy": "",
+          "category": "",
+          "pdfUrl": "https://efs.kehakiman.gov.my/EFSWeb/DocDownloader.aspx?DocumentID=cee60937-8167-477b-bea3-05d5acc34fc6&Inline=true"
+        }
+      ]
+    },
+    {
+      "id": "2b505374-f518-4873-aa52-b093af2d58a5",
+      "caseNo": "CB-23NCvC-4-11/2021",
+      "jurisdiction": "HC",
+      "court": "High Court",
+      "title": "SHARIFFA SABRINA BINTI SYED AKIL v AZEMI BIN KASIM & ors",
+      "parties": [
+        {
+          "label": "PLAINTIF",
+          "names": [
+            "SHARIFFA SABRINA BINTI SYED AKIL"
+          ]
+        },
+        {
+          "label": "DEFENDAN",
+          "names": [
+            "AZEMI BIN KASIM",
+            "CHONG CHIN YEN",
+            "LEXUS INTEGRATED WOOD PANEL SDN BHD"
+          ]
+        }
+      ],
+      "catchwords": "TORT: Trespass to land – Timber extraction works under lesen pemindah – Plaintiff&#039;s surveyor found road encroached about 6.0 square metres onto Plaintiff&#039;s land – Survey done unilaterally without notice to Defendants – Defendants&#039; evidence that road was a pre-existing estate road which they merely cleared and used with estate owner&#039;s permission – Forestry Department field team reported no encroachment – Whether Plaintiff proved Defendants entered upon her land and formed the road – Burden of proof – Evidence Act 1950, ss 101–103. TORT: Nuisance – Negligence – Crossing works over Sungai Kenoi – Branches and saplings laid in stream bed for bulldozer to cross – River turned turbid – Stop-work instruction by Forestry Department – Mitigation and clean-up carried out – Whether turbidity amounted to pollution – Whether interference was substantial or merely transitory and minimal – Whether turbidity amounted to actionable private nuisance – Whether Plaintiff proved damage caused by breach of duty – Whether negligence actionable without proof of damage. TORT: Causation – Flooding of café car park after heavy rain about ten and a half months after works ceased – No hydrological or expert evidence – Car park beside a different river and on land not belonging to Plaintiff – Area historically prone to landslides, mud floods and flash floods – Whether Defendants&#039; works caused or contributed to the floods – Whether unpleaded flood and losses could be considered. DAMAGES: Special damages – Loss of sales, cost of river mitigation works, diminution in value, future loss, loss of concept and loss of enjoyment – No primary documents, quotations or valuation evidence – River and river reserve vested in State – Whether special damages specifically pleaded and strictly proved – Whether private landowner may claim cost of works to public river – Whether permanent injunction available. ADMINISTRATIVE LAW: Private action in tort – Allegation that EIA approval and State Planning Committee permission were required – Cancellation of licence on grounds of public interest and other factors – Whether Plaintiff may enforce public law obligations or question grant of licences and permits in private action – Whether cancellation caused by breach of licence conditions. EQUITY: Unclean hands – Plaintiff operating commercial restaurant on agricultural land in breach of express condition of land – Whether doctrine bars common law claim arising from title rather than use of land – Whether unlawful conduct merely incidental to wrong complained of – National Land Code, s 118. DEFAMATION: Libel – Facebook posts by environmental activist alleging illegal logging without approvals, use of royal name, entry into forest reserves and greed – Publication, reference and defamatory meaning – Natural and ordinary meaning – Justification – Valid licence and conditional JPS approval in place – Licensed land was private land and not forest reserve – Whether defamatory imputations proved true in substance – Whether s 8 of the Defamation Act 1957 assisted – Fair comment not pleaded – Whether statements were comment or assertions of fact – Whether defamation caused cancellation of licence – Special damages not proved – General damages of RM100,000.00 – Removal of posts and injunction – Whether published apology should be ordered – Defamation Act 1957, s 8. EVIDENCE: Witness statement of party who did not testify – Whether evidence when not adopted on oath or tendered for cross-examination – Laboratory report tendered through witness who neither took nor analysed samples – Weight – Evidence of independent public officer on subpoena.",
+      "judge": "YA Tuan Kuldeep Kumar a/l Jamna Dass",
+      "coram": [],
+      "dateOfResult": "2026-10-26",
+      "dateOfFiling": "2026-12-18",
+      "docs": [
+        {
+          "documentId": "af5a03f4-3369-4ff2-b7dc-6b9b2cf8ea7d",
+          "name": "Alasan Penghakiman",
+          "preparedBy": "",
+          "category": "",
+          "pdfUrl": "https://efs.kehakiman.gov.my/EFSWeb/DocDownloader.aspx?DocumentID=af5a03f4-3369-4ff2-b7dc-6b9b2cf8ea7d&Inline=true"
         }
       ]
     },
@@ -1383,73 +1436,142 @@
       ]
     },
     {
-      "id": "2e94a4fe-7424-4e7c-b3dd-701be902db33",
-      "caseNo": "DA-42JSKS-9-08/2025",
+      "id": "9b294603-00bc-4724-b0c8-6b923e579f49",
+      "caseNo": "KB-45A-22-10/2024",
       "jurisdiction": "HC",
       "court": "High Court",
-      "title": "TENGKU MD FARIS BIN TENGKU HAMZAH v Pendakwa Raya & ors",
+      "title": "Pendakwa Raya v MUHAMMAD FAIZ BIN NOR ALAM",
       "parties": [
         {
-          "label": "PERAYU",
+          "label": "PENDAKWA RAYA",
           "names": [
-            "TENGKU MD FARIS BIN TENGKU HAMZAH"
+            "Pendakwa Raya"
           ]
         },
         {
-          "label": "RESPONDEN",
+          "label": "TERTUDUH",
           "names": [
-            "Pendakwa Raya",
-            "[Pendakwa Raya]"
+            "MUHAMMAD FAIZ BIN NOR ALAM"
           ]
         }
       ],
-      "catchwords": "• Undang-undang Jenayah – Kesalahan seksual terhadap kanak-kanak – Amang seksual fizikal – Membuatkan kanak-kanak menyentuh bahagian badan tertuduh – Hubungan amanah – Bapa tiri – Akta Kesalahan-Kesalahan Seksual Terhadap Kanak-Kanak 2017 [Akta 792], ss. 14(b), 16(1), 16(2)(a) • Keterangan – Saksi kanak-kanak – Kompetensi saksi kanak-kanak – Keterangan bersumpah – Keterangan tanpa sokongan – Pernyataan terdahulu sebagai sokongan – Kelewatan membuat laporan polis – Percanggahan kecil – Saksi yang amat meyakinkan (unusually convincing) – Akta 792, ss. 17, 18 – Akta Keterangan 1950 [Akta 56], s. 157 • Prosedur Jenayah – Pembelaan alibi – Notis alibi lewat diserahkan – Kelewatan mendedahkan alibi semasa siasatan – Kegagalan mengemukakan alibi dalam pemeriksaan balas – Beban pembuktian – Keraguan munasabah – Kanun Tatacara Jenayah [Akta 593], ss. 112, 173(h), 173(m), 402A • Rayuan Jenayah – Rayuan terhadap sabitan dan hukuman – Peranan mahkamah rayuan – Dapatan kredibiliti saksi oleh hakim bicara – Sama ada sabitan selamat • Hukuman – Amang seksual fizikal oleh penjaga/bapa tiri – Penjara dan sebatan – Perintah kaunseling pemulihan dan pengawasan polis – Kepentingan awam dan pencegahan – Akta 792, ss. 14, 16(1), 26, 27 – Kanun Tatacara Jenayah, s. 183",
-      "judge": "YA Tuan Haji Azhar Bin Mokhtar",
+      "catchwords": "Undang-undang Jenayah — Akta Dadah Berbahaya 1952, s. 37(da)(vi) dan 39B(1)(a) — Pengedaran dadah Cannabis seberat 1,957 gram — Sama ada identiti, jenis dan berat dadah serta rantaian keterangan barang kes telah dibuktikan — Sama ada OKT mempunyai jagaan, kawalan dan pengetahuan terhadap dadah — Sama ada anggapan pengedaran berjaya dipatahkan Keterangan — Barang kes dan keterangan forensik — Ketiadaan beg plastik hitam dikemukakan di Mahkamah — Ketiadaan kesan cap jari yang sempurna — Sama ada keadaan tersebut menjejaskan kes Pendakwaan Keterangan — Akta Keterangan 1950, s. 114(g) — Kegagalan memanggil saksi material — Anggapan bertentangan — Kesan saksi ditawarkan kepada Pembelaan dan memberikan keterangan sebagai SD3 — Sama ada berlaku penyembunyian keterangan material Prosedur Jenayah — Kanun Tatacara Jenayah, s. 402A — Pembelaan alibi — Pertikaian lokasi tangkapan di alamat yang sama — Sama ada merupakan pembelaan alibi atau pertikaian fakta — Keperluan mengemukakan notis alibi Keterangan — Penilaian pembelaan — Pemikiran terkemudian (afterthought) dan penafian semata-mata (bare denial) — Sama ada asas pembelaan telah dikemukakan semasa pemeriksaan balas — Kesan kegagalan mengemukakan rakaman percakapan beramaran dan ketiadaan laporan polis Keterangan — Akta Keterangan 1950, s. 145 dan 155(c) — Kebolehpercayaan saksi — Saksi berkepentingan — Keperluan penilaian secara berhati-hati dan keterangan sokongan (corroboration) — Percanggahan material — Kesan kegagalan mencabar kredibiliti SD3 melalui prosiding impeachment",
+      "judge": "YA Tuan Darmafikri bin Abu Adam",
       "coram": [],
-      "dateOfResult": "2026-10-20",
-      "dateOfFiling": "2026-12-17",
+      "dateOfResult": "2026-10-21",
+      "dateOfFiling": "2026-12-18",
       "docs": [
         {
-          "documentId": "62958012-82ab-4e80-a8e6-ab00a04fe036",
+          "documentId": "55940116-5cec-4aa0-9d5f-fc5396fb6d85",
           "name": "Alasan Penghakiman",
           "preparedBy": "",
           "category": "",
-          "pdfUrl": "https://efs.kehakiman.gov.my/EFSWeb/DocDownloader.aspx?DocumentID=62958012-82ab-4e80-a8e6-ab00a04fe036&Inline=true"
+          "pdfUrl": "https://efs.kehakiman.gov.my/EFSWeb/DocDownloader.aspx?DocumentID=55940116-5cec-4aa0-9d5f-fc5396fb6d85&Inline=true"
         }
       ]
     },
     {
-      "id": "233c91c9-2d11-49ee-96ae-48c30e9cea30",
-      "caseNo": "WA-25-394-11/2024",
+      "id": "e6049a6b-a9e8-469b-ac3c-e61e2e0be64f",
+      "caseNo": "KB-45A-22-10/2024",
       "jurisdiction": "HC",
       "court": "High Court",
-      "title": "PARKLAND CITY SDN BHD v Ketua Pengarah Hasil Dalam Negeri",
+      "title": "Pendakwa Raya v MUHAMMAD FAIZ BIN NOR ALAM",
       "parties": [
         {
-          "label": "PEMOHON",
+          "label": "PENDAKWA RAYA",
           "names": [
-            "PARKLAND CITY SDN BHD"
+            "Pendakwa Raya"
+          ]
+        },
+        {
+          "label": "TERTUDUH",
+          "names": [
+            "MUHAMMAD FAIZ BIN NOR ALAM"
+          ]
+        }
+      ],
+      "catchwords": "Undang-undang Jenayah — Akta Dadah Berbahaya 1952, s. 37(da)(vi) dan 39B(1)(a) — Pengedaran dadah Cannabis seberat 1,957 gram — Sama ada identiti, jenis dan berat dadah serta rantaian keterangan barang kes telah dibuktikan — Sama ada OKT mempunyai jagaan, kawalan dan pengetahuan terhadap dadah — Sama ada anggapan pengedaran berjaya dipatahkan Keterangan — Barang kes dan keterangan forensik — Ketiadaan beg plastik hitam dikemukakan di Mahkamah — Ketiadaan kesan cap jari yang sempurna — Sama ada keadaan tersebut menjejaskan kes Pendakwaan Keterangan — Akta Keterangan 1950, s. 114(g) — Kegagalan memanggil saksi material — Anggapan bertentangan — Kesan saksi ditawarkan kepada Pembelaan dan memberikan keterangan sebagai SD3 — Sama ada berlaku penyembunyian keterangan material Prosedur Jenayah — Kanun Tatacara Jenayah, s. 402A — Pembelaan alibi — Pertikaian lokasi tangkapan di alamat yang sama — Sama ada merupakan pembelaan alibi atau pertikaian fakta — Keperluan mengemukakan notis alibi Keterangan — Penilaian pembelaan — Pemikiran terkemudian (afterthought) dan penafian semata-mata (bare denial) — Sama ada asas pembelaan telah dikemukakan semasa pemeriksaan balas — Kesan kegagalan mengemukakan rakaman percakapan beramaran dan ketiadaan laporan polis Keterangan — Akta Keterangan 1950, s. 145 dan 155(c) — Kebolehpercayaan saksi — Saksi berkepentingan — Keperluan penilaian secara berhati-hati dan keterangan sokongan (corroboration) — Percanggahan material — Kesan kegagalan mencabar kredibiliti SD3 melalui prosiding impeachment",
+      "judge": "YA Tuan Darmafikri bin Abu Adam",
+      "coram": [],
+      "dateOfResult": "2026-10-21",
+      "dateOfFiling": "2026-12-18",
+      "docs": [
+        {
+          "documentId": "3a605df4-2ffd-477c-aa90-7954705cbd46",
+          "name": "Alasan Penghakiman",
+          "preparedBy": "",
+          "category": "",
+          "pdfUrl": "https://efs.kehakiman.gov.my/EFSWeb/DocDownloader.aspx?DocumentID=3a605df4-2ffd-477c-aa90-7954705cbd46&Inline=true"
+        }
+      ]
+    },
+    {
+      "id": "7b33a9d7-2da8-4157-91aa-a27330e96098",
+      "caseNo": "JB-45A-21-12/2021",
+      "jurisdiction": "HC",
+      "court": "High Court",
+      "title": "Pendakwa Raya v LOW HAI INN",
+      "parties": [
+        {
+          "label": "PENDAKWA RAYA",
+          "names": [
+            "Pendakwa Raya"
+          ]
+        },
+        {
+          "label": "TERTUDUH",
+          "names": [
+            "LOW HAI INN"
+          ]
+        }
+      ],
+      "catchwords": "Sehubungan itu, menurut seksyen 180(2) Kanun Tatacara Jenayah, OKT, Low Hai Inn, dilepaskan dan dibebaskan daripada pertuduhan tersebut tanpa dipanggil untuk membela diri.",
+      "judge": "YA Datuk Zamri Bin Bakar",
+      "coram": [],
+      "dateOfResult": "2026-10-18",
+      "dateOfFiling": "2026-12-18",
+      "docs": [
+        {
+          "documentId": "e87477c4-4651-4e4f-8d02-0b8f0a72b6c4",
+          "name": "Alasan Penghakiman",
+          "preparedBy": "",
+          "category": "",
+          "pdfUrl": "https://efs.kehakiman.gov.my/EFSWeb/DocDownloader.aspx?DocumentID=e87477c4-4651-4e4f-8d02-0b8f0a72b6c4&Inline=true"
+        }
+      ]
+    },
+    {
+      "id": "32c22494-95c2-4952-8484-58de8847d029",
+      "caseNo": "BA-42JSKS-1-01/2026",
+      "jurisdiction": "HC",
+      "court": "High Court",
+      "title": "MOHAMAD HAZIZUL ALI BIN HASSAN ALI v Pendakwa Raya",
+      "parties": [
+        {
+          "label": "PERAYU",
+          "names": [
+            "MOHAMAD HAZIZUL ALI BIN HASSAN ALI"
           ]
         },
         {
           "label": "RESPONDEN",
           "names": [
-            "Ketua Pengarah Hasil Dalam Negeri"
+            "Pendakwa Raya"
           ]
         }
       ],
-      "catchwords": "Judicial review — Income Tax Act 1967 — Section 91(1) and section 91(3) — Director General of Inland Revenue — Notices of assessment — Year of assessment 2018 and additional assessment for YA 2019 — Investment deduction — Income Tax (Deduction for Investment in an Approved Production Project) Rules 2011 — Rule 167 — Interpretation and application of statutory provisions — Whether the Applicant was entitled to claim the full investment deduction — Whether the assessment for YA 2018 was time-barred — Fraud, wilful default or negligence — Availability of alternative statutory remedy — Special Commissioners of Income Tax — Section 99 of the ITA 1967 — Exhaustion of domestic remedies — Whether the existence of an alternative remedy precluded judicial review — Whether exceptional circumstances, excess of jurisdiction or abuse of statutory power had been established — Distinction between judicial review and statutory appeal — Application dismissed —",
-      "judge": "YA Dato' Azizan bin Md. Arshad",
+      "catchwords": "Rayuan atas sabitan dan hukuman oleh Perayu –seksyen 377C Kanun Keseksaan (Akta 574)-Keterangan Mangsa ‘unsually convincing’- laporan pemeriksaan doktor yang tidak menjumpai kesan koyakan kerana pemeriksaan telah dibuat selepas lebih kurang 3 minggu dari tarikh kejadian- jenayah melibatkan kanak-kanak- keterangan mangsa melibatkan patung anatomi - OKT merupakan seorang individu di dalam rangka hubungan amanah- perbuatan liwat dan luar tabii- rakaman CCTV yang tidak menunjukan gambaran sebenar tempat kejadian- seksyen 64 Akta Keterangan 1950 samada rakaman CCTV tersebut adalah ‘primary’ atau ‘secondary evidence’- adakah pembelaan Berjaya mewujudkan keraguan di luar munasabah- seksyen 26 dan 27 Akta Kesalahan-Kesalahan Seksual Terhadap Kanak-Kanak 2017 pembelaan hanyalah bare denial dan after thought.",
+      "judge": "YA Puan Suriyati Hasimah binti Mohd Hashim",
       "coram": [],
-      "dateOfResult": "2026-10-19",
-      "dateOfFiling": "2026-12-17",
+      "dateOfResult": "2026-10-12",
+      "dateOfFiling": "2026-12-18",
       "docs": [
         {
-          "documentId": "a02f252c-f889-44b9-b08c-08e1ee1cb4de",
+          "documentId": "47933328-125f-4dca-9ede-84b52bd32b73",
           "name": "Alasan Penghakiman",
           "preparedBy": "",
           "category": "",
-          "pdfUrl": "https://efs.kehakiman.gov.my/EFSWeb/DocDownloader.aspx?DocumentID=a02f252c-f889-44b9-b08c-08e1ee1cb4de&Inline=true"
+          "pdfUrl": "https://efs.kehakiman.gov.my/EFSWeb/DocDownloader.aspx?DocumentID=47933328-125f-4dca-9ede-84b52bd32b73&Inline=true"
         }
       ]
     },
@@ -1487,41 +1609,6 @@
           "preparedBy": "",
           "category": "",
           "pdfUrl": "https://efs.kehakiman.gov.my/EFSWeb/DocDownloader.aspx?DocumentID=1be5cfef-3dff-4e94-9855-f3a7946d564e&Inline=true"
-        }
-      ]
-    },
-    {
-      "id": "2f1e7290-dc84-4597-932d-d1ad7a291b3f",
-      "caseNo": "BA-45A-168-12/2022",
-      "jurisdiction": "HC",
-      "court": "High Court",
-      "title": "Pendakwa Raya v FAUZANA BINTI MOHAMAD SAINAN",
-      "parties": [
-        {
-          "label": "PENDAKWA RAYA",
-          "names": [
-            "Pendakwa Raya"
-          ]
-        },
-        {
-          "label": "TERTUDUH",
-          "names": [
-            "FAUZANA BINTI MOHAMAD SAINAN"
-          ]
-        }
-      ],
-      "catchwords": "OKT dituduh di bawah seksyen 39B(1)(a) Akta Dadah Berbahaya 1952 (ADB) – OKT ditangkap semasa membawa dadah yang disorok di dalam ruangan yang telah diubah suai di dalam bagasi merah yang telah diberikan oleh teman lelakinya bernama Alex di KLIA- OKT tidak mempunyai pengetahuan terhadap kandungan dadah di dalam bagasi merah tersebut- OKT dipanggil untuk membela diri- pihak pembelaan untuk menimbulkan keraguan terhadap prima facie kes yang berjaya dibukitkan oleh pendakwaan- doktrin wilful blindness bukan pembelaan- OKT gagal untuk mencabar anggapan pemilikan di bawah anggpan seksyen 37(d) ADB 1952- OKT disabit di atas pertuduhan dan dihukum di bawah seksyen 39B(2) ADB 1952.",
-      "judge": "YA Puan Suriyati Hasimah binti Mohd Hashim",
-      "coram": [],
-      "dateOfResult": "2026-10-01",
-      "dateOfFiling": "2026-12-17",
-      "docs": [
-        {
-          "documentId": "e04d4d35-d052-4d02-9e91-1414278f2e92",
-          "name": "Alasan Penghakiman",
-          "preparedBy": "",
-          "category": "",
-          "pdfUrl": "https://efs.kehakiman.gov.my/EFSWeb/DocDownloader.aspx?DocumentID=e04d4d35-d052-4d02-9e91-1414278f2e92&Inline=true"
         }
       ]
     },
@@ -2133,41 +2220,6 @@
           "preparedBy": "YAA Datuk Seri Abu Bakar Bin Jais",
           "category": "Minoriti/Dissenting",
           "pdfUrl": "https://efs.kehakiman.gov.my/EFSWeb/DocDownloader.aspx?DocumentID=ba3781fd-b80c-4f23-8b7c-b3818119525a&Inline=true"
-        }
-      ]
-    },
-    {
-      "id": "430dca6a-12db-421f-843d-e3b7875a5768",
-      "caseNo": "WA-12BNCvC-9-02/2026",
-      "jurisdiction": "HC",
-      "court": "High Court",
-      "title": "MALTON DEVELOPMENT SDN BHD v CHAH CHIANG TECK",
-      "parties": [
-        {
-          "label": "PERAYU",
-          "names": [
-            "MALTON DEVELOPMENT SDN BHD"
-          ]
-        },
-        {
-          "label": "RESPONDEN",
-          "names": [
-            "CHAH CHIANG TECK"
-          ]
-        }
-      ],
-      "catchwords": "Rayuan terhadap keputusan Hakim Mahkamah Sesyen yang menolak tuntutan balas oleh Defendan. Mahkamah berpendapat terdapat kesilapan keterangan dan kegagalan menilai keterangan secara kehakiman - Mahkamah ini wajar campurtangan dengan dapatan Hakim Mahkamah Sesyen - Rayuan dibenarkan.",
-      "judge": "YA Tuan Roslan bin Mat Nor",
-      "coram": [],
-      "dateOfResult": "2026-06-24",
-      "dateOfFiling": "2026-12-17",
-      "docs": [
-        {
-          "documentId": "1b88eddf-5a39-4361-b852-330605d6a0f3",
-          "name": "Alasan Penghakiman",
-          "preparedBy": "",
-          "category": "",
-          "pdfUrl": "https://efs.kehakiman.gov.my/EFSWeb/DocDownloader.aspx?DocumentID=1b88eddf-5a39-4361-b852-330605d6a0f3&Inline=true"
         }
       ]
     },
