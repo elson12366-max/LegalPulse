@@ -1,76 +1,41 @@
 {
   "source": "Malaysia E-Judgment Portal (ejudgment.kehakiman.gov.my)",
-  "updatedAt": "2026-12-22T04:03:13.555Z",
+  "updatedAt": "2026-12-23T03:28:48.077Z",
   "count": 60,
   "judgments": [
     {
-      "id": "fbeb8d50-fce7-42ca-8dd9-95936357e1e0",
-      "caseNo": "WA-44-128-08/2026",
+      "id": "44faaff7-e87a-4d82-84b5-92706db6ebb0",
+      "caseNo": "WA-45A-55-07/2024",
       "jurisdiction": "HC",
       "court": "High Court",
-      "title": "MOHD FIKRI BIN MOHD RAZALI v Pendakwa Raya",
+      "title": "Pendakwa Raya & ors v LING JUN HAO",
       "parties": [
         {
-          "label": "PEMOHON",
+          "label": "PENDAKWA RAYA",
           "names": [
-            "MOHD FIKRI BIN MOHD RAZALI"
+            "Pendakwa Raya",
+            "[Timbalan Pendakwa Raya (TPR), Jabatan Peguam Negara]"
           ]
         },
         {
-          "label": "RESPONDEN",
+          "label": "TERTUDUH",
           "names": [
-            "Pendakwa Raya"
+            "LING JUN HAO"
           ]
         }
       ],
-      "catchwords": "Enclosure 1 is a Notice of Motion dated 20.08.2026. By it the Applicant, Mohd Fikri bin Mohd Razali, invokes the inherent jurisdiction of this Court (and also refers to section 4 of the Criminal Procedure Code (Act 593) (“CPC”) and article 5(1) of the Federal Constitution). He seeks, in substance, an order that the charge against him under section 292(a) of the Penal Code (Act 574) in the Kuala Lumpur Magistrates’ Court, Criminal Trial No. WA-83JS-102-03/2026, be set aside and struck out, and that he be discharged and acquitted. The motion also seeks a stay of the Magistrates’ Court proceedings pending its disposal. Having considered the affidavits, the written submissions of both parties, the oral submissions at the hearing and the authorities cited, I dismissed Enclosure 1.",
+      "catchwords": "The Accused, Ling Jun Hao, is charged with trafficking in 3,554.6 grams of methamphetamine, an offence under section 39B(1)(a) of the Dangerous Drugs Act 1952 (&quot;DDA&quot;), punishable under section 39B(2). At the close of the Prosecution&#039;s case, I found that the Prosecution had not made out a prima facie case. I therefore ordered the Accused to be acquitted and discharged under section 180(2) of the Criminal Procedure Code (&quot;CPC&quot;) without calling for his defence.",
       "judge": "YA Datuk Aslam Bin Zainuddin",
       "coram": [],
-      "dateOfResult": "2026-12-20",
-      "dateOfFiling": "2026-12-22",
+      "dateOfResult": "2026-12-14",
+      "dateOfFiling": "2026-12-23",
       "docs": [
         {
-          "documentId": "25b5fa44-8cb4-4fb9-bf07-d46418623f37",
+          "documentId": "46e598b7-8f57-4c92-8c77-8738d30362d1",
           "name": "Alasan Penghakiman",
           "preparedBy": "",
           "category": "",
-          "pdfUrl": "https://efs.kehakiman.gov.my/EFSWeb/DocDownloader.aspx?DocumentID=25b5fa44-8cb4-4fb9-bf07-d46418623f37&Inline=true"
-        }
-      ]
-    },
-    {
-      "id": "b1d4b3de-87d5-4ad3-98d5-bb52b65746e4",
-      "caseNo": "NA-22NCvC-22-03/2025",
-      "jurisdiction": "HC",
-      "court": "High Court",
-      "title": "NEXUS COMMODITIES SDN BHD v L Q GLOBAL SDN BHD & ors",
-      "parties": [
-        {
-          "label": "PLAINTIF",
-          "names": [
-            "NEXUS COMMODITIES SDN BHD"
-          ]
-        },
-        {
-          "label": "DEFENDAN",
-          "names": [
-            "L Q GLOBAL SDN BHD",
-            "ABAD GAGASAN SDN BHD"
-          ]
-        }
-      ],
-      "catchwords": "This is a claim for damages by a mining subcontractor. It says the main contractor breached its warranty that the land for iron ore mining was lawfully secured from the landowner.",
-      "judge": "YA Puan Roz Mawar binti Rozain",
-      "coram": [],
-      "dateOfResult": "2026-12-20",
-      "dateOfFiling": "2026-12-21",
-      "docs": [
-        {
-          "documentId": "53e1bf56-85ab-426f-b62b-ca9295f63917",
-          "name": "Alasan Penghakiman",
-          "preparedBy": "",
-          "category": "",
-          "pdfUrl": "https://efs.kehakiman.gov.my/EFSWeb/DocDownloader.aspx?DocumentID=53e1bf56-85ab-426f-b62b-ca9295f63917&Inline=true"
+          "pdfUrl": "https://efs.kehakiman.gov.my/EFSWeb/DocDownloader.aspx?DocumentID=46e598b7-8f57-4c92-8c77-8738d30362d1&Inline=true"
         }
       ]
     },
@@ -155,6 +120,111 @@
       ]
     },
     {
+      "id": "d6189cc6-08bd-40f0-9128-d5f844a56fef",
+      "caseNo": "MA-42R(A)-7-12/2025",
+      "jurisdiction": "HC",
+      "court": "High Court",
+      "title": "Ahmad Jamil bin Md Saru v Pendakwa Raya",
+      "parties": [
+        {
+          "label": "PERAYU",
+          "names": [
+            "Ahmad Jamil bin Md Saru"
+          ]
+        },
+        {
+          "label": "RESPONDEN",
+          "names": [
+            "Pendakwa Raya"
+          ]
+        }
+      ],
+      "catchwords": "Criminal Appeal – Appeal against the decision of Sessions Court arising from sixteen (16) corruption charges – Appeal against conviction and sentence - Section 17(a) of the MACC Act 2009 and Section 165 Penal Code – Principles of Appellate intervention – Accused an enforcement officer with the Road Transport Department – Accused of taking bribes in consideration of not taking action against overloaded lorries - Accused found guilty on all charges and was convicted – Sentenced to imprisonment and fined - Whether the Prosecution failed to prove an audit trail to establish the ingredients of the offence – The difference between an audit trail and money trail - Whether the Prosecution’s reliance solely on comparison between the briber’s bank accounts and the accused bank accounts is sufficient – Whether the Prosecution’s reliance that monies deposited into the accused and his nominee’s bank accounts from the briber’s bank account is sufficient - Whether the Investigating Officer failed to carry out a complete investigation on several matters – Whether the investigation was lopsided towards the Prosecution - The Prosecution failed to call the investigating officer who purportedly investigated the accused at the onset - Neither was he offered to the defence - Whether this failure warrants the Court to invoke an adverse inference under section 114g Evidence Act 1950 - The existence of this investigating officer only arose during the defence stage – And it was never put to the Prosecution’s witnesses - Whether the Prosecution had proven their case by calling their relevant witnesses and not obliged to call this witness – Relevancy of the summonses and notices issued by other Road Transport Department officers and not by the accused to the briber’s various lorries - Whether the accused defence was a simple denial – Whether the conviction is safe.",
+      "judge": "YA Datuk Suria Kumar a/l Durairaj Johnson Paul",
+      "coram": [],
+      "dateOfResult": "2026-12-10",
+      "dateOfFiling": "2026-12-23",
+      "docs": [
+        {
+          "documentId": "7f1272e2-db37-43ef-b888-7d27591896ec",
+          "name": "Alasan Penghakiman",
+          "preparedBy": "",
+          "category": "",
+          "pdfUrl": "https://efs.kehakiman.gov.my/EFSWeb/DocDownloader.aspx?DocumentID=7f1272e2-db37-43ef-b888-7d27591896ec&Inline=true"
+        }
+      ]
+    },
+    {
+      "id": "3a809cb1-4372-4997-b176-9190bd327f7a",
+      "caseNo": "MA-42R(A)-8-12/2025",
+      "jurisdiction": "HC",
+      "court": "High Court",
+      "title": "Ahmad Jamil bin Md Saru v Pendakwa Raya",
+      "parties": [
+        {
+          "label": "PERAYU",
+          "names": [
+            "Ahmad Jamil bin Md Saru"
+          ]
+        },
+        {
+          "label": "RESPONDEN",
+          "names": [
+            "Pendakwa Raya"
+          ]
+        }
+      ],
+      "catchwords": "Criminal Appeal – Appeal against the decision of Sessions Court arising from sixteen (16) corruption charges – Appeal against conviction and sentence - Section 17(a) of the MACC Act 2009 and Section 165 Penal Code – Principles of Appellate intervention – Accused an enforcement officer with the Road Transport Department – Accused of taking bribes in consideration of not taking action against overloaded lorries - Accused found guilty on all charges and was convicted – Sentenced to imprisonment and fined - Whether the Prosecution failed to prove an audit trail to establish the ingredients of the offence – The difference between an audit trail and money trail - Whether the Prosecution’s reliance solely on comparison between the briber’s bank accounts and the accused bank accounts is sufficient – Whether the Prosecution’s reliance that monies deposited into the accused and his nominee’s bank accounts from the briber’s bank account is sufficient - Whether the Investigating Officer failed to carry out a complete investigation on several matters – Whether the investigation was lopsided towards the Prosecution - The Prosecution failed to call the investigating officer who purportedly investigated the accused at the onset - Neither was he offered to the defence - Whether this failure warrants the Court to invoke an adverse inference under section 114g Evidence Act 1950 - The existence of this investigating officer only arose during the defence stage – And it was never put to the Prosecution’s witnesses - Whether the Prosecution had proven their case by calling their relevant witnesses and not obliged to call this witness – Relevancy of the summonses and notices issued by other Road Transport Department officers and not by the accused to the briber’s various lorries - Whether the accused defence was a simple denial – Whether the conviction is safe.",
+      "judge": "YA Datuk Suria Kumar a/l Durairaj Johnson Paul",
+      "coram": [],
+      "dateOfResult": "2026-12-10",
+      "dateOfFiling": "2026-12-23",
+      "docs": [
+        {
+          "documentId": "9a1026b8-76d4-4680-b42b-40c767d06538",
+          "name": "Alasan Penghakiman",
+          "preparedBy": "",
+          "category": "",
+          "pdfUrl": "https://efs.kehakiman.gov.my/EFSWeb/DocDownloader.aspx?DocumentID=9a1026b8-76d4-4680-b42b-40c767d06538&Inline=true"
+        }
+      ]
+    },
+    {
+      "id": "7e9a3f0b-5c55-4633-9c8c-e41d7ba74da6",
+      "caseNo": "JA-23CY-1-05/2024",
+      "jurisdiction": "HC",
+      "court": "High Court",
+      "title": "PARAGON EDUCATION SDN BHD v JONG SZE YEE",
+      "parties": [
+        {
+          "label": "PLAINTIF",
+          "names": [
+            "PARAGON EDUCATION SDN BHD"
+          ]
+        },
+        {
+          "label": "DEFENDAN",
+          "names": [
+            "JONG SZE YEE"
+          ]
+        }
+      ],
+      "catchwords": "PROSEDUR SIVIL — Pemindahan prosiding — Mahkamah Tinggi ke Mahkamah Sesyen — Mahkamah bertindak atas inisiatif sendiri — Aturan 57 Kaedah 1A Kaedah-Kaedah Mahkamah 2012 — Tindakan pada peringkat paling awal prosiding — Sama ada adil dan wajar dibicarakan dan dilupuskan di Mahkamah Sesyen — Faktor-faktor — Kepentingan pihak-pihak, perkara dan nilai tuntutan — Sama ada dipenuhi. FITNAH — Libel — Tuntutan ganti rugi — Ganti rugi am adalah &quot;at large&quot; — Pengkuantifikasian ganti rugi am dalam pliding dilarang — Aturan 18 Kaedah 12(1A) Kaedah-Kaedah Mahkamah 2012 — Jumlah RM5,000,000 yang diplid bukan penentu forum — Nilai sebenar tuntutan dalam bidang kuasa Mahkamah Sesyen — Sama ada tindakan wajar dipindahkan. MAHKAMAH — Mahkamah Bawahan — Mahkamah Sesyen — Bidang kuasa sivil — Had bidang kuasa RM1,000,000 — Seksyen 65 Akta Mahkamah Bawahan 1948 — Kuasa memberikan injunksi — Seksyen 65(5) — Tuntutan balas dalam bidang kuasa — Seksyen 66 — Mahkamah Sesyen kompeten melupuskan keseluruhan perkara dalam pertikaian. PROSEDUR SIVIL — Forum conveniens — Kaitan paling nyata dan substansial — Kausa tindakan timbul, defendan bermastautin dan fakta berlaku dalam lokaliti Mahkamah Sesyen — Aturan 57 Kaedah 1(4) Kaedah-Kaedah Mahkamah 2012 — Sama ada Mahkamah Sesyen forum yang sesuai. PROSEDUR SIVIL — Penyalahgunaan proses — Memulakan tindakan di forum yang salah — Tindakan fitnah bernilai sederhana difailkan di Mahkamah Tinggi — Sama ada penyalahgunaan proses mahkamah.",
+      "judge": "YA Puan Manira Binti Mohd Nor",
+      "coram": [],
+      "dateOfResult": "2026-12-10",
+      "dateOfFiling": "2026-12-22",
+      "docs": [
+        {
+          "documentId": "592c8db6-9596-43a0-8397-da49608f30be",
+          "name": "Alasan Penghakiman",
+          "preparedBy": "",
+          "category": "",
+          "pdfUrl": "https://efs.kehakiman.gov.my/EFSWeb/DocDownloader.aspx?DocumentID=592c8db6-9596-43a0-8397-da49608f30be&Inline=true"
+        }
+      ]
+    },
+    {
       "id": "ecfe9f14-138f-4a5d-b752-2cf4effefad6",
       "caseNo": "N-01(NCvC)(A)-171-04/2025",
       "jurisdiction": "COA",
@@ -200,6 +270,78 @@
       ]
     },
     {
+      "id": "6e076275-5bfa-4196-9581-18c77094b5db",
+      "caseNo": "PA-12BNCvC-10-06/2026",
+      "jurisdiction": "HC",
+      "court": "High Court",
+      "title": "PERBADANAN PENGURUSAN PANTAI EMAS RESORT v BHL CONSULTANTS P & F SDN. BHD.",
+      "parties": [
+        {
+          "label": "PERAYU",
+          "names": [
+            "PERBADANAN PENGURUSAN PANTAI EMAS RESORT"
+          ]
+        },
+        {
+          "label": "RESPONDEN",
+          "names": [
+            "BHL CONSULTANTS P & F SDN. BHD."
+          ]
+        }
+      ],
+      "catchwords": "1 . Strata living has become an increasingly significant feature of Malaysia&#039;s urban landscape. As announced by the Minister of Housing and Local Government in April 2025, Malaysia had approximately 2.91 million strata units across 26,334 strata schemes. The growing scale of strata developments is also reflected in the number of disputes arising from their management. In 2024 alone, 10,744 cases were registered with the Tribunal for Strata Management, compared with 5,851 cases in 2021. 2. These figures illustrate the scale of strata living in Malaysia and the challenges involved in managing developments where the interests of numerous proprietors, management bodies, developers and property managers must be accommodated. Disputes may arise over the maintenance, management and administration of common property. Where such disputes cannot be resolved, they may ultimately require determination by the courts. 3. The present appeal is one such dispute.",
+      "judge": "YA Dr Choong Yeow Choy",
+      "coram": [],
+      "dateOfResult": "2026-12-09",
+      "dateOfFiling": "2026-12-23",
+      "docs": [
+        {
+          "documentId": "9382d1ee-000d-4aa3-bbf1-321ad5418c19",
+          "name": "Alasan Penghakiman",
+          "preparedBy": "",
+          "category": "",
+          "pdfUrl": "https://efs.kehakiman.gov.my/EFSWeb/DocDownloader.aspx?DocumentID=9382d1ee-000d-4aa3-bbf1-321ad5418c19&Inline=true"
+        }
+      ]
+    },
+    {
+      "id": "f284208c-cceb-47d9-8507-713a0ce95ef7",
+      "caseNo": "WA-22NCC-901-10/2026",
+      "jurisdiction": "HC",
+      "court": "High Court",
+      "title": "NORUL AINI BINTI ANUAR v EU XIN YEONG & ors",
+      "parties": [
+        {
+          "label": "PLAINTIF",
+          "names": [
+            "NORUL AINI BINTI ANUAR"
+          ]
+        },
+        {
+          "label": "DEFENDAN",
+          "names": [
+            "EU XIN YEONG",
+            "TARAS PROPERTY",
+            "TEOH TI MING"
+          ]
+        }
+      ],
+      "catchwords": "CIVIL PROCEDURE: Injunction – Interlocutory injunction – Application to restrain vendor and landlord from dealing with property and evicting plaintiff – Whether serious issue to be tried – Whether damages adequate remedy – Balance of convenience – Worth of undertaking as to damages – Whether injunction ought to be granted CIVIL PROCEDURE: Jurisdiction and Transfer of proceedings – Transfer from High Court to Sessions Court – Court acting of its own motion – Claim for specific performance of agreement to purchase property valued at RM350,000 – Counterclaim for vacant possession – Whether s 69(a) to be read harmoniously with s 65(1)(c) – Whether bona fide question of title involved – Whether transfer just and appropriate – Rules of Court 2012, O 57 r 1A; Subordinate Courts Act 1948, ss 65(1), 69(a), 70 and 71",
+      "judge": "YA Puan Elaine Yap Chin Gaik",
+      "coram": [],
+      "dateOfResult": "2026-12-09",
+      "dateOfFiling": "2026-12-23",
+      "docs": [
+        {
+          "documentId": "834f67c3-f4eb-42e2-bc11-a6ca4759a7c7",
+          "name": "Alasan Penghakiman",
+          "preparedBy": "",
+          "category": "",
+          "pdfUrl": "https://efs.kehakiman.gov.my/EFSWeb/DocDownloader.aspx?DocumentID=834f67c3-f4eb-42e2-bc11-a6ca4759a7c7&Inline=true"
+        }
+      ]
+    },
+    {
       "id": "34b3ff29-9b70-4c69-8d90-ba0427516bef",
       "caseNo": "W-02(C)(W)-1920-10/2025",
       "jurisdiction": "COA",
@@ -235,6 +377,41 @@
           "preparedBy": "YA Datuk Dr Lim Hock Leng",
           "category": "Sebulat Suara (Unanimous)",
           "pdfUrl": "https://efs.kehakiman.gov.my/EFSWeb/DocDownloader.aspx?DocumentID=86e3fe55-62cb-4038-b493-b25d584a84a8&Inline=true"
+        }
+      ]
+    },
+    {
+      "id": "9fc92a88-1ac6-47b6-80e6-a9b7189f4898",
+      "caseNo": "JA-29NCC-423-05/2024",
+      "jurisdiction": "HC",
+      "court": "High Court",
+      "title": "AFFIN BANK BERHAD v GOH KIM HENG",
+      "parties": [
+        {
+          "label": "PEMIUTANG PENGHAKIMAN",
+          "names": [
+            "AFFIN BANK BERHAD"
+          ]
+        },
+        {
+          "label": "PENGHUTANG PENGHAKIMAN",
+          "names": [
+            "GOH KIM HENG"
+          ]
+        }
+      ],
+      "catchwords": "Kebankrapan — Rayuan kepada Hakim Dalam Kamar — Keputusan Timbalan Pendaftar — Permohonan berulang untuk mengetepikan Petisyen Pemiutang — Prinsip res judicata — Extended res judicata — Penyalahgunaan proses Mahkamah — Litigasi secara berperingkat — Isu yang boleh dan sepatutnya dibangkitkan dalam prosiding terdahulu — Keadaan khas — Rayuan ditolak. Kebankrapan — Seksyen 5(2) Akta Insolvensi 1967 — Pemiutang bercagar — Cagaran terhadap harta peminjam utama — Tanggungan penjamin peribadi — Perbezaan antara harta peminjam utama dengan harta Penghutang Penghakiman — Penjualan harta bercagar selepas pemfailan Petisyen Pemiutang — Baki keberhutangan — Kesahan Petisyen Pemiutang. Tatacara Sivil — Hak untuk didengar — Prinsip keadilan asasi — Bantahan awal — Keputusan melalui e-Review — Rayuan secara pendengaran semula — Pelaksanaan budi bicara Hakim Dalam Kamar — Keputusan Timbalan Pendaftar dikekalkan.",
+      "judge": "YA Puan Manira Binti Mohd Nor",
+      "coram": [],
+      "dateOfResult": "2026-12-08",
+      "dateOfFiling": "2026-12-22",
+      "docs": [
+        {
+          "documentId": "1e46f0a4-b65b-416d-a2b7-cc644bda6d45",
+          "name": "Alasan Penghakiman",
+          "preparedBy": "",
+          "category": "",
+          "pdfUrl": "https://efs.kehakiman.gov.my/EFSWeb/DocDownloader.aspx?DocumentID=1e46f0a4-b65b-416d-a2b7-cc644bda6d45&Inline=true"
         }
       ]
     },
@@ -506,6 +683,41 @@
       ]
     },
     {
+      "id": "c1f5c43e-d0bf-4bcc-b4ff-85da3b1a11af",
+      "caseNo": "WA-24NCvC-4707-09/2026",
+      "jurisdiction": "HC",
+      "court": "High Court",
+      "title": "PETRO FLANGES AND FITTINGS SDN. BHD. v BINTAI ENERGY SDN. BHD.",
+      "parties": [
+        {
+          "label": "PEMOHON",
+          "names": [
+            "PETRO FLANGES AND FITTINGS SDN. BHD."
+          ]
+        },
+        {
+          "label": "RESPONDEN",
+          "names": [
+            "BINTAI ENERGY SDN. BHD."
+          ]
+        }
+      ],
+      "catchwords": "Permohonan untuk mengenepikan Penghakiman Persetujuan - Penghakiman Persetujuan direkodkan di hadapan Mahkamah Terbuka dengan kehadiran pihak-pihak dan peguam masing-masing. Plaintif memohon agar perbicaraan penuh dijalankan setelah Penghakiman Persetujuan diketepikan - Plaintif mendakwa terdapat ketidakadilan luar biasa jika Penghakiman Persetujuan dilaksanakan - Mahkamah dapati tiada asas untuk Penghakiman Persetujuan diketepikan - Permohonan ditolak.",
+      "judge": "YA Tuan Roslan bin Mat Nor",
+      "coram": [],
+      "dateOfResult": "2026-12-01",
+      "dateOfFiling": "2026-12-22",
+      "docs": [
+        {
+          "documentId": "be57b89f-3a13-47b0-8dd6-9bea51073792",
+          "name": "Alasan Penghakiman",
+          "preparedBy": "",
+          "category": "",
+          "pdfUrl": "https://efs.kehakiman.gov.my/EFSWeb/DocDownloader.aspx?DocumentID=be57b89f-3a13-47b0-8dd6-9bea51073792&Inline=true"
+        }
+      ]
+    },
+    {
       "id": "cc8607c7-a94b-41d2-826b-2b829117f294",
       "caseNo": "A-01(A)-251-05/2025",
       "jurisdiction": "COA",
@@ -585,47 +797,6 @@
       ]
     },
     {
-      "id": "d0c20d0f-eeab-4bf3-a446-f8b23329676e",
-      "caseNo": "WA-28JM-12-08/2026",
-      "jurisdiction": "HC",
-      "court": "High Court",
-      "title": "KCSB CONSORTIUM SDN BHD v KCSB CONSORTIUM SDN BHD",
-      "parties": [
-        {
-          "label": "PEMOHON",
-          "names": [
-            "KCSB CONSORTIUM SDN BHD"
-          ]
-        },
-        {
-          "label": "RESPONDEN",
-          "names": [
-            "KCSB CONSORTIUM SDN BHD"
-          ]
-        },
-        {
-          "label": "PENCELAH",
-          "names": [
-            "Jabatan Peguam Negara"
-          ]
-        }
-      ],
-      "catchwords": "Company law – Judicial management – Companies Act 2016, ss 404, 405, 407, 410, 421 &amp; 582 – Companies (Corporate Rescue Mechanism) Rules 2018, rr 8, 9 &amp; 11 - Application for judicial management order – Compliance with mandatory procedural requirements under the Companies (Corporate Rescue Mechanism) Rules 2018 – Failure to advertise notice of application – Whether applicant had established inability to pay debts under section 405(1)(a) of the Companies Act 2016 – Whether judicial management was likely to achieve any statutory purpose under section 405(1)(b) – Requirement for valid nomination of qualified judicial manager – Whether application was made bona fide or for a collateral purpose – Abuse of court process – Duty of full and frank disclosure – Whether procedural non-compliance could be cured under section 582 – Effect of dismissal on interim moratorium.",
-      "judge": "YA Puan Ku Hayati binti Ku Haron",
-      "coram": [],
-      "dateOfResult": "2026-11-30",
-      "dateOfFiling": "2026-12-22",
-      "docs": [
-        {
-          "documentId": "ead2d018-c86e-44a3-ae34-3df846d48a72",
-          "name": "Alasan Penghakiman",
-          "preparedBy": "",
-          "category": "",
-          "pdfUrl": "https://efs.kehakiman.gov.my/EFSWeb/DocDownloader.aspx?DocumentID=ead2d018-c86e-44a3-ae34-3df846d48a72&Inline=true"
-        }
-      ]
-    },
-    {
       "id": "dea70589-d537-4ee5-b1ac-a47c6a9dc06f",
       "caseNo": "W-01(A)-340-07/2025",
       "jurisdiction": "COA",
@@ -661,76 +832,6 @@
           "preparedBy": "YA Dato' Amarjeet Singh a/l Serjit Singh",
           "category": "Sebulat Suara (Unanimous)",
           "pdfUrl": "https://efs.kehakiman.gov.my/EFSWeb/DocDownloader.aspx?DocumentID=c3d396a4-4605-422e-a5cd-95adf7f8df28&Inline=true"
-        }
-      ]
-    },
-    {
-      "id": "bc57c09f-4e7a-4e2a-9ea0-61d867cc97f6",
-      "caseNo": "JA-45A-27-02/2022",
-      "jurisdiction": "HC",
-      "court": "High Court",
-      "title": "Pendakwa Raya v ADIB ASA'AD BIN ISMAIL",
-      "parties": [
-        {
-          "label": "PENDAKWA RAYA",
-          "names": [
-            "Pendakwa Raya"
-          ]
-        },
-        {
-          "label": "TERTUDUH",
-          "names": [
-            "ADIB ASA'AD BIN ISMAIL"
-          ]
-        }
-      ],
-      "catchwords": "UNDANG-UNDANG JENAYAH: Dadah berbahaya – Pengedaran – Methamphetamine seberat 171.44 gram – Akta Dadah Berbahaya 1952, ss. 39B(1)(a), 39B(2) – Dadah dijumpai dalam beg sandang di badan tertuduh – Milikan – Sama ada tertuduh mempunyai jagaan, kawalan dan pengetahuan tentang dadah – Sama ada milikan dibuktikan secara afirmatif – Sama ada pengetahuan boleh diinferens daripada hal keadaan – Lapan paket dadah disimpan bersama alat penimbang digital dan wang tunai – Tertuduh melarikan diri apabila polis memperkenalkan diri – Sama ada prinsip eksklusiviti terpakai bagi beg yang disandang di badan tertuduh – Tangkapan individu lain di lokasi sama pada masa berlainan dengan barang kes berbeza – Sama ada menjejaskan dapatan milikan UNDANG-UNDANG JENAYAH: Dadah berbahaya – Anggapan pengedaran – Akta Dadah Berbahaya 1952, s. 37(da)(xvi) – Sama ada terpakai apabila milikan dibuktikan secara afirmatif – Anggapan berganda – Sama ada s. 37(d) digunakan bersama s. 37(da) – Sama ada bukti jualan kepada pihak ketiga diperlukan untuk mengaktifkan anggapan – Sama ada anggapan dipatahkan atas imbangan kebarangkalian – Ketiadaan bukti pelanggan, transaksi atau panggilan telefon KETERANGAN: Rantaian keterangan – Kelewatan menghantar barang kes ke Jabatan Kimia akibat sekatan COVID-19 – Sama ada integriti barang kes terjejas – Ketidakjelasan tentang dompet dan kad pengenalan tertuduh – Sama ada mahkamah boleh mengetepikan kad pengenalan dan bergantung kepada keterangan langsung – Percanggahan – Lokasi tangkapan, kewujudan rumah dan rajah kasar pegawai penyiasat – Sama ada percanggahan menyentuh akar kes – Ketiadaan cap jari pada barang kes – Sama ada memberi kesan apabila identiti dibuktikan melalui keterangan langsung – Kelakuan melarikan diri – Akta Keterangan 1950, ss. 8, 9 KETERANGAN: Pembelaan – Dakwaan beg diambil dari raga motosikal di garaj rumah orang lain – Pembelaan tidak dimaklumkan semasa siasatan – Fikiran terkemudian – Versi pembelaan berubah-ubah – Kegagalan mengemukakan pembelaan kepada saksi pendakwaan – Penafian tandatangan pada Borang Senarai Bongkar – Keterangan isteri individu lain yang ditangkap – Dengar cakap – Kepentingan saksi – Kegagalan memanggil saksi material – Sama ada anggapan bertentangan di bawah s. 114(g) Akta Keterangan 1950 timbul – Sama ada pendakwaan menyembunyikan keterangan – Sama ada pembelaan menimbulkan keraguan munasabah PROSEDUR JENAYAH: Tahap pembuktian – Kes prima facie – Penilaian maksimum keterangan pendakwaan – Kanun Tatacara Jenayah, ss. 180(4), 182A(1) – Sama ada pendakwaan menggunakan ujian yang salah – Pembuktian melampaui keraguan munasabah – Penilaian kelemahan kes pendakwaan secara kumulatif – Sama ada kelemahan berkisar pada perkara sampingan PROSEDUR JENAYAH: Hukuman – Pengedaran dadah – Akta Dadah Berbahaya 1952, s. 39B(2) sebagaimana dipinda oleh Akta Pemansuhan Hukuman Mati Mandatori 2023 (Akta 846) – Budi bicara mahkamah – Pesalah kali pertama – Kuantiti dadah besar – Kepentingan awam – Penjara seumur hidup dan 12 kali sebatan",
-      "judge": "YA Dato' Abdul Fareed bin Abdul Gafoor",
-      "coram": [],
-      "dateOfResult": "2026-11-23",
-      "dateOfFiling": "2026-12-21",
-      "docs": [
-        {
-          "documentId": "5a2df10e-34f5-4360-aae4-6b492b50537f",
-          "name": "Alasan Penghakiman",
-          "preparedBy": "",
-          "category": "",
-          "pdfUrl": "https://efs.kehakiman.gov.my/EFSWeb/DocDownloader.aspx?DocumentID=5a2df10e-34f5-4360-aae4-6b492b50537f&Inline=true"
-        }
-      ]
-    },
-    {
-      "id": "b31c0c45-8b36-4112-8e12-748391a2141e",
-      "caseNo": "JA-45A-27-02/2022",
-      "jurisdiction": "HC",
-      "court": "High Court",
-      "title": "Pendakwa Raya v ADIB ASA'AD BIN ISMAIL",
-      "parties": [
-        {
-          "label": "PENDAKWA RAYA",
-          "names": [
-            "Pendakwa Raya"
-          ]
-        },
-        {
-          "label": "TERTUDUH",
-          "names": [
-            "ADIB ASA'AD BIN ISMAIL"
-          ]
-        }
-      ],
-      "catchwords": "UNDANG-UNDANG JENAYAH: Dadah berbahaya – Pengedaran – Methamphetamine seberat 171.44 gram – Akta Dadah Berbahaya 1952, ss. 39B(1)(a), 39B(2) – Dadah dijumpai dalam beg sandang di badan tertuduh – Milikan – Sama ada tertuduh mempunyai jagaan, kawalan dan pengetahuan tentang dadah – Sama ada milikan dibuktikan secara afirmatif – Sama ada pengetahuan boleh diinferens daripada hal keadaan – Lapan paket dadah disimpan bersama alat penimbang digital dan wang tunai – Tertuduh melarikan diri apabila polis memperkenalkan diri – Sama ada prinsip eksklusiviti terpakai bagi beg yang disandang di badan tertuduh – Tangkapan individu lain di lokasi sama pada masa berlainan dengan barang kes berbeza – Sama ada menjejaskan dapatan milikan UNDANG-UNDANG JENAYAH: Dadah berbahaya – Anggapan pengedaran – Akta Dadah Berbahaya 1952, s. 37(da)(xvi) – Sama ada terpakai apabila milikan dibuktikan secara afirmatif – Anggapan berganda – Sama ada s. 37(d) digunakan bersama s. 37(da) – Sama ada bukti jualan kepada pihak ketiga diperlukan untuk mengaktifkan anggapan – Sama ada anggapan dipatahkan atas imbangan kebarangkalian – Ketiadaan bukti pelanggan, transaksi atau panggilan telefon KETERANGAN: Rantaian keterangan – Kelewatan menghantar barang kes ke Jabatan Kimia akibat sekatan COVID-19 – Sama ada integriti barang kes terjejas – Ketidakjelasan tentang dompet dan kad pengenalan tertuduh – Sama ada mahkamah boleh mengetepikan kad pengenalan dan bergantung kepada keterangan langsung – Percanggahan – Lokasi tangkapan, kewujudan rumah dan rajah kasar pegawai penyiasat – Sama ada percanggahan menyentuh akar kes – Ketiadaan cap jari pada barang kes – Sama ada memberi kesan apabila identiti dibuktikan melalui keterangan langsung – Kelakuan melarikan diri – Akta Keterangan 1950, ss. 8, 9 KETERANGAN: Pembelaan – Dakwaan beg diambil dari raga motosikal di garaj rumah orang lain – Pembelaan tidak dimaklumkan semasa siasatan – Fikiran terkemudian – Versi pembelaan berubah-ubah – Kegagalan mengemukakan pembelaan kepada saksi pendakwaan – Penafian tandatangan pada Borang Senarai Bongkar – Keterangan isteri individu lain yang ditangkap – Dengar cakap – Kepentingan saksi – Kegagalan memanggil saksi material – Sama ada anggapan bertentangan di bawah s. 114(g) Akta Keterangan 1950 timbul – Sama ada pendakwaan menyembunyikan keterangan – Sama ada pembelaan menimbulkan keraguan munasabah PROSEDUR JENAYAH: Tahap pembuktian – Kes prima facie – Penilaian maksimum keterangan pendakwaan – Kanun Tatacara Jenayah, ss. 180(4), 182A(1) – Sama ada pendakwaan menggunakan ujian yang salah – Pembuktian melampaui keraguan munasabah – Penilaian kelemahan kes pendakwaan secara kumulatif – Sama ada kelemahan berkisar pada perkara sampingan PROSEDUR JENAYAH: Hukuman – Pengedaran dadah – Akta Dadah Berbahaya 1952, s. 39B(2) sebagaimana dipinda oleh Akta Pemansuhan Hukuman Mati Mandatori 2023 (Akta 846) – Budi bicara mahkamah – Pesalah kali pertama – Kuantiti dadah besar – Kepentingan awam – Penjara seumur hidup dan 12 kali sebatan",
-      "judge": "YA Dato' Abdul Fareed bin Abdul Gafoor",
-      "coram": [],
-      "dateOfResult": "2026-11-23",
-      "dateOfFiling": "2026-12-21",
-      "docs": [
-        {
-          "documentId": "5a2df10e-34f5-4360-aae4-6b492b50537f",
-          "name": "Alasan Penghakiman",
-          "preparedBy": "",
-          "category": "",
-          "pdfUrl": "https://efs.kehakiman.gov.my/EFSWeb/DocDownloader.aspx?DocumentID=5a2df10e-34f5-4360-aae4-6b492b50537f&Inline=true"
         }
       ]
     },
@@ -852,154 +953,6 @@
       ]
     },
     {
-      "id": "33e7922e-4004-42cd-85c3-399da1280b37",
-      "caseNo": "WA-12BNCvC-38-04/2026",
-      "jurisdiction": "HC",
-      "court": "High Court",
-      "title": "PST VENTURES SDN BHD & ors v FIBRECOMM NETWORK (M) SDN BHD",
-      "parties": [
-        {
-          "label": "PERAYU",
-          "names": [
-            "PST VENTURES SDN BHD",
-            "PUNCAK HARTANAH INTELEK SDN BHD"
-          ]
-        },
-        {
-          "label": "RESPONDEN",
-          "names": [
-            "FIBRECOMM NETWORK (M) SDN BHD"
-          ]
-        }
-      ],
-      "catchwords": "The appeal is accordingly dismissed with costs. I would fix the costs of this appeal at RM10,000.00, subject to allocatur.",
-      "judge": "YA Tuan Nixon Anak Kennedy Kumbong",
-      "coram": [],
-      "dateOfResult": "2026-11-17",
-      "dateOfFiling": "2026-12-21",
-      "docs": [
-        {
-          "documentId": "bd8f9789-1729-493e-9153-35650b8dba3f",
-          "name": "Alasan Penghakiman",
-          "preparedBy": "",
-          "category": "",
-          "pdfUrl": "https://efs.kehakiman.gov.my/EFSWeb/DocDownloader.aspx?DocumentID=bd8f9789-1729-493e-9153-35650b8dba3f&Inline=true"
-        }
-      ]
-    },
-    {
-      "id": "f85ba5c6-aa66-4191-a86e-5f3386681f75",
-      "caseNo": "WA-22C-34-05/2026",
-      "jurisdiction": "HC",
-      "court": "High Court",
-      "title": "MOHD SOLEHUDDIN BIN HANAFIAH v ASSET CONSTRUCTION SDN. BHD.",
-      "parties": [
-        {
-          "label": "PLAINTIF",
-          "names": [
-            "MOHD SOLEHUDDIN BIN HANAFIAH"
-          ]
-        },
-        {
-          "label": "DEFENDAN",
-          "names": [
-            "ASSET CONSTRUCTION SDN. BHD."
-          ]
-        }
-      ],
-      "catchwords": "Civil Procedure -Striking out of Writ and Statement of Claim under Order 18 rule 19(1)(a)–(d) of the Rules of Court 2012. Limitation -Section 6(1)(a) of the Limitation Act 1953 -When causes of action in contract and negligence accrue in respect of construction defects. Whether time begins to run upon expiry of the defect liability period -Distinction between defective delivery and failure to rectify defects under clause 30 of the Sale and Purchase Agreement. Whether the suit is properly constituted as a joint action or a representative action under Order 15 rule 12 -Requirement of “same interest” among purchasers. Whether amendment or joinder under Order 20 rule 5 and Order 15 rule 6 can cure the defects in the proceedings where the claims are already time-barred.",
-      "judge": "YA Tuan Rajes Raghavji",
-      "coram": [],
-      "dateOfResult": "2026-11-15",
-      "dateOfFiling": "2026-12-22",
-      "docs": [
-        {
-          "documentId": "90b0a7ab-256a-4999-977a-2d08f9ebf56e",
-          "name": "Alasan Penghakiman",
-          "preparedBy": "",
-          "category": "",
-          "pdfUrl": "https://efs.kehakiman.gov.my/EFSWeb/DocDownloader.aspx?DocumentID=90b0a7ab-256a-4999-977a-2d08f9ebf56e&Inline=true"
-        }
-      ]
-    },
-    {
-      "id": "10abe29d-1f9d-4d78-b8a8-da3d75b56a4c",
-      "caseNo": "JA-22C-4-06/2026",
-      "jurisdiction": "HC",
-      "court": "High Court",
-      "title": "JIANGXI CAPITAL INSURANCE EQUIPMENT GROUP CO. LTD & ors v COUNTRY GARDEN PACIFICVIEW SDN. BHD. & ors",
-      "parties": [
-        {
-          "label": "PLAINTIF",
-          "names": [
-            "JIANGXI CAPITAL INSURANCE EQUIPMENT GROUP CO. LTD",
-            "WANG JIANRONG"
-          ]
-        },
-        {
-          "label": "DEFENDAN",
-          "names": [
-            "COUNTRY GARDEN PACIFICVIEW SDN. BHD.",
-            "COUNTRY GARDEN DANGA BAY SDN. BHD.",
-            "CNQC ENGINEERING & CONSTRUCTION (M) SDN. BHD."
-          ]
-        }
-      ],
-      "catchwords": "Civil procedure — Judgment in default of appearance — Setting aside — Service at registered office — Whether plaintiff obliged to enquire of solicitors who acted in earlier proceedings — Whether judgment regular — Whether uncalculated deduction for backcharges and fines raises triable issue — Whether counterclaim a ground for setting aside",
-      "judge": "YA Dr Noradura Binti Hamzah",
-      "coram": [],
-      "dateOfResult": "2026-11-15",
-      "dateOfFiling": "2026-12-18",
-      "docs": [
-        {
-          "documentId": "276ffedc-65e0-4a3e-aa1c-93a8701569ce",
-          "name": "Alasan Penghakiman",
-          "preparedBy": "",
-          "category": "",
-          "pdfUrl": "https://efs.kehakiman.gov.my/EFSWeb/DocDownloader.aspx?DocumentID=276ffedc-65e0-4a3e-aa1c-93a8701569ce&Inline=true"
-        }
-      ]
-    },
-    {
-      "id": "1d28615c-3a77-4217-bc40-6e7544ea9c0c",
-      "caseNo": "JA-22NCvC-122-07/2026",
-      "jurisdiction": "HC",
-      "court": "High Court",
-      "title": "YUWARAJAN A/L VELLISAMAY & ors v ANG HUA TONG & ors",
-      "parties": [
-        {
-          "label": "PLAINTIF",
-          "names": [
-            "YUWARAJAN A/L VELLISAMAY",
-            "SUNMUGAM A/L RAMASAMY",
-            "TAN KIAN LEONG"
-          ]
-        },
-        {
-          "label": "DEFENDAN",
-          "names": [
-            "ANG HUA TONG",
-            "WONG AH TAI",
-            "NEO MUI LUAN"
-          ]
-        }
-      ],
-      "catchwords": "Civil Procedure – Determination of questions of law or construction – Disputed material facts – Suitability for determination without trial – Order 14A Rules of Court 2012 – Contract – Sale and purchase agreement – Shortfall in land area – Qualified title – Lump sum purchase price – Exclusion clause – Special Condition No. 1 – Whether prevailing over contractual warranties – Validity of exclusion clause – Section 29 Contracts Act 1950 – Misrepresentation – Fraud not particularised – Order 18 rule 12 Rules of Court 2012 – Restitution – Unjust enrichment – Valid contractual basis – Refund of purchase price, stamp duty and registration fees – Entitlement",
-      "judge": "YA Dr Noradura Binti Hamzah",
-      "coram": [],
-      "dateOfResult": "2026-11-15",
-      "dateOfFiling": "2026-12-18",
-      "docs": [
-        {
-          "documentId": "4a648670-5eb9-4c14-969d-a34d20c91bce",
-          "name": "Alasan Penghakiman",
-          "preparedBy": "",
-          "category": "",
-          "pdfUrl": "https://efs.kehakiman.gov.my/EFSWeb/DocDownloader.aspx?DocumentID=4a648670-5eb9-4c14-969d-a34d20c91bce&Inline=true"
-        }
-      ]
-    },
-    {
       "id": "861a7443-6e05-4a4b-b20a-36d890c0bf7d",
       "caseNo": "DA-41H-2-02/2026",
       "jurisdiction": "HC",
@@ -1024,8 +977,16 @@
       "judge": "YA Tuan Haji Azhar Bin Mokhtar",
       "coram": [],
       "dateOfResult": "2026-11-10",
-      "dateOfFiling": "2026-12-21",
-      "docs": []
+      "dateOfFiling": "2026-12-22",
+      "docs": [
+        {
+          "documentId": "5632d2c4-094d-4727-a4e0-7c10694f84aa",
+          "name": "Alasan Penghakiman",
+          "preparedBy": "",
+          "category": "",
+          "pdfUrl": "https://efs.kehakiman.gov.my/EFSWeb/DocDownloader.aspx?DocumentID=5632d2c4-094d-4727-a4e0-7c10694f84aa&Inline=true"
+        }
+      ]
     },
     {
       "id": "302ecd26-82e6-4135-8827-3e97fbc2c332",
@@ -1099,6 +1060,246 @@
           "preparedBy": "",
           "category": "",
           "pdfUrl": "https://efs.kehakiman.gov.my/EFSWeb/DocDownloader.aspx?DocumentID=477df08d-5d94-4c6b-a326-c9759d5a08d3&Inline=true"
+        }
+      ]
+    },
+    {
+      "id": "1d576337-6337-4911-b521-a48774c1d00a",
+      "caseNo": "WA-24M-39-06/2026",
+      "jurisdiction": "HC",
+      "court": "High Court",
+      "title": "MBSB BANK BERHAD v Marin Selatan Sdn Bhd & ors",
+      "parties": [
+        {
+          "label": "PEMOHON",
+          "names": [
+            "MBSB BANK BERHAD"
+          ]
+        },
+        {
+          "label": "RESPONDEN",
+          "names": [
+            "Marin Selatan Sdn Bhd",
+            "Syed Shafiq bin Syed Faiz Binyahya",
+            "ADVANCE SUPPLY BASE SDN. BHD.",
+            "MS TERMINALS SDN. BHD.",
+            "CS CHEMICAL SHIPPING SDN. BHD.",
+            "PROGRESS TANKERS SDN. BHD."
+          ]
+        }
+      ],
+      "catchwords": "PROSIDUR SIVIL – Pembatalan Tuntutan – Aturan 18 Kaedah 19(1) Kaedah-Kaedah Mahkamah 2012 (KKM)– Prinsip terpakai – Sama ada ujian ‘bound to fail’ dipenuhi - Permohonan memindahkan prosiding ke Mahkamah Penggulungan –Perintah alternatif – Permohonan untuk menukar Saman Pemula kepada tindakan Writ – Sama ada pengakuan terdapatnya pertikaian fakta dan undang-undang yang serius– Pengakuan pindah milik saham tanpa kebenaran – Sama ada dengan pengakuan pemindahan saham isu tunggal yang perlu diputuskan ialah keabsahan pindah milik yang merupakan isu pentafsiran - Penukaran Saman Pemula kepada tindakan Writ – Aturan 28 Kaedah 8 KKM – Budi bicara Mahkamah –Prinsip terpakai. UNDANG-UNDANG SYARIKAT – Penggulungan Defendan Pertama – Kebenaran meneruskan tindakan di bawah s 471 Akta Syarikat 2016 – Sama ada tindakan perlu dipindahkan ke Mahkamah Penggulungan – Sama ada pertikaian harta syarikat yang digulungkan hanya boleh dijalankan oleh Mahkamah Penggulungan – Pemindahan saham yang dijadikan sekuriti melalui cagaran di bawah debentur – Tiada kebenaran pemegang cagaran – Sama ada tindakan sah– s 223 Akta Syarikat 2016 – Transaksi berkaitan pengarah atau orang berkaitan tanpa kelulusan mesyuarat agung syarikat – s 228 Akta Syarikat 2016 - Maksud orang berkaitan – Hak dan kewajipan pemiutang bercagar – s 524 Akta Syarikat 2016 – Sama ada hanya likuidator sahaja yang boleh mengambil tindakan menguatkuasakan aset syarikat yang dipindah milik secara tidak sah – Hak pemiutang sama ada berdiri dengan sendiri – Sekuriti – Saham atas cagaran – Pendaftaran dengan Suruhanjaya Syarikat Malaysia-Notis tentang kepentingan pemegang cagaran – Debenture – Sama ada Plaintif mempunyai hak pemilikan ke atas aset syarikat secara ekuiti –Penguatkuasaan debenture.",
+      "judge": "YA Tuan Asmadi Bin Hussin",
+      "coram": [],
+      "dateOfResult": "2026-11-04",
+      "dateOfFiling": "2026-12-23",
+      "docs": [
+        {
+          "documentId": "d9997111-827b-4a35-951b-4d0aaab093bc",
+          "name": "Alasan Penghakiman",
+          "preparedBy": "",
+          "category": "",
+          "pdfUrl": "https://efs.kehakiman.gov.my/EFSWeb/DocDownloader.aspx?DocumentID=d9997111-827b-4a35-951b-4d0aaab093bc&Inline=true"
+        }
+      ]
+    },
+    {
+      "id": "40b007e1-64c5-4984-96ef-1722469ce098",
+      "caseNo": "WA-24M-39-06/2026",
+      "jurisdiction": "HC",
+      "court": "High Court",
+      "title": "MBSB BANK BERHAD v Marin Selatan Sdn Bhd & ors",
+      "parties": [
+        {
+          "label": "PEMOHON",
+          "names": [
+            "MBSB BANK BERHAD"
+          ]
+        },
+        {
+          "label": "RESPONDEN",
+          "names": [
+            "Marin Selatan Sdn Bhd",
+            "Syed Shafiq bin Syed Faiz Binyahya",
+            "ADVANCE SUPPLY BASE SDN. BHD.",
+            "MS TERMINALS SDN. BHD.",
+            "CS CHEMICAL SHIPPING SDN. BHD.",
+            "PROGRESS TANKERS SDN. BHD."
+          ]
+        }
+      ],
+      "catchwords": "PROSIDUR SIVIL – Pembatalan Tuntutan – Aturan 18 Kaedah 19(1) Kaedah-Kaedah Mahkamah 2012 (KKM)– Prinsip terpakai – Sama ada ujian ‘bound to fail’ dipenuhi - Permohonan memindahkan prosiding ke Mahkamah Penggulungan –Perintah alternatif – Permohonan untuk menukar Saman Pemula kepada tindakan Writ – Sama ada pengakuan terdapatnya pertikaian fakta dan undang-undang yang serius– Pengakuan pindah milik saham tanpa kebenaran – Sama ada dengan pengakuan pemindahan saham isu tunggal yang perlu diputuskan ialah keabsahan pindah milik yang merupakan isu pentafsiran - Penukaran Saman Pemula kepada tindakan Writ – Aturan 28 Kaedah 8 KKM – Budi bicara Mahkamah –Prinsip terpakai. UNDANG-UNDANG SYARIKAT – Penggulungan Defendan Pertama – Kebenaran meneruskan tindakan di bawah s 471 Akta Syarikat 2016 – Sama ada tindakan perlu dipindahkan ke Mahkamah Penggulungan – Sama ada pertikaian harta syarikat yang digulungkan hanya boleh dijalankan oleh Mahkamah Penggulungan – Pemindahan saham yang dijadikan sekuriti melalui cagaran di bawah debentur – Tiada kebenaran pemegang cagaran – Sama ada tindakan sah– s 223 Akta Syarikat 2016 – Transaksi berkaitan pengarah atau orang berkaitan tanpa kelulusan mesyuarat agung syarikat – s 228 Akta Syarikat 2016 - Maksud orang berkaitan – Hak dan kewajipan pemiutang bercagar – s 524 Akta Syarikat 2016 – Sama ada hanya likuidator sahaja yang boleh mengambil tindakan menguatkuasakan aset syarikat yang dipindah milik secara tidak sah – Hak pemiutang sama ada berdiri dengan sendiri – Sekuriti – Saham atas cagaran – Pendaftaran dengan Suruhanjaya Syarikat Malaysia-Notis tentang kepentingan pemegang cagaran – Debenture – Sama ada Plaintif mempunyai hak pemilikan ke atas aset syarikat secara ekuiti –Penguatkuasaan debenture.",
+      "judge": "YA Tuan Asmadi Bin Hussin",
+      "coram": [],
+      "dateOfResult": "2026-11-04",
+      "dateOfFiling": "2026-12-23",
+      "docs": [
+        {
+          "documentId": "d9997111-827b-4a35-951b-4d0aaab093bc",
+          "name": "Alasan Penghakiman",
+          "preparedBy": "",
+          "category": "",
+          "pdfUrl": "https://efs.kehakiman.gov.my/EFSWeb/DocDownloader.aspx?DocumentID=d9997111-827b-4a35-951b-4d0aaab093bc&Inline=true"
+        }
+      ]
+    },
+    {
+      "id": "16bcaf03-fd31-4c50-a06b-43f9331358c4",
+      "caseNo": "WA-24M-39-06/2026",
+      "jurisdiction": "HC",
+      "court": "High Court",
+      "title": "MBSB BANK BERHAD v Marin Selatan Sdn Bhd & ors",
+      "parties": [
+        {
+          "label": "PEMOHON",
+          "names": [
+            "MBSB BANK BERHAD"
+          ]
+        },
+        {
+          "label": "RESPONDEN",
+          "names": [
+            "Marin Selatan Sdn Bhd",
+            "Syed Shafiq bin Syed Faiz Binyahya",
+            "ADVANCE SUPPLY BASE SDN. BHD.",
+            "MS TERMINALS SDN. BHD.",
+            "CS CHEMICAL SHIPPING SDN. BHD.",
+            "PROGRESS TANKERS SDN. BHD."
+          ]
+        }
+      ],
+      "catchwords": "PROSIDUR SIVIL – Pembatalan Tuntutan – Aturan 18 Kaedah 19(1) Kaedah-Kaedah Mahkamah 2012 (KKM)– Prinsip terpakai – Sama ada ujian ‘bound to fail’ dipenuhi - Permohonan memindahkan prosiding ke Mahkamah Penggulungan –Perintah alternatif – Permohonan untuk menukar Saman Pemula kepada tindakan Writ – Sama ada pengakuan terdapatnya pertikaian fakta dan undang-undang yang serius– Pengakuan pindah milik saham tanpa kebenaran – Sama ada dengan pengakuan pemindahan saham isu tunggal yang perlu diputuskan ialah keabsahan pindah milik yang merupakan isu pentafsiran - Penukaran Saman Pemula kepada tindakan Writ – Aturan 28 Kaedah 8 KKM – Budi bicara Mahkamah –Prinsip terpakai. UNDANG-UNDANG SYARIKAT – Penggulungan Defendan Pertama – Kebenaran meneruskan tindakan di bawah s 471 Akta Syarikat 2016 – Sama ada tindakan perlu dipindahkan ke Mahkamah Penggulungan – Sama ada pertikaian harta syarikat yang digulungkan hanya boleh dijalankan oleh Mahkamah Penggulungan – Pemindahan saham yang dijadikan sekuriti melalui cagaran di bawah debentur – Tiada kebenaran pemegang cagaran – Sama ada tindakan sah– s 223 Akta Syarikat 2016 – Transaksi berkaitan pengarah atau orang berkaitan tanpa kelulusan mesyuarat agung syarikat – s 228 Akta Syarikat 2016 - Maksud orang berkaitan – Hak dan kewajipan pemiutang bercagar – s 524 Akta Syarikat 2016 – Sama ada hanya likuidator sahaja yang boleh mengambil tindakan menguatkuasakan aset syarikat yang dipindah milik secara tidak sah – Hak pemiutang sama ada berdiri dengan sendiri – Sekuriti – Saham atas cagaran – Pendaftaran dengan Suruhanjaya Syarikat Malaysia-Notis tentang kepentingan pemegang cagaran – Debenture – Sama ada Plaintif mempunyai hak pemilikan ke atas aset syarikat secara ekuiti –Penguatkuasaan debenture.",
+      "judge": "YA Tuan Asmadi Bin Hussin",
+      "coram": [],
+      "dateOfResult": "2026-11-04",
+      "dateOfFiling": "2026-12-23",
+      "docs": [
+        {
+          "documentId": "d9997111-827b-4a35-951b-4d0aaab093bc",
+          "name": "Alasan Penghakiman",
+          "preparedBy": "",
+          "category": "",
+          "pdfUrl": "https://efs.kehakiman.gov.my/EFSWeb/DocDownloader.aspx?DocumentID=d9997111-827b-4a35-951b-4d0aaab093bc&Inline=true"
+        }
+      ]
+    },
+    {
+      "id": "d0d5566b-763c-4abf-bb8f-64a997864373",
+      "caseNo": "WA-24M-39-06/2026",
+      "jurisdiction": "HC",
+      "court": "High Court",
+      "title": "MBSB BANK BERHAD v Marin Selatan Sdn Bhd & ors",
+      "parties": [
+        {
+          "label": "PEMOHON",
+          "names": [
+            "MBSB BANK BERHAD"
+          ]
+        },
+        {
+          "label": "RESPONDEN",
+          "names": [
+            "Marin Selatan Sdn Bhd",
+            "Syed Shafiq bin Syed Faiz Binyahya",
+            "ADVANCE SUPPLY BASE SDN. BHD.",
+            "MS TERMINALS SDN. BHD.",
+            "CS CHEMICAL SHIPPING SDN. BHD.",
+            "PROGRESS TANKERS SDN. BHD."
+          ]
+        }
+      ],
+      "catchwords": "PROSIDUR SIVIL – Pembatalan Tuntutan – Aturan 18 Kaedah 19(1) Kaedah-Kaedah Mahkamah 2012 (KKM)– Prinsip terpakai – Sama ada ujian ‘bound to fail’ dipenuhi - Permohonan memindahkan prosiding ke Mahkamah Penggulungan –Perintah alternatif – Permohonan untuk menukar Saman Pemula kepada tindakan Writ – Sama ada pengakuan terdapatnya pertikaian fakta dan undang-undang yang serius– Pengakuan pindah milik saham tanpa kebenaran – Sama ada dengan pengakuan pemindahan saham isu tunggal yang perlu diputuskan ialah keabsahan pindah milik yang merupakan isu pentafsiran - Penukaran Saman Pemula kepada tindakan Writ – Aturan 28 Kaedah 8 KKM – Budi bicara Mahkamah –Prinsip terpakai. UNDANG-UNDANG SYARIKAT – Penggulungan Defendan Pertama – Kebenaran meneruskan tindakan di bawah s 471 Akta Syarikat 2016 – Sama ada tindakan perlu dipindahkan ke Mahkamah Penggulungan – Sama ada pertikaian harta syarikat yang digulungkan hanya boleh dijalankan oleh Mahkamah Penggulungan – Pemindahan saham yang dijadikan sekuriti melalui cagaran di bawah debentur – Tiada kebenaran pemegang cagaran – Sama ada tindakan sah– s 223 Akta Syarikat 2016 – Transaksi berkaitan pengarah atau orang berkaitan tanpa kelulusan mesyuarat agung syarikat – s 228 Akta Syarikat 2016 - Maksud orang berkaitan – Hak dan kewajipan pemiutang bercagar – s 524 Akta Syarikat 2016 – Sama ada hanya likuidator sahaja yang boleh mengambil tindakan menguatkuasakan aset syarikat yang dipindah milik secara tidak sah – Hak pemiutang sama ada berdiri dengan sendiri – Sekuriti – Saham atas cagaran – Pendaftaran dengan Suruhanjaya Syarikat Malaysia-Notis tentang kepentingan pemegang cagaran – Debenture – Sama ada Plaintif mempunyai hak pemilikan ke atas aset syarikat secara ekuiti –Penguatkuasaan debenture.",
+      "judge": "YA Tuan Asmadi Bin Hussin",
+      "coram": [],
+      "dateOfResult": "2026-11-04",
+      "dateOfFiling": "2026-12-23",
+      "docs": [
+        {
+          "documentId": "d9997111-827b-4a35-951b-4d0aaab093bc",
+          "name": "Alasan Penghakiman",
+          "preparedBy": "",
+          "category": "",
+          "pdfUrl": "https://efs.kehakiman.gov.my/EFSWeb/DocDownloader.aspx?DocumentID=d9997111-827b-4a35-951b-4d0aaab093bc&Inline=true"
+        }
+      ]
+    },
+    {
+      "id": "60315293-8066-4430-9d5f-00ee3b451e9e",
+      "caseNo": "WA-24M-39-06/2026",
+      "jurisdiction": "HC",
+      "court": "High Court",
+      "title": "MBSB BANK BERHAD v Marin Selatan Sdn Bhd & ors",
+      "parties": [
+        {
+          "label": "PEMOHON",
+          "names": [
+            "MBSB BANK BERHAD"
+          ]
+        },
+        {
+          "label": "RESPONDEN",
+          "names": [
+            "Marin Selatan Sdn Bhd",
+            "Syed Shafiq bin Syed Faiz Binyahya",
+            "ADVANCE SUPPLY BASE SDN. BHD.",
+            "MS TERMINALS SDN. BHD.",
+            "CS CHEMICAL SHIPPING SDN. BHD.",
+            "PROGRESS TANKERS SDN. BHD."
+          ]
+        }
+      ],
+      "catchwords": "PROSIDUR SIVIL – Pembatalan Tuntutan – Aturan 18 Kaedah 19(1) Kaedah-Kaedah Mahkamah 2012 (KKM)– Prinsip terpakai – Sama ada ujian ‘bound to fail’ dipenuhi - Permohonan memindahkan prosiding ke Mahkamah Penggulungan –Perintah alternatif – Permohonan untuk menukar Saman Pemula kepada tindakan Writ – Sama ada pengakuan terdapatnya pertikaian fakta dan undang-undang yang serius– Pengakuan pindah milik saham tanpa kebenaran – Sama ada dengan pengakuan pemindahan saham isu tunggal yang perlu diputuskan ialah keabsahan pindah milik yang merupakan isu pentafsiran - Penukaran Saman Pemula kepada tindakan Writ – Aturan 28 Kaedah 8 KKM – Budi bicara Mahkamah –Prinsip terpakai. UNDANG-UNDANG SYARIKAT – Penggulungan Defendan Pertama – Kebenaran meneruskan tindakan di bawah s 471 Akta Syarikat 2016 – Sama ada tindakan perlu dipindahkan ke Mahkamah Penggulungan – Sama ada pertikaian harta syarikat yang digulungkan hanya boleh dijalankan oleh Mahkamah Penggulungan – Pemindahan saham yang dijadikan sekuriti melalui cagaran di bawah debentur – Tiada kebenaran pemegang cagaran – Sama ada tindakan sah– s 223 Akta Syarikat 2016 – Transaksi berkaitan pengarah atau orang berkaitan tanpa kelulusan mesyuarat agung syarikat – s 228 Akta Syarikat 2016 - Maksud orang berkaitan – Hak dan kewajipan pemiutang bercagar – s 524 Akta Syarikat 2016 – Sama ada hanya likuidator sahaja yang boleh mengambil tindakan menguatkuasakan aset syarikat yang dipindah milik secara tidak sah – Hak pemiutang sama ada berdiri dengan sendiri – Sekuriti – Saham atas cagaran – Pendaftaran dengan Suruhanjaya Syarikat Malaysia-Notis tentang kepentingan pemegang cagaran – Debenture – Sama ada Plaintif mempunyai hak pemilikan ke atas aset syarikat secara ekuiti –Penguatkuasaan debenture.",
+      "judge": "YA Tuan Asmadi Bin Hussin",
+      "coram": [],
+      "dateOfResult": "2026-11-04",
+      "dateOfFiling": "2026-12-23",
+      "docs": [
+        {
+          "documentId": "d9997111-827b-4a35-951b-4d0aaab093bc",
+          "name": "Alasan Penghakiman",
+          "preparedBy": "",
+          "category": "",
+          "pdfUrl": "https://efs.kehakiman.gov.my/EFSWeb/DocDownloader.aspx?DocumentID=d9997111-827b-4a35-951b-4d0aaab093bc&Inline=true"
+        }
+      ]
+    },
+    {
+      "id": "5e8d52fb-c542-43d2-954f-e7cc4bbc22dc",
+      "caseNo": "WA-24M-39-06/2026",
+      "jurisdiction": "HC",
+      "court": "High Court",
+      "title": "MBSB BANK BERHAD v Marin Selatan Sdn Bhd & ors",
+      "parties": [
+        {
+          "label": "PEMOHON",
+          "names": [
+            "MBSB BANK BERHAD"
+          ]
+        },
+        {
+          "label": "RESPONDEN",
+          "names": [
+            "Marin Selatan Sdn Bhd",
+            "Syed Shafiq bin Syed Faiz Binyahya",
+            "ADVANCE SUPPLY BASE SDN. BHD.",
+            "MS TERMINALS SDN. BHD.",
+            "CS CHEMICAL SHIPPING SDN. BHD.",
+            "PROGRESS TANKERS SDN. BHD."
+          ]
+        }
+      ],
+      "catchwords": "PROSIDUR SIVIL – Pembatalan Tuntutan – Aturan 18 Kaedah 19(1) Kaedah-Kaedah Mahkamah 2012 (KKM)– Prinsip terpakai – Sama ada ujian ‘bound to fail’ dipenuhi - Permohonan memindahkan prosiding ke Mahkamah Penggulungan –Perintah alternatif – Permohonan untuk menukar Saman Pemula kepada tindakan Writ – Sama ada pengakuan terdapatnya pertikaian fakta dan undang-undang yang serius– Pengakuan pindah milik saham tanpa kebenaran – Sama ada dengan pengakuan pemindahan saham isu tunggal yang perlu diputuskan ialah keabsahan pindah milik yang merupakan isu pentafsiran - Penukaran Saman Pemula kepada tindakan Writ – Aturan 28 Kaedah 8 KKM – Budi bicara Mahkamah –Prinsip terpakai. UNDANG-UNDANG SYARIKAT – Penggulungan Defendan Pertama – Kebenaran meneruskan tindakan di bawah s 471 Akta Syarikat 2016 – Sama ada tindakan perlu dipindahkan ke Mahkamah Penggulungan – Sama ada pertikaian harta syarikat yang digulungkan hanya boleh dijalankan oleh Mahkamah Penggulungan – Pemindahan saham yang dijadikan sekuriti melalui cagaran di bawah debentur – Tiada kebenaran pemegang cagaran – Sama ada tindakan sah– s 223 Akta Syarikat 2016 – Transaksi berkaitan pengarah atau orang berkaitan tanpa kelulusan mesyuarat agung syarikat – s 228 Akta Syarikat 2016 - Maksud orang berkaitan – Hak dan kewajipan pemiutang bercagar – s 524 Akta Syarikat 2016 – Sama ada hanya likuidator sahaja yang boleh mengambil tindakan menguatkuasakan aset syarikat yang dipindah milik secara tidak sah – Hak pemiutang sama ada berdiri dengan sendiri – Sekuriti – Saham atas cagaran – Pendaftaran dengan Suruhanjaya Syarikat Malaysia-Notis tentang kepentingan pemegang cagaran – Debenture – Sama ada Plaintif mempunyai hak pemilikan ke atas aset syarikat secara ekuiti –Penguatkuasaan debenture.",
+      "judge": "YA Tuan Asmadi Bin Hussin",
+      "coram": [],
+      "dateOfResult": "2026-11-04",
+      "dateOfFiling": "2026-12-23",
+      "docs": [
+        {
+          "documentId": "d9997111-827b-4a35-951b-4d0aaab093bc",
+          "name": "Alasan Penghakiman",
+          "preparedBy": "",
+          "category": "",
+          "pdfUrl": "https://efs.kehakiman.gov.my/EFSWeb/DocDownloader.aspx?DocumentID=d9997111-827b-4a35-951b-4d0aaab093bc&Inline=true"
         }
       ]
     },
@@ -1188,45 +1389,6 @@
       ]
     },
     {
-      "id": "a8a2205c-910a-4afb-b447-54daa04fefa0",
-      "caseNo": "N-09-176-06/2025",
-      "jurisdiction": "COA",
-      "court": "Court of Appeal",
-      "title": "GMP MEDICARE SDN. BHD. v Pendakwa Raya",
-      "parties": [
-        {
-          "label": "PERAYU",
-          "names": [
-            "GMP MEDICARE SDN. BHD."
-          ]
-        },
-        {
-          "label": "RESPONDEN",
-          "names": [
-            "Pendakwa Raya"
-          ]
-        }
-      ],
-      "catchwords": "Criminal Law — Occupational Safety and Health Act 1994 — Sections 15(1), 19, and 60 — Employer&#039;s duty to ensure safety, health, and welfare at work &quot;so far as is practicable&quot; — Strict liability offense — No requirement to prove mens rea — Non-delegable statutory duty — Whether isolated negligence of a co-worker absolves employer of criminal liability — Reverse onus on accused employer under Section 60 to prove exhaustion of &quot;every best practicable means possible&quot; — Deficient administrative controls, retroactive Maintenance Requisition Forms (MRF), ambiguous Work Instructions, and absence of Lock Out, Tag Out (LOTO) systems and physical machine guards on rotating parts — Concurrent findings of fact by Sessions Court and High Court — Whether appellate intervention warranted — Sentence of RM30,000 fine affirmed.",
-      "judge": "YA Tuan Muniandy a/l Kannyappan",
-      "coram": [
-        "YA Dato' Paduka Azman Bin Abdullah",
-        "YA Datuk Hayatul Akmal binti Abdul Aziz",
-        "YA Tuan Muniandy a/l Kannyappan"
-      ],
-      "dateOfResult": "2026-11-01",
-      "dateOfFiling": "2026-12-08",
-      "docs": [
-        {
-          "documentId": "1788f266-dbac-41db-957d-2dd8f4db365c",
-          "name": "Alasan Penghakiman",
-          "preparedBy": "YA Tuan Muniandy a/l Kannyappan",
-          "category": "Sebulat Suara (Unanimous)",
-          "pdfUrl": "https://efs.kehakiman.gov.my/EFSWeb/DocDownloader.aspx?DocumentID=1788f266-dbac-41db-957d-2dd8f4db365c&Inline=true"
-        }
-      ]
-    },
-    {
       "id": "2e5316b3-9ea4-4219-88db-6c2fcc55c209",
       "caseNo": "01(f)-26-08/2024(B)",
       "jurisdiction": "FC",
@@ -1268,180 +1430,41 @@
       ]
     },
     {
-      "id": "c58396ae-255d-4f76-a585-5288a60503b2",
-      "caseNo": "JA-42S-2-03/2026",
+      "id": "faba35bd-f529-4092-a2c6-afe2d4c90516",
+      "caseNo": "DA-21NCvC-9-07/2020",
       "jurisdiction": "HC",
       "court": "High Court",
-      "title": "LARIUS BIN YAPING v Pendakwa Raya",
-      "parties": [
-        {
-          "label": "PERAYU",
-          "names": [
-            "LARIUS BIN YAPING"
-          ]
-        },
-        {
-          "label": "RESPONDEN",
-          "names": [
-            "Pendakwa Raya"
-          ]
-        }
-      ],
-      "catchwords": "CRIMINAL LAW: Sexual offences against children – Physical sexual assault – Child complainant aged 12 years – Offences committed by stepfather in position of trust – Separate charges of touching breasts for sexual purposes and inserting finger into private part – Whether prosecution proved physical acts particularised in each charge beyond reasonable doubt – Whether evidence sufficient to sustain conviction for touching breasts – Whether evidence of rubbing or stroking private part sufficient to establish insertion of finger – Whether conviction on second charge unsafe – Sexual Offences Against Children Act 2017, ss. 14(a), 14(d), 16(1). EVIDENCE: Child witness – Uncorroborated testimony – Child complainant giving evidence on oath – Finding that complainant was unusually convincing – Whether corroboration necessary to sustain conviction for sexual offence against child – Whether evidence of child complainant could establish offence without independent corroboration – Whether finding of credibility relieved prosecution of burden of proving particular act charged – Whether court entitled to accept evidence on one charge notwithstanding reasonable doubt on another – Sexual Offences Against Children Act 2017, s. 18. EVIDENCE: Assessment of testimony – Sexual assault – Proof of penetration – Child complainant describing act as “mengusap” rather than “memasukkan” – Whether evidence of rubbing or stroking established insertion of finger – Evidential weight of answers elicited through leading and compound questions – Demonstration using anatomical doll – Whether recorded demonstration established penetration – Whether trial court misdirected itself by treating evidence of touching as evidence of insertion – Whether essential element of charge proved beyond reasonable doubt. EVIDENCE: Corroboration – Medical evidence – Sexual offences against children – Old hymenal tears – Medical history recording allegation of digital penetration – Whether medical findings established penetration by finger on date charged – Whether old injuries capable of being attributed to particular incident – Whether medical history derived from complainant constituted independent corroboration – Whether prior consistent statements could establish fact not proved by complainant&#039;s testimony – Whether medical and other supporting evidence sufficient to establish specific act of insertion – Evidence Act 1950, s. 157. EVIDENCE: First information report – Omission of material fact – Child complainant&#039;s police report omitting allegation of insertion of finger – Whether omission affected complainant&#039;s credibility – Whether explanation based on complainant&#039;s age, nervousness and circumstances of report acceptable – Whether omission necessarily rendered subsequent testimony unreliable – Whether first information report provided corroboration of act charged – Whether omission material to proof of penetration. EVIDENCE: Adverse inference – Failure to call material witness – Prosecution&#039;s failure to call or offer witness whose statement had been recorded – Alleged presence of witness at scene of sexual offence – Whether defence version concerning witness&#039;s presence properly put to prosecution witnesses – Whether uncalled witness capable of contradicting complainant&#039;s evidence of acts committed in another room – Whether material witness deliberately withheld – Whether adverse inference warranted – Evidence Act 1950, s. 114(g). CRIMINAL PROCEDURE: Appeal against conviction – Sexual offences against children – Appellate interference with findings of fact and credibility – Failure to distinguish between touching and insertion – Whether trial court&#039;s finding rested on misappreciation of complainant&#039;s actual testimony – Whether prima facie case established on charge alleging insertion of finger – Whether defence raised reasonable doubt at close of whole case – Whether doub",
-      "judge": "YA Tuan Atan Mustaffa Yussof Ahmad",
-      "coram": [],
-      "dateOfResult": "2026-10-26",
-      "dateOfFiling": "2026-12-21",
-      "docs": [
-        {
-          "documentId": "538b9c5f-e9d4-4585-ad35-d605306cd9b1",
-          "name": "Alasan Penghakiman",
-          "preparedBy": "",
-          "category": "",
-          "pdfUrl": "https://efs.kehakiman.gov.my/EFSWeb/DocDownloader.aspx?DocumentID=538b9c5f-e9d4-4585-ad35-d605306cd9b1&Inline=true"
-        }
-      ]
-    },
-    {
-      "id": "2b505374-f518-4873-aa52-b093af2d58a5",
-      "caseNo": "CB-23NCvC-4-11/2021",
-      "jurisdiction": "HC",
-      "court": "High Court",
-      "title": "SHARIFFA SABRINA BINTI SYED AKIL v AZEMI BIN KASIM & ors",
+      "title": "ABDUL LATIFF BIN PUTEH & 347 YANG LAIN v Pentadbir Tanah Jajahan Pasir Mas & ors",
       "parties": [
         {
           "label": "PLAINTIF",
           "names": [
-            "SHARIFFA SABRINA BINTI SYED AKIL"
+            "ABDUL LATIFF BIN PUTEH & 347 YANG LAIN"
           ]
         },
         {
           "label": "DEFENDAN",
           "names": [
-            "AZEMI BIN KASIM",
-            "CHONG CHIN YEN",
-            "LEXUS INTEGRATED WOOD PANEL SDN BHD"
+            "Pentadbir Tanah Jajahan Pasir Mas",
+            "Kerajaan Negeri Kelantan",
+            "HASHIMAH BINTI ZAKARIYA (yang berniaga di atas nama dan gaya PERNIAGAAN MAZLAN & HASHIMAH)",
+            "MOHD IZWAN BIN MAZLAN (yang berniaga di atas nama dan gaya PERNIAGAAN MAZLAN & HASHIMAH)",
+            "MAZLAN BIN HAMZAH (yang berniaga di atas nama dan gaya PERNIAGAAN MAZLAN & HASHIMAH)"
           ]
         }
       ],
-      "catchwords": "TORT: Trespass to land – Timber extraction works under lesen pemindah – Plaintiff&#039;s surveyor found road encroached about 6.0 square metres onto Plaintiff&#039;s land – Survey done unilaterally without notice to Defendants – Defendants&#039; evidence that road was a pre-existing estate road which they merely cleared and used with estate owner&#039;s permission – Forestry Department field team reported no encroachment – Whether Plaintiff proved Defendants entered upon her land and formed the road – Burden of proof – Evidence Act 1950, ss 101–103. TORT: Nuisance – Negligence – Crossing works over Sungai Kenoi – Branches and saplings laid in stream bed for bulldozer to cross – River turned turbid – Stop-work instruction by Forestry Department – Mitigation and clean-up carried out – Whether turbidity amounted to pollution – Whether interference was substantial or merely transitory and minimal – Whether turbidity amounted to actionable private nuisance – Whether Plaintiff proved damage caused by breach of duty – Whether negligence actionable without proof of damage. TORT: Causation – Flooding of café car park after heavy rain about ten and a half months after works ceased – No hydrological or expert evidence – Car park beside a different river and on land not belonging to Plaintiff – Area historically prone to landslides, mud floods and flash floods – Whether Defendants&#039; works caused or contributed to the floods – Whether unpleaded flood and losses could be considered. DAMAGES: Special damages – Loss of sales, cost of river mitigation works, diminution in value, future loss, loss of concept and loss of enjoyment – No primary documents, quotations or valuation evidence – River and river reserve vested in State – Whether special damages specifically pleaded and strictly proved – Whether private landowner may claim cost of works to public river – Whether permanent injunction available. ADMINISTRATIVE LAW: Private action in tort – Allegation that EIA approval and State Planning Committee permission were required – Cancellation of licence on grounds of public interest and other factors – Whether Plaintiff may enforce public law obligations or question grant of licences and permits in private action – Whether cancellation caused by breach of licence conditions. EQUITY: Unclean hands – Plaintiff operating commercial restaurant on agricultural land in breach of express condition of land – Whether doctrine bars common law claim arising from title rather than use of land – Whether unlawful conduct merely incidental to wrong complained of – National Land Code, s 118. DEFAMATION: Libel – Facebook posts by environmental activist alleging illegal logging without approvals, use of royal name, entry into forest reserves and greed – Publication, reference and defamatory meaning – Natural and ordinary meaning – Justification – Valid licence and conditional JPS approval in place – Licensed land was private land and not forest reserve – Whether defamatory imputations proved true in substance – Whether s 8 of the Defamation Act 1957 assisted – Fair comment not pleaded – Whether statements were comment or assertions of fact – Whether defamation caused cancellation of licence – Special damages not proved – General damages of RM100,000.00 – Removal of posts and injunction – Whether published apology should be ordered – Defamation Act 1957, s 8. EVIDENCE: Witness statement of party who did not testify – Whether evidence when not adopted on oath or tendered for cross-examination – Laboratory report tendered through witness who neither took nor analysed samples – Weight – Evidence of independent public officer on subpoena.",
-      "judge": "YA Tuan Kuldeep Kumar a/l Jamna Dass",
+      "catchwords": "1. Tugas mahkamah dalam mentaksir ganti rugi setelah mahkamah terdahulu memberi keputusan selepas perbicaraan penuh. 2. ⁠Ketiadaan sebarang keterangan daripada pihak Defendan-Defendan yang boleh dijadikan rebuttal evidence berkaitan dengan jumlah atau apa yang dikemukakan oleh Plaintif-Plaintif. 3. ⁠Keterangan dikemukakan Plaintif-Plaintif tidak dicabar oleh pihak Defendan-Defendan dengan mengemukakan apa-apa penilaian yang lain melalui seorang penilai daripada pihak Defendan-Defendan.",
+      "judge": "YA Tuan Tengku Amir Zaki bin Tengku Abdul Rahman",
       "coram": [],
-      "dateOfResult": "2026-10-26",
-      "dateOfFiling": "2026-12-18",
+      "dateOfResult": "2026-10-04",
+      "dateOfFiling": "2026-12-22",
       "docs": [
         {
-          "documentId": "af5a03f4-3369-4ff2-b7dc-6b9b2cf8ea7d",
+          "documentId": "707a9a82-ec7a-433d-9518-34009c0a9306",
           "name": "Alasan Penghakiman",
           "preparedBy": "",
           "category": "",
-          "pdfUrl": "https://efs.kehakiman.gov.my/EFSWeb/DocDownloader.aspx?DocumentID=af5a03f4-3369-4ff2-b7dc-6b9b2cf8ea7d&Inline=true"
-        }
-      ]
-    },
-    {
-      "id": "32c22494-95c2-4952-8484-58de8847d029",
-      "caseNo": "BA-42JSKS-1-01/2026",
-      "jurisdiction": "HC",
-      "court": "High Court",
-      "title": "MOHAMAD HAZIZUL ALI BIN HASSAN ALI v Pendakwa Raya",
-      "parties": [
-        {
-          "label": "PERAYU",
-          "names": [
-            "MOHAMAD HAZIZUL ALI BIN HASSAN ALI"
-          ]
-        },
-        {
-          "label": "RESPONDEN",
-          "names": [
-            "Pendakwa Raya"
-          ]
-        }
-      ],
-      "catchwords": "Rayuan atas sabitan dan hukuman oleh Perayu –seksyen 377C Kanun Keseksaan (Akta 574)-Keterangan Mangsa ‘unsually convincing’- laporan pemeriksaan doktor yang tidak menjumpai kesan koyakan kerana pemeriksaan telah dibuat selepas lebih kurang 3 minggu dari tarikh kejadian- jenayah melibatkan kanak-kanak- keterangan mangsa melibatkan patung anatomi - OKT merupakan seorang individu di dalam rangka hubungan amanah- perbuatan liwat dan luar tabii- rakaman CCTV yang tidak menunjukan gambaran sebenar tempat kejadian- seksyen 64 Akta Keterangan 1950 samada rakaman CCTV tersebut adalah ‘primary’ atau ‘secondary evidence’- adakah pembelaan Berjaya mewujudkan keraguan di luar munasabah- seksyen 26 dan 27 Akta Kesalahan-Kesalahan Seksual Terhadap Kanak-Kanak 2017 pembelaan hanyalah bare denial dan after thought.",
-      "judge": "YA Puan Suriyati Hasimah binti Mohd Hashim",
-      "coram": [],
-      "dateOfResult": "2026-10-12",
-      "dateOfFiling": "2026-12-18",
-      "docs": [
-        {
-          "documentId": "47933328-125f-4dca-9ede-84b52bd32b73",
-          "name": "Alasan Penghakiman",
-          "preparedBy": "",
-          "category": "",
-          "pdfUrl": "https://efs.kehakiman.gov.my/EFSWeb/DocDownloader.aspx?DocumentID=47933328-125f-4dca-9ede-84b52bd32b73&Inline=true"
-        }
-      ]
-    },
-    {
-      "id": "353c6cd9-06b1-40af-9789-0a341c7c9476",
-      "caseNo": "JB-22NCvC-11-04/2026",
-      "jurisdiction": "HC",
-      "court": "High Court",
-      "title": "KOH BEE HOON v PEGAWAI AWAM PERSATUAN ENG CHOON, MUAR, JOHOR (ENG CHOON HUAY KUAN, MUAR)",
-      "parties": [
-        {
-          "label": "PLAINTIF",
-          "names": [
-            "KOH BEE HOON"
-          ]
-        },
-        {
-          "label": "DEFENDAN",
-          "names": [
-            "PEGAWAI AWAM PERSATUAN ENG CHOON, MUAR, JOHOR (ENG CHOON HUAY KUAN, MUAR)"
-          ]
-        }
-      ],
-      "catchwords": "Kandungan 6 adalah ditolak - tindakan Plaintif diteruskan ke perbicaraan penuh - kos Kandungan 6 adalah kos dalam kausa - Pihak-pihak diarahkan menyediakan isu-isu untuk dibicarakan yang tertumpu kepada persoalan sama ada Perintah Mahkamah bertarikh 18.12.1955 diperoleh melalui fraud berdasarkan fakta dan dokumen yang diplidkan dalam tindakan ini.",
-      "judge": "YA Datuk Zamri Bin Bakar",
-      "coram": [],
-      "dateOfResult": "2026-10-07",
-      "dateOfFiling": "2026-12-21",
-      "docs": [
-        {
-          "documentId": "5916a665-a32d-406f-99ad-5bf76923e64c",
-          "name": "Alasan Penghakiman",
-          "preparedBy": "",
-          "category": "",
-          "pdfUrl": "https://efs.kehakiman.gov.my/EFSWeb/DocDownloader.aspx?DocumentID=5916a665-a32d-406f-99ad-5bf76923e64c&Inline=true"
-        }
-      ]
-    },
-    {
-      "id": "78ed8d68-2535-4974-90fd-877c81628cdc",
-      "caseNo": "AB-22NCvC-4-05/2026",
-      "jurisdiction": "HC",
-      "court": "High Court",
-      "title": "KARUPPAN CHETTIAR THIAGARAJAN & ors v KARUPPAN CHETTIAR VAIRAVAN @ SOMASUNDARAM @ KR. SOMASUNDARAM S/O SM.KR. KARUPPAN (SEBAGAI PENTADBIR KEPADA HARTA PUSAKA RM.M.SM. KARUPPAN CHETTIAR @ SM. KR. KARUPPAN CHETTIAR @ SM. KR. KARUPPAN CHETTIAR ANAK KEPADA SOMASUNDARAM CHETTIAR @ SM. KR. KARUPPAN CHETTIAR S/O SOMASUNDARAM CHETTIAR, SIMATI)",
-      "parties": [
-        {
-          "label": "PLAINTIF",
-          "names": [
-            "KARUPPAN CHETTIAR THIAGARAJAN",
-            "CHIDAMBARAM THENU (SEBAGAI PENTADBIR KEPADA HARTA PUSAKA KARUPPAN CHETTIAR CHIDAMBARAM @ KR CHIDAMBARAM S/O SM. KR. KARUPPAN CHETTIAR)"
-          ]
-        },
-        {
-          "label": "DEFENDAN",
-          "names": [
-            "KARUPPAN CHETTIAR VAIRAVAN @ SOMASUNDARAM @ KR. SOMASUNDARAM S/O SM.KR. KARUPPAN (SEBAGAI PENTADBIR KEPADA HARTA PUSAKA RM.M.SM. KARUPPAN CHETTIAR @ SM. KR. KARUPPAN CHETTIAR @ SM. KR. KARUPPAN CHETTIAR ANAK KEPADA SOMASUNDARAM CHETTIAR @ SM. KR. KARUPPAN CHETTIAR S/O SOMASUNDARAM CHETTIAR, SIMATI)"
-          ]
-        }
-      ],
-      "catchwords": "Permohonan perlantikan Pentadbir Bersama Pendente Lite di bawah Seksyen 19 Akta Probet Dan Pentadbiran 1959 - samada Plaintif-Plaintif boleh melantik diri sendiri sebagai Pentadbir Bersama Pendente Lite sehingga pertikaian probet diselesaikan - samada Defendan pada masa semasa berupaya menjalankan tanggungjawab sebagai Pentadbir Harta Pusaka simati",
-      "judge": "YA Tuan Syed Faisal bin Syed Amir",
-      "coram": [],
-      "dateOfResult": "2026-09-29",
-      "dateOfFiling": "2026-12-20",
-      "docs": [
-        {
-          "documentId": "0b0134dd-b777-4ad6-8ca2-5b537fa38316",
-          "name": "Alasan Penghakiman",
-          "preparedBy": "",
-          "category": "",
-          "pdfUrl": "https://efs.kehakiman.gov.my/EFSWeb/DocDownloader.aspx?DocumentID=0b0134dd-b777-4ad6-8ca2-5b537fa38316&Inline=true"
+          "pdfUrl": "https://efs.kehakiman.gov.my/EFSWeb/DocDownloader.aspx?DocumentID=707a9a82-ec7a-433d-9518-34009c0a9306&Inline=true"
         }
       ]
     },
@@ -1528,110 +1551,41 @@
       ]
     },
     {
-      "id": "596044a5-6f25-4c1c-af8c-5960f1465d37",
-      "caseNo": "BA-25-48-07/2025",
-      "jurisdiction": "HC",
-      "court": "High Court",
-      "title": "MIDLANDS CITY SDN BHD v TRIBUNAL TUNTUTAN PEMBELI RUMAH & ors",
+      "id": "1168b16b-1d84-4a94-8157-1472ee265484",
+      "caseNo": "W-03(IM)(NCC)-61-11/2025",
+      "jurisdiction": "COA",
+      "court": "Court of Appeal",
+      "title": "Mohd Najib Bin Hj Abd Razak v Kerajaan Malaysia",
       "parties": [
         {
-          "label": "PEMOHON",
+          "label": "PERAYU",
           "names": [
-            "MIDLANDS CITY SDN BHD"
+            "Mohd Najib Bin Hj Abd Razak"
           ]
         },
         {
           "label": "RESPONDEN",
           "names": [
-            "TRIBUNAL TUNTUTAN PEMBELI RUMAH",
-            "SARAVANAN A/L ANNANALAI"
+            "Kerajaan Malaysia"
           ]
         }
       ],
-      "catchwords": "Permohonan semakan kehakiman atas keputusan TTPR yang telah memasukkan award atas persetujuan. Isu melibatkan kekhilafan oleh Presiden TTPR yang merekodkan award yang didakwa tidak mendapat persetujuan oleh pihak Pemohon (pemaju). Setelah meneliti Nota Keterangan dan Alasan Penghakiman oleh Responden 1, Mahkamah memutuskan bahawa tiada kekhilafan dalam keputusan Responden 1 yang telah merekodkan award secara persetujuan. Permohonan Semakan Kehakiman bagi kes ini ditolak dengan kos.",
-      "judge": "YA Puan Evawani Farisyta binti Mohammad",
-      "coram": [],
-      "dateOfResult": "2026-09-01",
-      "dateOfFiling": "2026-12-21",
-      "docs": [
-        {
-          "documentId": "83013fd5-7991-4f45-b9b7-a8f2147244e0",
-          "name": "Alasan Penghakiman",
-          "preparedBy": "",
-          "category": "",
-          "pdfUrl": "https://efs.kehakiman.gov.my/EFSWeb/DocDownloader.aspx?DocumentID=83013fd5-7991-4f45-b9b7-a8f2147244e0&Inline=true"
-        }
-      ]
-    },
-    {
-      "id": "6313cbc0-a95b-4c0c-81fc-8e3b296256b3",
-      "caseNo": "BA-25-54-07/2025",
-      "jurisdiction": "HC",
-      "court": "High Court",
-      "title": "MIDLANDS CITY SDN BHD v TRIBUNAL TUNTUTAN PEMBELI RUMAH & ors",
-      "parties": [
-        {
-          "label": "PEMOHON",
-          "names": [
-            "MIDLANDS CITY SDN BHD"
-          ]
-        },
-        {
-          "label": "RESPONDEN",
-          "names": [
-            "TRIBUNAL TUNTUTAN PEMBELI RUMAH",
-            "CHIA CHENG TING"
-          ]
-        }
+      "catchwords": "Stay of bankruptcy proceedings -Pay first, dispute later -Income Tax Act 1967 -Special Commissioners of Income Tax (SCIT) -Sufficient grounds -Irreparable harm -Time bar -Estoppel -Additional tax assessment (Form JA) -Double taxation",
+      "judge": "YA Dato' Dr Alwi Bin Abdul Wahab",
+      "coram": [
+        "YA Dato' Dr Alwi Bin Abdul Wahab",
+        "YA Datuk Dr Shahnaz Binti Sulaiman",
+        "YA Dato' Ong Chee Kwan"
       ],
-      "catchwords": "Permohonan semakan kehakiman atas keputusan TTPR yang telah memberikan award kepada Responden. Isu melibatkan dakwaan kekhilafan oleh Presiden TTPR yang telah membuat pengiraan LAD berdasarkan harga jualan setelah rebat (sebagaiman dipersetujui oleh Responden 2), sedangkan jumlah LAD sepatutnya berdasarkan kepada kadar sewaan sebagaimana di dalam Perjanjian Penyewaan antara Responden 2 dan pihak Clifton. Mahkamah memutuskan bahawa LAD adalah melibatkan pemilikan kosong antara Pemohon (Pemaju) dan pembeli (Responden 2) sebagaimana di dalam Perjanjian Jual Beli dan tidak melibatkan pihak Responden 2 dan Clifton sebagaiman di dalam Perjanjian Penyewaan antara mereka. Permohonan Semakan Kehakiman bagi kes ini ditolak dengan kos.",
-      "judge": "YA Puan Evawani Farisyta binti Mohammad",
-      "coram": [],
-      "dateOfResult": "2026-09-01",
-      "dateOfFiling": "2026-12-21",
+      "dateOfResult": "2026-09-03",
+      "dateOfFiling": "2026-12-22",
       "docs": [
         {
-          "documentId": "aa2812db-8cfb-48f1-b6f1-d38c65bae2b6",
+          "documentId": "d0857c79-b929-42a8-80a7-b65460fa85a3",
           "name": "Alasan Penghakiman",
-          "preparedBy": "",
-          "category": "",
-          "pdfUrl": "https://efs.kehakiman.gov.my/EFSWeb/DocDownloader.aspx?DocumentID=aa2812db-8cfb-48f1-b6f1-d38c65bae2b6&Inline=true"
-        }
-      ]
-    },
-    {
-      "id": "f37b4c4f-581f-4158-8be3-908f60d8fe93",
-      "caseNo": "BA-25-55-07/2025",
-      "jurisdiction": "HC",
-      "court": "High Court",
-      "title": "MIDLANDS CITY SDN BHD v TRIBUNAL TUNTUTAN PEMBELI RUMAH & ors",
-      "parties": [
-        {
-          "label": "PEMOHON",
-          "names": [
-            "MIDLANDS CITY SDN BHD"
-          ]
-        },
-        {
-          "label": "RESPONDEN",
-          "names": [
-            "TRIBUNAL TUNTUTAN PEMBELI RUMAH",
-            "CHONG SOON MOEY"
-          ]
-        }
-      ],
-      "catchwords": "Permohonan semakan kehakiman atas keputusan TTPR yang telah memberikan award kepada Responden. Isu melibatkan dakwaan kekhilafan oleh Presiden TTPR yang telah membuat pengiraan LAD berdasarkan harga jualan sebagaimana di dalam Perjanjian Jual Beli, sedangkan unit terbabit dijual dengan pakej istimewa dengan harga rebat. Pemohon mendakwa bahawa pengiraan LAD sepatutnya berdasarkan kepada harga jualan setelah rebat dan bukannya berdasarkan harga jualan sebagaimana di dalam Perjanjian Jual Beli. Mahkamah memutuskan bahawa pengiraan LAD adalah berdasarkan kepada harga jualan sebagaimana di dalam Perjanjian Jual Beli. Permohonan Semakan Kehakiman bagi kes ini ditolak dengan kos.",
-      "judge": "YA Puan Evawani Farisyta binti Mohammad",
-      "coram": [],
-      "dateOfResult": "2026-09-01",
-      "dateOfFiling": "2026-12-21",
-      "docs": [
-        {
-          "documentId": "06ba8bf3-59b8-477e-8d9b-5607a5ce9931",
-          "name": "Alasan Penghakiman",
-          "preparedBy": "",
-          "category": "",
-          "pdfUrl": "https://efs.kehakiman.gov.my/EFSWeb/DocDownloader.aspx?DocumentID=06ba8bf3-59b8-477e-8d9b-5607a5ce9931&Inline=true"
+          "preparedBy": "YA Dato' Dr Alwi Bin Abdul Wahab",
+          "category": "Sebulat Suara (Unanimous)",
+          "pdfUrl": "https://efs.kehakiman.gov.my/EFSWeb/DocDownloader.aspx?DocumentID=d0857c79-b929-42a8-80a7-b65460fa85a3&Inline=true"
         }
       ]
     },
@@ -2282,6 +2236,76 @@
           "preparedBy": "YA Datuk Meor Hashimi bin Abdul Hamid",
           "category": "Sebulat Suara (Unanimous)",
           "pdfUrl": "https://efs.kehakiman.gov.my/EFSWeb/DocDownloader.aspx?DocumentID=b0544592-e1c0-4ced-819e-fdf3529f78f2&Inline=true"
+        }
+      ]
+    },
+    {
+      "id": "11ab9a81-a408-4eb8-a484-39f35b862c7f",
+      "caseNo": "BA-45-47-08/2022",
+      "jurisdiction": "HC",
+      "court": "High Court",
+      "title": "Pendakwa Raya v ASMAWATI BINTI HUSSIN",
+      "parties": [
+        {
+          "label": "PENDAKWA RAYA",
+          "names": [
+            "Pendakwa Raya"
+          ]
+        },
+        {
+          "label": "TERTUDUH",
+          "names": [
+            "ASMAWATI BINTI HUSSIN"
+          ]
+        }
+      ],
+      "catchwords": "Pengedaran dadah – dadah disimpan dalam kereta. Pandu arah oleh Tertuduh. Akses kepada kereta oleh orang lain",
+      "judge": "YA Dato' Julia binti Ibrahim",
+      "coram": [],
+      "dateOfResult": "2026-03-08",
+      "dateOfFiling": "2026-12-22",
+      "docs": [
+        {
+          "documentId": "3d67044a-c325-4ce1-abe9-b578f3829225",
+          "name": "Alasan Penghakiman",
+          "preparedBy": "",
+          "category": "",
+          "pdfUrl": "https://efs.kehakiman.gov.my/EFSWeb/DocDownloader.aspx?DocumentID=3d67044a-c325-4ce1-abe9-b578f3829225&Inline=true"
+        }
+      ]
+    },
+    {
+      "id": "cbab1adc-1f51-4264-a9c8-652b19a58e70",
+      "caseNo": "BA-45A-117-08/2022",
+      "jurisdiction": "HC",
+      "court": "High Court",
+      "title": "Pendakwa Raya v ASMAWATI BINTI HUSSIN",
+      "parties": [
+        {
+          "label": "PENDAKWA RAYA",
+          "names": [
+            "Pendakwa Raya"
+          ]
+        },
+        {
+          "label": "TERTUDUH",
+          "names": [
+            "ASMAWATI BINTI HUSSIN"
+          ]
+        }
+      ],
+      "catchwords": "Pengedaran dadah – dadah disimpan dalam kereta. Pandu arah oleh Tertuduh. Akses kepada kereta oleh orang lain.",
+      "judge": "YA Dato' Julia binti Ibrahim",
+      "coram": [],
+      "dateOfResult": "2026-03-08",
+      "dateOfFiling": "2026-12-22",
+      "docs": [
+        {
+          "documentId": "298363af-3ecb-4050-aa9e-4fdd551ec1c4",
+          "name": "Alasan Penghakiman",
+          "preparedBy": "",
+          "category": "",
+          "pdfUrl": "https://efs.kehakiman.gov.my/EFSWeb/DocDownloader.aspx?DocumentID=298363af-3ecb-4050-aa9e-4fdd551ec1c4&Inline=true"
         }
       ]
     },
